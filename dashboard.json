@@ -1,0 +1,709 @@
+{
+  "generated_at": "2026-12-06T19:41:34.839163+00:00",
+  "date_label": "Sun 6 Dec",
+  "greeting": "Happy Sunday",
+  "status": {
+    "state": "ok",
+    "label": "Online",
+    "open_incidents": 0
+  },
+  "sources": [
+    {
+      "key": "highlevel",
+      "name": "HighLevel",
+      "status_url": "https://status.gohighlevel.com",
+      "state": "ok",
+      "self": "HighLevel",
+      "children": [
+        {
+          "name": "Main Page",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "gohighlevel.com",
+              "state": "ok"
+            },
+            {
+              "name": "app.gohighlevel.com",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Companies",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "Companies",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Contacts",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "Bulk Actions",
+              "state": "ok"
+            },
+            {
+              "name": "Company",
+              "state": "ok"
+            },
+            {
+              "name": "Contacts",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Conversations",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "Conversations",
+              "state": "ok"
+            },
+            {
+              "name": "Conversations Reporting",
+              "state": "ok"
+            },
+            {
+              "name": "Lead Scoring",
+              "state": "ok"
+            },
+            {
+              "name": "Trigger Links",
+              "state": "ok"
+            },
+            {
+              "name": "URL Shortener",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Calendars",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "Calendars",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Opportunities",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "Opportunities",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Payments",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "Invoices",
+              "state": "ok"
+            },
+            {
+              "name": "Payments",
+              "state": "ok"
+            },
+            {
+              "name": "Products",
+              "state": "ok"
+            },
+            {
+              "name": "Documents & Contracts",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Memberships",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "Certificates",
+              "state": "ok"
+            },
+            {
+              "name": "Communities",
+              "state": "ok"
+            },
+            {
+              "name": "Courses",
+              "state": "ok"
+            },
+            {
+              "name": "Memberships",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Automation",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "Workflows",
+              "state": "ok"
+            },
+            {
+              "name": "Content AI",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Sites",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "Blogs",
+              "state": "ok"
+            },
+            {
+              "name": "Chat Widget",
+              "state": "ok"
+            },
+            {
+              "name": "Client Portal",
+              "state": "ok"
+            },
+            {
+              "name": "Forms",
+              "state": "ok"
+            },
+            {
+              "name": "Funnels & Websites",
+              "state": "ok"
+            },
+            {
+              "name": "Analytics",
+              "state": "ok"
+            },
+            {
+              "name": "Store",
+              "state": "ok"
+            },
+            {
+              "name": "Surveys",
+              "state": "ok"
+            },
+            {
+              "name": "Wordpress",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Reputation",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "Reputation",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Marketing",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "Emails",
+              "state": "ok"
+            },
+            {
+              "name": "Social Media",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Sub Account Settings",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "LC Email",
+              "state": "ok"
+            },
+            {
+              "name": "Integrations",
+              "state": "ok"
+            },
+            {
+              "name": "LC Phone",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Agency",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "Prospecting",
+              "state": "ok"
+            },
+            {
+              "name": "Reselling",
+              "state": "ok"
+            },
+            {
+              "name": "Mobile App Customiser",
+              "state": "ok"
+            },
+            {
+              "name": "Saas Service",
+              "state": "ok"
+            },
+            {
+              "name": "Snapshots",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Marketplace",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "Marketplace",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "AI",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "Agent Studio",
+              "state": "ok"
+            },
+            {
+              "name": "Agent Logs",
+              "state": "ok"
+            },
+            {
+              "name": "AI Wrapper",
+              "state": "ok"
+            },
+            {
+              "name": "AI Employees",
+              "state": "ok"
+            },
+            {
+              "name": "Agent Execution",
+              "state": "ok"
+            },
+            {
+              "name": "Ask AI",
+              "state": "ok"
+            },
+            {
+              "name": "GHL MCP",
+              "state": "ok"
+            },
+            {
+              "name": "Performance AI",
+              "state": "ok"
+            },
+            {
+              "name": "Voice AI",
+              "state": "ok"
+            },
+            {
+              "name": "Agent Execution v2",
+              "state": "ok"
+            },
+            {
+              "name": "Knowledge Base",
+              "state": "ok"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "copilot",
+      "name": "CoPilot",
+      "status_url": "https://realwave.com",
+      "state": "ok",
+      "self": "Real Wave",
+      "children": [
+        {
+          "name": "OpenAI",
+          "state": "ok",
+          "external": true,
+          "status_url": "https://status.openai.com",
+          "children": [
+            {
+              "name": "Chat Completions",
+              "state": "ok"
+            },
+            {
+              "name": "Responses",
+              "state": "ok"
+            },
+            {
+              "name": "Agents",
+              "state": "ok"
+            },
+            {
+              "name": "Decisions",
+              "state": "ok"
+            },
+            {
+              "name": "Fine-tuning",
+              "state": "ok"
+            },
+            {
+              "name": "Embeddings",
+              "state": "ok"
+            },
+            {
+              "name": "Images",
+              "state": "ok"
+            },
+            {
+              "name": "Batch",
+              "state": "ok"
+            },
+            {
+              "name": "Audio",
+              "state": "ok"
+            },
+            {
+              "name": "Moderations",
+              "state": "ok"
+            },
+            {
+              "name": "Realtime",
+              "state": "ok"
+            },
+            {
+              "name": "Files",
+              "state": "ok"
+            },
+            {
+              "name": "Login",
+              "state": "ok"
+            },
+            {
+              "name": "Live",
+              "state": "ok"
+            },
+            {
+              "name": "Login",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Google Drive",
+          "state": "ok",
+          "external": true
+        },
+        {
+          "name": "CloseBot",
+          "state": "ok",
+          "external": true
+        },
+        {
+          "name": "Heygen",
+          "state": "ok",
+          "external": true
+        },
+        {
+          "name": "Gamma",
+          "state": "ok",
+          "external": true
+        },
+        {
+          "name": "Synthflow",
+          "state": "ok",
+          "external": true
+        },
+        {
+          "name": "Open Art",
+          "state": "ok",
+          "external": true
+        }
+      ]
+    },
+    {
+      "key": "directory",
+      "name": "Directory",
+      "status_url": "https://localdirectory.ai",
+      "state": "ok",
+      "self": "Local Directory AI",
+      "children": [
+        {
+          "name": "OpenAI",
+          "state": "ok",
+          "external": true,
+          "status_url": "https://status.openai.com",
+          "children": [
+            {
+              "name": "Chat Completions",
+              "state": "ok"
+            },
+            {
+              "name": "Responses",
+              "state": "ok"
+            },
+            {
+              "name": "Agents",
+              "state": "ok"
+            },
+            {
+              "name": "Decisions",
+              "state": "ok"
+            },
+            {
+              "name": "Fine-tuning",
+              "state": "ok"
+            },
+            {
+              "name": "Embeddings",
+              "state": "ok"
+            },
+            {
+              "name": "Images",
+              "state": "ok"
+            },
+            {
+              "name": "Batch",
+              "state": "ok"
+            },
+            {
+              "name": "Audio",
+              "state": "ok"
+            },
+            {
+              "name": "Moderations",
+              "state": "ok"
+            },
+            {
+              "name": "Realtime",
+              "state": "ok"
+            },
+            {
+              "name": "Files",
+              "state": "ok"
+            },
+            {
+              "name": "Login",
+              "state": "ok"
+            },
+            {
+              "name": "Live",
+              "state": "ok"
+            },
+            {
+              "name": "Login",
+              "state": "ok"
+            }
+          ]
+        },
+        {
+          "name": "Google",
+          "state": "ok",
+          "external": true,
+          "status_url": "https://status.cloud.google.com",
+          "children": [
+            {
+              "name": "Maps Platform",
+              "state": "ok",
+              "children": [
+                {
+                  "name": "Places API",
+                  "state": "ok"
+                },
+                {
+                  "name": "Geocoding",
+                  "state": "ok"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Resend",
+          "state": "ok",
+          "external": true
+        },
+        {
+          "name": "Anthropic",
+          "state": "ok",
+          "external": true
+        }
+      ]
+    },
+    {
+      "key": "stripe",
+      "name": "Stripe",
+      "status_url": "https://status.stripe.com",
+      "state": "ok",
+      "self": "Stripe",
+      "children": [
+        {
+          "name": "Stripe API",
+          "state": "ok"
+        },
+        {
+          "name": "Global payments",
+          "state": "ok"
+        },
+        {
+          "name": "Revenue and finance automation",
+          "state": "ok"
+        },
+        {
+          "name": "Banking-as-a-service",
+          "state": "ok"
+        },
+        {
+          "name": "Stripe core components",
+          "state": "ok"
+        },
+        {
+          "name": "Acquirers and payment methods",
+          "state": "ok"
+        }
+      ]
+    }
+  ],
+  "today": {
+    "cards": [
+      {
+        "key": "agency",
+        "label": "Agency",
+        "count": 0
+      },
+      {
+        "key": "client",
+        "label": "Client",
+        "count": 0
+      },
+      {
+        "key": "new",
+        "label": "New",
+        "count": 0
+      }
+    ]
+  },
+  "history": {
+    "window": "Last 7 days",
+    "summary": "1 incident, 10 changes",
+    "days": [
+      {
+        "date": "5 Dec",
+        "kind": "incident",
+        "items": [
+          {
+            "title": "Degraded Performance on Billing products AI features running slower than usual",
+            "source": "https://status.gohighlevel.com"
+          }
+        ]
+      },
+      {
+        "date": "4 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "4 Dec",
+            "published": "2026-12-04T14:02:31+00:00",
+            "title": "Calling improvements: contact names on desk phones, plus fixes",
+            "source": "https://ideas.gohighlevel.com/changelog/calling-improvements-contact-names-on-desk-phones-plus-fixes"
+          },
+          {
+            "date": "4 Dec",
+            "published": "2026-12-04T14:02:05+00:00",
+            "title": "Keep your numbers out of spam with Best choice (Labs)",
+            "source": "https://ideas.gohighlevel.com/changelog/keep-your-numbers-out-of-spam-with-best-choice-labs"
+          },
+          {
+            "date": "4 Dec",
+            "published": "2026-12-04T14:01:40+00:00",
+            "title": "Know when your internet or mic is hurting a call",
+            "source": "https://ideas.gohighlevel.com/changelog/know-when-your-internet-or-mic-is-hurting-a-call"
+          },
+          {
+            "date": "4 Dec",
+            "published": "2026-12-04T14:01:17+00:00",
+            "title": "Know when your dialer is ready for calls",
+            "source": "https://ideas.gohighlevel.com/changelog/know-when-your-dialer-is-ready-for-calls"
+          },
+          {
+            "date": "4 Dec",
+            "published": "2026-12-04T13:59:50+00:00",
+            "title": "WhatsApp business usernames, now in HighLevel",
+            "source": "https://ideas.gohighlevel.com/changelog/whatsapp-business-usernames-now-in-highlevel"
+          },
+          {
+            "date": "4 Dec",
+            "published": "2026-12-04T13:54:30+00:00",
+            "title": "Ask AI now answers your agency dashboard revenue questions",
+            "source": "https://ideas.gohighlevel.com/changelog/ask-ai-now-answers-your-agency-dashboard-revenue-questions"
+          },
+          {
+            "date": "4 Dec",
+            "published": "2026-12-04T07:39:29+00:00",
+            "title": "Can\u2019t Find the Phone Number You Need? Submit a Request",
+            "source": "https://ideas.gohighlevel.com/changelog/cant-find-the-phone-number-you-need-submit-a-request"
+          },
+          {
+            "date": "4 Dec",
+            "published": "2026-12-04T04:34:20+00:00",
+            "title": "AI Studio Apps Security Updates & CVE Patches",
+            "source": "https://ideas.gohighlevel.com/changelog/ai-studio-apps-security-updates-cve-patches"
+          }
+        ]
+      },
+      {
+        "date": "3 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "3 Dec",
+            "published": "2026-12-03T16:28:33+00:00",
+            "title": "Affiliate Webhooks (Beta) - Support Article",
+            "source": "https://ideas.gohighlevel.com/changelog/affiliate-webhooks-beta-support-article"
+          },
+          {
+            "date": "3 Dec",
+            "published": "2026-12-03T15:49:06+00:00",
+            "title": "Meeting Room: Default notifications & settings",
+            "source": "https://ideas.gohighlevel.com/changelog/meeting-room-default-notifications-settings"
+          }
+        ]
+      }
+    ]
+  }
+}
