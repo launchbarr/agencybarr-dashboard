@@ -70,12 +70,16 @@ def parse_statuspage_incidents(page):
         cut = body.find(' Resolved ')
         if cut > 0:
             body = body[:cut]
-        # the headline is the sentence before the explanation starts
-        title = re.split(r'\s+(?:From about|From \d|We are|We\'re|You may see)', body)[0]
-        title = re.split(r'(?<=[a-z])\.\s', title)[0]
-        title = title[:110].strip()
+        # headline first, then whatever the status page says about it
+        parts = re.split(r'\s+(?=From about|From \d|We are|We\'re|You may see|This is|Our team)', body, maxsplit=1)
+        title = parts[0].strip()
+        detail = parts[1].strip() if len(parts) > 1 else ""
+        title = re.split(r'(?<=[a-z])\.\s', title)[0][:110].strip()
+        detail = re.sub(r'\s+', ' ', detail)
+        if len(detail) > 240:
+            detail = detail[:240].rsplit(' ', 1)[0] + "."
         out.append({"date": m.group(1), "status": m.group(3),
-                    "open": m.group(3) != "Resolved", "title": title})
+                    "open": m.group(3) != "Resolved", "title": title, "what": detail})
         continue
         out.append({"date": m.group(1), "status": m.group(3),
                     "open": m.group(3) != "Resolved", "title": title})

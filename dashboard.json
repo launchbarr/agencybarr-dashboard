@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:34:57.001336+00:00",
+  "generated_at": "2026-12-06T20:35:11.431552+00:00",
   "date_label": "Sun 6 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -628,6 +628,7 @@
         "items": [
           {
             "title": "Degraded Performance on Billing products AI features running slower than usual",
+            "what": "From about 10:50 UTC today, some AI features have been slower than normal. You may see:Conversation AI: replies arriving late. Managed Agents: tasks taking longer to start or finish. Voice AI: calls taking a few extra seconds to be picked.",
             "source": "https://status.gohighlevel.com"
           }
         ]

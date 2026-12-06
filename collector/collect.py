@@ -90,7 +90,7 @@ def history_block(changes, incidents, days=7):
             continue
         day = i["date"].split(" ")[0] + " " + i["date"].split(" ")[1]
         found = next((x for x in days_out if x["date"] == day), None)
-        entry = {"title": i["title"], "source": "https://status.gohighlevel.com"}
+        entry = {"title": i["title"], "what": i.get("what", ""), "source": "https://status.gohighlevel.com"}
         if found:
             found["items"].insert(0, entry)
             found["kind"] = "mixed"
