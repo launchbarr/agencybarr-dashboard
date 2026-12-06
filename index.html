@@ -505,22 +505,6 @@
   html[data-theme="dark"] .switch .knob { transform:translateX(0); }
   html[data-theme="light"] .switch .knob { transform:translateX(30px); }
 
-  /* ---------- models: a short list of releases, not a feed ---------- */
-  .newsband { display:flex; flex-direction:column; gap:2px; margin-top:6px; }
-  .newsrow { display:flex; align-items:baseline; gap:14px; padding:11px 2px;
-             text-decoration:none; color:inherit; }
-  .newsrow .nv { flex:none; width:132px; font-family:'Manrope',sans-serif; font-weight:700;
-                 font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--dim); }
-  .newsrow .nt { flex:1; font-family:'Manrope',sans-serif; font-weight:600; font-size:15px; color:var(--ink); }
-  .newsrow .na { flex:none; color:var(--dim); display:flex; align-items:center; }
-  .newsrow .na svg { width:13px; height:13px; }
-  .newsrow:hover .nt { color:var(--mark); }
-  .newsrow:hover .na { color:var(--ink); }
-  @media (max-width:640px) {
-    .newsrow { flex-wrap:wrap; gap:3px 10px; }
-    .newsrow .nv { width:auto; }
-    .newsrow .nt { flex-basis:100%; }
-  }
 </style>
 </head>
 <body>
@@ -577,10 +561,10 @@
 
   
   <div class="statushead"><span class="seclabel">Models</span><span class="secrange" id="newswin">Last 21 days</span></div>
-  <div class="newsband" id="newsband"></div>
+  <div class="histband" id="newsband"></div>
 
   <div class="statushead"><span class="seclabel">History</span><span class="secrange" id="histwin">Last 7 days &middot; 1 incident, 10 changes</span></div>
-<section class="histband">
+<section class="histband" id="histband">
   <div class="kpis hkpis" role="tablist"><button class="cat hcat" data-cat="h-inc" role="tab"><span class="ct">Incident</span><b>1</b></button><button class="cat hcat" data-cat="hphone" role="tab"><span class="ct">Phone</span><b>5</b></button><button class="cat hcat" data-cat="hwhatsapp" role="tab"><span class="ct">WhatsApp</span><b>1</b></button><button class="cat hcat" data-cat="haistudio" role="tab"><span class="ct">AI Studio</span><b>1</b></button><button class="cat hcat" data-cat="hagency" role="tab"><span class="ct">Agency</span><b>1</b></button><button class="cat hcat" data-cat="haffiliates" role="tab"><span class="ct">Affiliates</span><b>1</b></button><button class="cat hcat" data-cat="hcalendars" role="tab"><span class="ct">Calendars</span><b>1</b></button></div>
   <div class="catpanel" data-cat="h-inc" hidden><div class="item"><span class="when">5 Dec</span><h2>Degraded performance on billing</h2><p>HighLevel reported slower AI features on 5 Dec. Conversation AI replies arrived late, Managed Agents took longer to start, and Voice AI calls were slow to pick up.</p><p class="benefit">It was resolved after 22 hours. Nothing on your side needs doing.</p><a class="srcdoc" href="https://status.gohighlevel.com" target="_blank" rel="noopener"><span>Read more</span><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a></div></div><div class="catpanel" data-cat="hphone" hidden><div class="item"><span class="when">4 Dec</span><h2>Calls spread across your numbers so they stop being marked as spam</h2><p>When one number makes too many calls, carriers mark it as spam and calls get declined before they ring. Best choice now picks a different number for every outbound call.</p><p class="benefit">Fewer of your calls get declined before they ring, so more of them actually connect.</p><a class="srcdoc" href="https://ideas.gohighlevel.com/changelog/keep-your-numbers-out-of-spam-with-best-choice-labs" target="_blank" rel="noopener"><span>Read more</span><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a></div><div class="item"><span class="when">4 Dec</span><h2>Your desk phone now shows the caller's name</h2><p>A desk phone used to show a number. It now shows the contact's name.</p><p class="benefit">Whoever picks up knows who is calling, so calls stop getting ignored.</p><a class="srcdoc" href="https://ideas.gohighlevel.com/changelog/calling-improvements-contact-names-on-desk-phones-plus-fixes" target="_blank" rel="noopener"><span>Read more</span><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a></div><div class="item"><span class="when">4 Dec</span><h2>The dialer reconnects itself if it drops</h2><p>If the dialer goes down, it reconnects on its own and tells you when it is back.</p><p class="benefit">A dropped dialer comes back on its own instead of quietly failing mid shift.</p><a class="srcdoc" href="https://ideas.gohighlevel.com/changelog/calling-improvements-contact-names-on-desk-phones-plus-fixes" target="_blank" rel="noopener"><span>Read more</span><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a></div><div class="item"><span class="when">4 Dec</span><h2>Voicemail and contact fixes</h2><p>Part of the same release. HighLevel fixed problems with voicemail and contacts.</p><p class="benefit">Fewer odd failures when leaving a voicemail or calling a saved contact.</p><a class="srcdoc" href="https://ideas.gohighlevel.com/changelog/calling-improvements-contact-names-on-desk-phones-plus-fixes" target="_blank" rel="noopener"><span>Read more</span><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a></div><div class="item"><span class="when">4 Dec</span><h2>IVR and call workflow fixes</h2><p>Part of the same release. HighLevel fixed problems with IVR calls and call workflows.</p><p class="benefit">Menus and routing behave as designed, so after hours callers reach the right place.</p><a class="srcdoc" href="https://ideas.gohighlevel.com/changelog/calling-improvements-contact-names-on-desk-phones-plus-fixes" target="_blank" rel="noopener"><span>Read more</span><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a></div></div><div class="catpanel" data-cat="hwhatsapp" hidden><div class="item"><span class="when">4 Dec</span><h2>Named handles for WhatsApp, so customers find you by name</h2><p>Each of your WhatsApp numbers gets a business username, an @handle, managed from the number's Profile tab. Until now a contact who hadn't saved your number saw only digits.</p><p class="benefit">Customers find you by name instead of a number, which is easier to remember and pass on.</p><a class="srcdoc" href="https://ideas.gohighlevel.com/changelog/whatsapp-business-usernames-now-in-highlevel" target="_blank" rel="noopener"><span>Read more</span><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a></div></div><div class="catpanel" data-cat="haistudio" hidden><div class="item"><span class="when">4 Dec</span><h2>Security patches for AI Studio apps</h2><p>New TanStack projects start on TanStack Start 1.0 with the latest runtimes. Existing projects get the security fixes automatically.</p><p class="benefit">Nothing to do on your side. Existing apps are patched, so you are not left exposed to a known flaw.</p><a class="srcdoc" href="https://ideas.gohighlevel.com/changelog/ai-studio-apps-security-updates-cve-patches" target="_blank" rel="noopener"><span>Read more</span><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a></div></div><div class="catpanel" data-cat="hagency" hidden><div class="item"><span class="when">4 Dec</span><h2>Ask AI answers your revenue questions</h2><p>Instead of reading charts, you can ask things like "am I making money?" or "which clients are least profitable?" and get an answer from your own dashboard numbers.</p><p class="benefit">When a client asks for a number mid call, you can answer without digging through a report.</p><a class="srcdoc" href="https://ideas.gohighlevel.com/changelog/ask-ai-now-answers-your-agency-dashboard-revenue-questions" target="_blank" rel="noopener"><span>Read more</span><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a></div></div>
 <div class="catpanel" data-cat="haffiliates" hidden><div class="item"><span class="when">3 Dec</span><h2>Affiliate webhooks, in beta</h2><p>Affiliates can now receive real time notifications when the customers they referred sign up, convert or churn.</p><p class="benefit">You can pay or reward affiliates automatically instead of reconciling commissions by hand.</p><a class="srcdoc" href="https://ideas.gohighlevel.com/changelog/affiliate-webhooks-beta-support-article" target="_blank" rel="noopener"><span>Read more</span><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a></div></div>
@@ -710,7 +694,7 @@
     }
 
     block('Today', document.querySelector('.col-main'), '.cat');
-    block('History', document.querySelector('.histband'), '.hcat');
+    block('History', document.getElementById('histband'), '.hcat');
 
     push('---', '');
     push(txt(document.querySelector('footer .copy')), '');
@@ -815,7 +799,7 @@
 
 
   var hcats = document.querySelectorAll('.hcat');
-  var hpanels = document.querySelectorAll('.histband .catpanel');
+  var hpanels = document.querySelectorAll('#histband .catpanel');
   hcats.forEach(function (b) {
     b.addEventListener('click', function () {
       var on = b.classList.contains('on');
@@ -823,7 +807,7 @@
       hpanels.forEach(function (p) { p.hidden = true; });
       if (!on) {
         b.classList.add('on');
-        var t = document.querySelector('.histband .catpanel[data-cat="' + b.dataset.cat + '"]');
+        var t = document.querySelector('#histband .catpanel[data-cat="' + b.dataset.cat + '"]');
         if (t) t.hidden = false;
       }
     });
@@ -957,27 +941,43 @@
     }
 
 
-    /* models */
+    /* models: one card per vendor, same pattern as history */
     var news = d.news && d.news.items ? d.news.items : [];
     var nb = document.getElementById('newsband');
     var nw = document.getElementById('newswin');
     if (nw && d.news && d.news.window) nw.textContent = d.news.window;
     if (nb) {
-      nb.innerHTML = news.map(function (n) {
-        var label = n.undated ? n.vendor : (n.vendor + ' \u00b7 ' + n.date);
-        return '<a class="newsrow" href="' + esc(n.url) + '" target="_blank" rel="noopener">'
-          + '<span class="nv">' + esc(label) + '</span>'
-          + '<span class="nt">' + esc(n.title) + '</span>'
-          + '<span class="na">' + ARROW + '</span></a>';
-      }).join('');
+      var byVendor = {}, order = [];
+      news.forEach(function (n) {
+        if (!byVendor[n.vendor]) { byVendor[n.vendor] = []; order.push(n.vendor); }
+        byVendor[n.vendor].push(n);
+      });
+      nb.innerHTML = '<div class="kpis">' + order.map(function (v) {
+        return '<button class="cat hcat" data-cat="nv' + esc(v.replace(/\s+/g, '')) + '" role="tab">'
+          + '<span class="ct">' + esc(v) + '</span><b>' + byVendor[v].length + '</b></button>';
+      }).join('') + '</div>';
+
+      order.forEach(function (v, i) {
+        var p = document.createElement('div');
+        p.className = 'catpanel';
+        p.setAttribute('data-cat', 'nv' + v.replace(/\s+/g, ''));
+        p.hidden = true;
+        p.innerHTML = byVendor[v].map(function (n) {
+          return '<div class="item">'
+            + (n.date ? '<span class="when">' + esc(n.date) + '</span>' : '')
+            + '<h2>' + esc(n.title) + '</h2>'
+            + '<a class="srcdoc" href="' + esc(n.url) + '" target="_blank" rel="noopener"><span>Read more</span>' + EXT + '</a></div>';
+        }).join('');
+        nb.appendChild(p);
+      });
     }
 
     /* history */
     var days = d.history && d.history.days ? d.history.days : [];
     var head = document.getElementById('histwin');
     if (head) head.textContent = d.history.window + ' \u00b7 ' + d.history.summary;
-    var hk = document.querySelector('.histband .kpis');
-    var hb = document.querySelector('.histband');
+    var hb = document.getElementById('histband');
+    var hk = hb ? hb.querySelector('.kpis') : null;
     if (hk && hb) {
       hk.innerHTML = days.map(function (day, i) {
         return '<button class="cat hcat" data-cat="h' + esc(day.date.replace(/\s+/g, '')) + '" role="tab"><span class="ct">' + esc(day.date) + '</span><b>' + day.items.length + '</b></button>';
