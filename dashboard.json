@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:22:13.730567+00:00",
+  "generated_at": "2026-12-06T23:30:05.588841+00:00",
   "date_label": "Sun 6 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -717,5 +717,51 @@
       }
     ]
   },
-  "content_hash": "15f00a101f2f588e"
+  "news": {
+    "window": "Last 21 days",
+    "items": [
+      {
+        "vendor": "AWS",
+        "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+        "date": "4 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+        "sort": "2026-12-04T21:43:00+00:00"
+      },
+      {
+        "vendor": "Google",
+        "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "date": "2 Dec",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "sort": "2026-12-02T17:00:00+00:00"
+      },
+      {
+        "vendor": "AWS",
+        "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+        "date": "1 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+        "sort": "2026-12-01T16:00:00+00:00"
+      },
+      {
+        "vendor": "Google",
+        "title": "Introducing Gemini 4 Neon",
+        "date": "18 Nov",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+        "sort": "2026-11-18T21:00:00+00:00"
+      },
+      {
+        "vendor": "Anthropic",
+        "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+        "date": "",
+        "url": "https://www.anthropic.com/news",
+        "sort": "2026-12-06T23:30:10.412779+00:00",
+        "undated": true
+      }
+    ],
+    "seen": {
+      "introducingclaudefable52andclaudemythos5": "",
+      "introducingclaudehaiku55": "",
+      "introducingclaudeopus55": ""
+    }
+  },
+  "content_hash": "78b3d42eec1e5228"
 }

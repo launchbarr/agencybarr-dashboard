@@ -6,7 +6,7 @@ serverless function. It writes one JSON file. The app only ever reads that file.
 """
 import json, os, sys, datetime, urllib.request, re, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sources import highlevel, openai, google, stripe, no_feed
+from sources import highlevel, openai, google, stripe, no_feed, ai_releases
 
 CHANGELOG = "https://ideas.gohighlevel.com/api/changelog/feed.rss"
 
@@ -123,10 +123,20 @@ def content_hash(payload):
         "sources": payload["sources"],
         "today": payload.get("today"),
         "history": payload["history"],
+        "news": payload.get("news", {}).get("items", []),
     }
-    blob = json.dumps(relevant, sort_keys=True, default=str).encode()
-    return hashlib.sha256(blob).hexdigest()[:16]
+    return hashlib.sha256(json.dumps(relevant, sort_keys=True, default=str).encode()).hexdigest()[:16]
 
+
+def unchanged(new, path):
+    """True when the file on disk already says the same thing, same day."""
+    try:
+        with open(path) as f:
+            old = json.load(f)
+    except Exception:
+        return False
+    return (old.get("content_hash") == new.get("content_hash")
+            and old.get("date_label") == new.get("date_label"))
 
 
 def build():
@@ -194,19 +204,16 @@ def build():
                              {"key": "new", "label": "New", "count": 0}]},
         "history": history_block(changes, hl.get("incidents", [])),
     }
+    try:
+        with open("dashboard.json") as f:
+            previous = json.load(f)
+    except Exception:
+        previous = {}
+    news, seen = ai_releases(days=21, previous=previous)
+    payload["news"] = {"window": "Last 21 days", "items": news, "seen": seen}
+
     payload["content_hash"] = content_hash(payload)
     return payload
-
-
-def unchanged(new, path):
-    """True when the file on disk already says the same thing, same day."""
-    try:
-        with open(path) as f:
-            old = json.load(f)
-    except Exception:
-        return False
-    return (old.get("content_hash") == new.get("content_hash")
-            and old.get("date_label") == new.get("date_label"))
 
 
 if __name__ == "__main__":

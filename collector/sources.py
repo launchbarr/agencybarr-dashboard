@@ -146,3 +146,100 @@ SOURCES = {
                               state=no_feed("https://localdirectory.ai")["state"], children=[]),
     "stripe":    lambda: dict(name="Stripe", status_url="https://status.stripe.com", **stripe()),
 }
+
+
+# ---------------------------------------------------------------- AI releases
+AI_FEEDS = [
+    ("OpenAI", "https://openai.com/news/rss.xml"),
+    ("Google", "https://blog.google/products/gemini/rss/"),
+    ("AWS", "https://aws.amazon.com/about-aws/whats-new/recent/feed/"),
+]
+
+MODEL_WORDS = ("gpt", "claude", "gemini", "ergo", "nova", "llama", "mistral", "qwen",
+               "grok", "deepseek", "gemma", "opus", "sonnet", "haiku", "glm",
+               "o1", "o3", "o4", "kimi", "minimax")
+RELEASE_WORDS = ("introducing", "announc", "launch", "release", "now available",
+                 "generally available", "in preview", " goes ga", "unveil")
+NOISE_WORDS = ("crypto", "policy", "funding", "careers", "hiring", "tutorial", "webinar",
+               "podcast", "customer story", "how to", "pricing update", "partnership")
+
+
+def _looks_like_release(title):
+    t = title.lower()
+    if any(n in t for n in NOISE_WORDS):
+        return False
+    return any(m in t for m in MODEL_WORDS) and any(r in t for r in RELEASE_WORDS)
+
+
+def _feed_date(s):
+    import email.utils, datetime as dt
+    try:
+        return email.utils.parsedate_to_datetime(s).astimezone(dt.timezone.utc)
+    except Exception:
+        return None
+
+
+def ai_releases(days=14, previous=None):
+    """New model launches from the vendors our members actually run on."""
+    import datetime as dt, re as _re, html as _html
+    now = dt.datetime.now(dt.timezone.utc)
+    cutoff = now - dt.timedelta(days=days)
+    out = []
+
+    for vendor, url in AI_FEEDS:
+        try:
+            x = get(url)
+        except Exception:
+            continue
+        for it in _re.findall(r'<item\b.*?</item>', x, _re.S)[:60]:
+            t = _re.search(r'<title>(.*?)</title>', it, _re.S)
+            l = _re.search(r'<link>(.*?)</link>', it, _re.S)
+            d = _re.search(r'<pubDate>(.*?)</pubDate>', it, _re.S)
+            if not (t and l and d):
+                continue
+            when = _feed_date(d.group(1).strip())
+            if not when or when < cutoff:
+                continue
+            title = _html.unescape(_re.sub(r'<!\[CDATA\[|\]\]>', '', t.group(1))).strip()
+            if not _looks_like_release(title):
+                continue
+            out.append({"vendor": vendor, "title": title, "date": when.strftime("%-d %b"),
+                        "url": l.group(1).strip(), "sort": when.isoformat()})
+
+    # Anthropic has no feed and no dates, so a headline counts the first time we see it
+    try:
+        x = get("https://www.anthropic.com/news")
+        seen = (previous or {}).get("news", {}).get("seen", {})
+        heads = _re.findall(r'<h[23][^>]*>([^<]{8,90})</h[23]>', x)[:8]
+        links = dict((_re.sub(r'[^a-z0-9]', '', h.lower())[:40], u)
+                     for h, u in zip(heads, ["https://www.anthropic.com/news"] * len(heads)))
+        for h in heads:
+            h = _html.unescape(h).strip()
+            if not h.lower().startswith("introducing"):
+                continue
+            key = _re.sub(r'[^a-z0-9]', '', h.lower())[:40]
+            first = seen.get(key, "")
+            out.append({"vendor": "Anthropic", "title": h, "date": first,
+                        "url": "https://www.anthropic.com/news", "sort": now.isoformat(),
+                        "undated": True, "_key": key})
+    except Exception:
+        pass
+
+    seen_index = {o["_key"]: o["date"] for o in out if o.get("_key")}
+    for o in out:
+        o.pop("_key", None)
+
+    # at most two per vendor, so one busy release week cannot crowd out the rest
+    dated_all = sorted([o for o in out if not o.get("undated")],
+                       key=lambda o: o.get("sort", ""), reverse=True)
+    per_vendor, dated = {}, []
+    for o in dated_all:
+        n = per_vendor.get(o["vendor"], 0)
+        if n >= 2:
+            continue
+        per_vendor[o["vendor"]] = n + 1
+        dated.append(o)
+        if len(dated) >= 4:
+            break
+    undated = [o for o in out if o.get("undated")][:1]
+    return dated + undated, seen_index
