@@ -114,6 +114,21 @@ def greeting_for(now):
     return "Morning" if hour < 12 else ("Afternoon" if hour < 17 else "Evening")
 
 
+
+def content_hash(payload):
+    """Fingerprint of everything a reader would notice, ignoring timestamps."""
+    import hashlib
+    relevant = {
+        "status": payload["status"],
+        "sources": payload["sources"],
+        "today": payload.get("today"),
+        "history": payload["history"],
+    }
+    blob = json.dumps(relevant, sort_keys=True, default=str).encode()
+    return hashlib.sha256(blob).hexdigest()[:16]
+
+
+
 def build():
     now = datetime.datetime.now(datetime.timezone.utc)
     hl = highlevel()
@@ -179,12 +194,27 @@ def build():
                              {"key": "new", "label": "New", "count": 0}]},
         "history": history_block(changes, hl.get("incidents", [])),
     }
+    payload["content_hash"] = content_hash(payload)
     return payload
+
+
+def unchanged(new, path):
+    """True when the file on disk already says the same thing, same day."""
+    try:
+        with open(path) as f:
+            old = json.load(f)
+    except Exception:
+        return False
+    return (old.get("content_hash") == new.get("content_hash")
+            and old.get("date_label") == new.get("date_label"))
 
 
 if __name__ == "__main__":
     out = build()
     path = sys.argv[1] if len(sys.argv) > 1 else "dashboard.json"
+    if "--skip-if-same" in sys.argv and unchanged(out, path):
+        print(f"unchanged, {path} left alone")
+        sys.exit(0)
     with open(path, "w") as f:
         json.dump(out, f, indent=2)
     print(f"wrote {path}")

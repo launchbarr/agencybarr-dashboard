@@ -2,7 +2,7 @@ name: dashboard-daily
 
 on:
   schedule:
-    - cron: "0 12 * * *"   # 06:00 America/Chicago
+    - cron: "7 * * * *"   # hourly, 7 past the hour; GitHub delays jobs queued on :00
   workflow_dispatch:
 
 jobs:
@@ -16,11 +16,12 @@ jobs:
         with:
           python-version: "3.11"
       - name: Collect
-        run: python collector/collect.py dashboard.json
-      - name: Commit the payload
+        run: python collector/collect.py dashboard.json --skip-if-same
+      - name: Commit only real change
         run: |
+          git add dashboard.json
+          git diff --cached --quiet && echo "nothing changed" && exit 0
           git config user.name "dashboard-bot"
           git config user.email "bot@agencybarr.com"
-          git add dashboard.json
-          git commit -m "daily payload $(date -u +%F)" || echo "no change"
+          git commit -m "payload $(date -u '+%Y-%m-%d %H:%M')"
           git push
