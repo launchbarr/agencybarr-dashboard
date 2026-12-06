@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:40:15.848217+00:00",
+  "generated_at": "2026-12-06T23:46:59.071719+00:00",
   "date_label": "Sun 6 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -718,7 +718,7 @@
     ]
   },
   "news": {
-    "window": "Last 21 days",
+    "window": "Last 7 days",
     "vendors": [
       "OpenAI",
       "Anthropic",
@@ -753,28 +753,12 @@
         "sort": "2026-12-01T16:00:00+00:00"
       },
       {
-        "vendor": "Google",
-        "title": "Introducing Gemini 4 Neon",
-        "date": "18 Nov",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-        "what": "Today, we\u2019re introducing Gemini 4 Neon",
-        "sort": "2026-11-18T21:00:00+00:00"
-      },
-      {
-        "vendor": "OpenAI",
-        "title": "Introducing GPT-6.2 Astra and Sol",
-        "date": "17 Nov",
-        "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-        "what": "Introducing GPT\u20116.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex,\u2026",
-        "sort": "2026-11-17T17:45:00+00:00"
-      },
-      {
         "vendor": "Anthropic",
         "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
         "date": "",
         "url": "https://www.anthropic.com/news",
         "what": "",
-        "sort": "2026-12-06T23:40:20.431422+00:00",
+        "sort": "2026-12-06T23:47:04.830265+00:00",
         "undated": true
       }
     ],
@@ -784,5 +768,5 @@
       "introducingclaudeopus55": ""
     }
   },
-  "content_hash": "bbd8b84a9688e9ad"
+  "content_hash": "ba9d0f125a15c773"
 }

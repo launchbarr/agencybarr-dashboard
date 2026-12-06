@@ -509,6 +509,9 @@
   /* preview line under a release headline, the way email preview text works */
   .preview { color:var(--muted); font-size:14px; line-height:1.5; margin:6px 0 0; max-width:74ch; }
   .empty { color:var(--dim); font-size:14px; margin:6px 0 14px; }
+
+  .hkpis .vlogo { display:block; width:20px; height:20px; margin:0 auto 7px; border-radius:5px;
+                  background:#fff; padding:2px; object-fit:contain; }
 </style>
 </head>
 <body>
@@ -564,9 +567,6 @@
   </div>
 
   
-  <div class="statushead"><span class="seclabel">Models</span><span class="secrange" id="newswin">Last 21 days</span></div>
-  <div class="histband" id="newsband"></div>
-
   <div class="statushead"><span class="seclabel">History</span><span class="secrange" id="histwin">Last 7 days &middot; 1 incident, 10 changes</span></div>
 <section class="histband" id="histband">
   <div class="kpis hkpis" role="tablist"><button class="cat hcat" data-cat="h-inc" role="tab"><span class="ct">Incident</span><b>1</b></button><button class="cat hcat" data-cat="hphone" role="tab"><span class="ct">Phone</span><b>5</b></button><button class="cat hcat" data-cat="hwhatsapp" role="tab"><span class="ct">WhatsApp</span><b>1</b></button><button class="cat hcat" data-cat="haistudio" role="tab"><span class="ct">AI Studio</span><b>1</b></button><button class="cat hcat" data-cat="hagency" role="tab"><span class="ct">Agency</span><b>1</b></button><button class="cat hcat" data-cat="haffiliates" role="tab"><span class="ct">Affiliates</span><b>1</b></button><button class="cat hcat" data-cat="hcalendars" role="tab"><span class="ct">Calendars</span><b>1</b></button></div>
@@ -574,6 +574,9 @@
 <div class="catpanel" data-cat="haffiliates" hidden><div class="item"><span class="when">3 Dec</span><h2>Affiliate webhooks, in beta</h2><p>Affiliates can now receive real time notifications when the customers they referred sign up, convert or churn.</p><p class="benefit">You can pay or reward affiliates automatically instead of reconciling commissions by hand.</p><a class="srcdoc" href="https://ideas.gohighlevel.com/changelog/affiliate-webhooks-beta-support-article" target="_blank" rel="noopener"><span>Read more</span><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a></div></div>
   <div class="catpanel" data-cat="hcalendars" hidden><div class="item"><span class="when">3 Dec</span><h2>Meeting room defaults and notifications</h2><p>Meeting Room Settings sets up automatic recording, transcription, default co-hosts and who gets in, once per room.</p><p class="benefit">Meetings start configured instead of being set up by hand every time.</p><a class="srcdoc" href="https://ideas.gohighlevel.com/changelog/meeting-room-default-notifications-settings" target="_blank" rel="noopener"><span>Read more</span><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a></div></div>
   </section>
+
+  <div class="statushead"><span class="seclabel">AI News</span><span class="secrange" id="newswin">Last 7 days</span></div>
+  <div class="histband" id="newsband"></div>
 
 <footer>
     <p class="copy">&copy; 2026 Agencybarr</p>
@@ -949,7 +952,11 @@
     var news = d.news && d.news.items ? d.news.items : [];
     var nb = document.getElementById('newsband');
     var nw = document.getElementById('newswin');
-    if (nw && d.news && d.news.window) nw.textContent = d.news.window;
+    if (nw && d.news) {
+      var total = news.length;
+      nw.textContent = (d.news.window || 'Last 7 days') + ' \u00b7 ' + total
+        + (total === 1 ? ' release' : ' releases');
+    }
     if (nb) {
       var vendors = (d.news && d.news.vendors) ? d.news.vendors.slice() : [];
       news.forEach(function (n) { if (vendors.indexOf(n.vendor) < 0) vendors.push(n.vendor); });
@@ -957,6 +964,7 @@
       nb.innerHTML = '<div class="kpis hkpis">' + vendors.map(function (v) {
         var n = news.filter(function (x) { return x.vendor === v; }).length;
         return '<button class="cat hcat" data-cat="nv' + esc(v.replace(/\s+/g, '')) + '" role="tab">'
+          + '<img class="vlogo" src="logos/' + esc(v.toLowerCase()) + '.png" alt="" loading="lazy">'
           + '<span class="ct">' + esc(v) + '</span><b>' + n + '</b></button>';
       }).join('') + '</div>';
 
@@ -972,7 +980,7 @@
             + '<h2>' + esc(n.title) + '</h2>'
             + (n.what ? '<p class="preview">' + esc(n.what) + '</p>' : '')
             + '<a class="srcdoc" href="' + esc(n.url) + '" target="_blank" rel="noopener"><span>Read more</span>' + EXT + '</a></div>';
-        }).join('') : '<p class="empty">Nothing from ' + esc(v) + ' in the last 21 days.</p>';
+        }).join('') : '<p class="empty">Nothing from ' + esc(v) + ' in the ' + esc((d.news.window || 'Last 7 days').toLowerCase()) + '.</p>';
         nb.appendChild(p);
       });
     }

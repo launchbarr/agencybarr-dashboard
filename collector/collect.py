@@ -209,8 +209,8 @@ def build():
             previous = json.load(f)
     except Exception:
         previous = {}
-    news, seen = ai_releases(days=21, previous=previous)
-    payload["news"] = {"window": "Last 21 days", "vendors": VENDORS, "items": news, "seen": seen}
+    news, seen = ai_releases(days=7, previous=previous)
+    payload["news"] = {"window": "Last 7 days", "vendors": VENDORS, "items": news, "seen": seen}
 
     payload["content_hash"] = content_hash(payload)
     return payload
