@@ -512,6 +512,13 @@
 
   .hkpis .vlogo { display:block; width:20px; height:20px; margin:0 auto 7px; border-radius:5px;
                   background:#fff; padding:2px; object-fit:contain; }
+
+  .hkpis .cl { display:block; font-family:'Manrope',sans-serif; font-weight:600; font-size:8.5px;
+               letter-spacing:.1em; text-transform:uppercase; color:var(--dim); margin-top:1px; }
+  /* nine labs need more room than seven dates */
+  #newsband .kpis { grid-template-columns:repeat(9,minmax(0,1fr)); }
+  @media (max-width:980px) { #newsband .kpis { grid-template-columns:repeat(5,minmax(0,1fr)); } }
+  @media (max-width:560px) { #newsband .kpis { grid-template-columns:repeat(3,minmax(0,1fr)); } }
 </style>
 </head>
 <body>
@@ -948,7 +955,7 @@
     }
 
 
-    /* models: one card per vendor, same pattern as history */
+    /* AI news: one card per vendor, same pattern as history */
     var news = d.news && d.news.items ? d.news.items : [];
     var nb = document.getElementById('newsband');
     var nw = document.getElementById('newswin');
@@ -959,20 +966,26 @@
     }
     if (nb) {
       var vendors = (d.news && d.news.vendors) ? d.news.vendors.slice() : [];
-      news.forEach(function (n) { if (vendors.indexOf(n.vendor) < 0) vendors.push(n.vendor); });
+      news.forEach(function (n) {
+        if (!vendors.some(function (v) { return v.key === n.vendor; })) {
+          vendors.push({ key: n.vendor, label: n.vendor, lab: "" });
+        }
+      });
 
       nb.innerHTML = '<div class="kpis hkpis">' + vendors.map(function (v) {
-        var n = news.filter(function (x) { return x.vendor === v; }).length;
-        return '<button class="cat hcat" data-cat="nv' + esc(v.replace(/\s+/g, '')) + '" role="tab">'
-          + '<img class="vlogo" src="logos/' + esc(v.toLowerCase()) + '.png" alt="" loading="lazy">'
-          + '<span class="ct">' + esc(v) + '</span><b>' + n + '</b></button>';
+        var n = news.filter(function (x) { return x.vendor === v.key; }).length;
+        return '<button class="cat hcat" data-cat="nv' + esc(v.key) + '" role="tab">'
+          + '<img class="vlogo" src="logos/' + esc(v.key) + '.png" alt="" loading="lazy">'
+          + '<span class="ct">' + esc(v.label) + '</span>'
+          + (v.lab ? '<span class="cl">' + esc(v.lab) + '</span>' : '')
+          + '<b>' + n + '</b></button>';
       }).join('') + '</div>';
 
       vendors.forEach(function (v) {
-        var rows = news.filter(function (x) { return x.vendor === v; });
+        var rows = news.filter(function (x) { return x.vendor === v.key; });
         var p = document.createElement('div');
         p.className = 'catpanel';
-        p.setAttribute('data-cat', 'nv' + v.replace(/\s+/g, ''));
+        p.setAttribute('data-cat', 'nv' + v.key);
         p.hidden = true;
         p.innerHTML = rows.length ? rows.map(function (n) {
           return '<div class="item">'
@@ -980,7 +993,7 @@
             + '<h2>' + esc(n.title) + '</h2>'
             + (n.what ? '<p class="preview">' + esc(n.what) + '</p>' : '')
             + '<a class="srcdoc" href="' + esc(n.url) + '" target="_blank" rel="noopener"><span>Read more</span>' + EXT + '</a></div>';
-        }).join('') : '<p class="empty">Nothing from ' + esc(v) + ' in the ' + esc((d.news.window || 'Last 7 days').toLowerCase()) + '.</p>';
+        }).join('') : '<p class="empty">Nothing from ' + esc(v.label) + ' in the ' + esc((d.news.window || 'Last 7 days').toLowerCase()) + '.</p>';
         nb.appendChild(p);
       });
     }

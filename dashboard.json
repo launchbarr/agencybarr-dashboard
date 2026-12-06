@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:46:59.071719+00:00",
+  "generated_at": "2026-12-06T23:52:34.710601+00:00",
   "date_label": "Sun 6 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -720,16 +720,55 @@
   "news": {
     "window": "Last 7 days",
     "vendors": [
-      "OpenAI",
-      "Anthropic",
-      "Google",
-      "Meta",
-      "xAI",
-      "AWS"
+      {
+        "key": "openai",
+        "label": "OpenAI",
+        "lab": ""
+      },
+      {
+        "key": "anthropic",
+        "label": "Anthropic",
+        "lab": ""
+      },
+      {
+        "key": "google",
+        "label": "Google",
+        "lab": ""
+      },
+      {
+        "key": "meta",
+        "label": "Meta",
+        "lab": ""
+      },
+      {
+        "key": "xai",
+        "label": "xAI",
+        "lab": ""
+      },
+      {
+        "key": "aws",
+        "label": "AWS",
+        "lab": ""
+      },
+      {
+        "key": "deepseek",
+        "label": "DeepSeek",
+        "lab": ""
+      },
+      {
+        "key": "kimi",
+        "label": "Kimi",
+        "lab": "Moonshot"
+      },
+      {
+        "key": "qwen",
+        "label": "Qwen",
+        "lab": "Alibaba"
+      }
     ],
     "items": [
       {
-        "vendor": "AWS",
+        "vendor": "aws",
         "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
         "date": "4 Dec",
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
@@ -737,7 +776,15 @@
         "sort": "2026-12-04T21:43:00+00:00"
       },
       {
-        "vendor": "Google",
+        "vendor": "qwen",
+        "title": "Alibaba's Qwen releases Qwen4-35B-A3B",
+        "date": "4 Dec",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemhjMzVzQWo3ZEI4ZF9fQ25tanAyVzVmRmtUa3cxM0p1YXhnRVBCeFVldW9GRHJieUJGRUpDWWJTdDRkYWNNMVRlVm9YMDBVVUNpSjFSTXQ3R1F0YnNEQ3h2ZVFsMml5LW10X2cteWhwZF93ZWxaMFBGMFhLcmdUNU5BR00wTXhQS0QzWnB4b2xWRzgybUZV?oc=5",
+        "what": "Alibaba's Qwen releases Qwen4-35B",
+        "sort": "2026-12-04T13:41:49+00:00"
+      },
+      {
+        "vendor": "google",
         "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
         "date": "2 Dec",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
@@ -745,7 +792,23 @@
         "sort": "2026-12-02T17:00:00+00:00"
       },
       {
-        "vendor": "AWS",
+        "vendor": "qwen",
+        "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+        "date": "2 Dec",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5",
+        "what": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work MarkTechPost",
+        "sort": "2026-12-02T13:42:13+00:00"
+      },
+      {
+        "vendor": "meta",
+        "title": "Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed?",
+        "date": "1 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xREdXajRJcG01VmcwX1BnTks1RUVacmtmZEg0VDI2eU1fMFNfU1ppQlVvY2tmRnlXQndSVFo3UWJpVXVqUXJvZDhHM3RBSW5iNGlqdFNNZmhDNV9TREd6T3R3aTFzQQ?oc=5",
+        "what": "Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed? Mashable",
+        "sort": "2026-12-01T22:53:19+00:00"
+      },
+      {
+        "vendor": "aws",
         "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
         "date": "1 Dec",
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
@@ -753,12 +816,12 @@
         "sort": "2026-12-01T16:00:00+00:00"
       },
       {
-        "vendor": "Anthropic",
+        "vendor": "anthropic",
         "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
         "date": "",
         "url": "https://www.anthropic.com/news",
         "what": "",
-        "sort": "2026-12-06T23:47:04.830265+00:00",
+        "sort": "2026-12-06T23:52:40.161171+00:00",
         "undated": true
       }
     ],
@@ -768,5 +831,5 @@
       "introducingclaudeopus55": ""
     }
   },
-  "content_hash": "ba9d0f125a15c773"
+  "content_hash": "90f681eef118709f"
 }

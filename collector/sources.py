@@ -149,36 +149,56 @@ SOURCES = {
 
 
 # ---------------------------------------------------------------- AI releases
-VENDORS = ["OpenAI", "Anthropic", "Google", "Meta", "xAI", "AWS"]
+# key, label, lab, alternate names the press uses
+VENDOR_SPECS = [
+    ("openai", "OpenAI", "", ["OpenAI"]),
+    ("anthropic", "Anthropic", "", ["Anthropic"]),
+    ("google", "Google", "", ["Google"]),
+    ("meta", "Meta", "", ["Meta"]),
+    ("xai", "xAI", "", ["xAI"]),
+    ("aws", "AWS", "", ["AWS"]),
+    ("deepseek", "DeepSeek", "", ["DeepSeek"]),
+    ("kimi", "Kimi", "Moonshot", ["Kimi", "Moonshot"]),
+    ("qwen", "Qwen", "Alibaba", ["Qwen", "Alibaba"]),
+]
+VENDORS = [{"key": k, "label": l, "lab": lab} for k, l, lab, _ in VENDOR_SPECS]
 
 AI_FEEDS = [
-    ("OpenAI", "https://openai.com/news/rss.xml"),
-    ("Google", "https://blog.google/products/gemini/rss/"),
-    ("AWS", "https://aws.amazon.com/about-aws/whats-new/recent/feed/"),
+    ("openai", "https://openai.com/news/rss.xml"),
+    ("google", "https://blog.google/products/gemini/rss/"),
+    ("aws", "https://aws.amazon.com/about-aws/whats-new/recent/feed/"),
 ]
 
 # these two block direct access, so their own published items come via news search
 NEWS_SEARCH = [
-    ("Meta", '"Meta AI" OR Muse OR Llama'),
-    ("xAI", '"xAI" OR Grok'),
-    ("OpenAI", '"OpenAI" GPT'),
+    ("meta", '"Meta AI" OR Muse OR Llama', ["Meta"]),
+    ("xai", '"xAI" OR Grok', ["xAI"]),
+    ("openai", '"OpenAI" GPT', ["OpenAI"]),
+    ("deepseek", 'DeepSeek model OR "DeepSeek V"', ["DeepSeek"]),
+    ("kimi", 'Kimi Moonshot model', ["Kimi", "Moonshot"]),
+    ("qwen", 'Qwen Alibaba model', ["Qwen", "Alibaba"]),
 ]
 
 MODEL_WORDS = ("gpt", "claude", "gemini", "ergo", "nova", "llama", "mistral", "qwen",
-               "grok", "deepseek", "gemma", "opus", "sonnet", "haiku", "glm", "muse",
-               "o1", "o3", "o4", "kimi", "minimax", "astra", "sol")
+               "grok", "deepseek", "gemma", "opus", "sonnet", "haiku", "glm", "muse", "qwen",
+               "o1", "o3", "o4", "kimi", "moonshot", "minimax", "astra", "sol")
 RELEASE_WORDS = ("introducing", "announc", "launch", "release", "now available",
                  "generally available", "in preview", " goes ga", "unveil", "ships", "debut")
 NOISE_WORDS = ("crypto", "policy", "funding", "careers", "hiring", "tutorial", "webinar",
                "podcast", "customer story", "how to", "pricing update", "partnership",
-               "stock", "shares", "lawsuit", "review", "chatgpt for", "for sales")
+               "stock", "shares", "lawsuit", "review", "chatgpt for", "for sales",
+               "release dates", "what is", "explained", "guide", "weighs", "safety",
+               "risk", "revenue", "reportedly", "rumour", "rumor", "vs ", "comparison",
+               "benchmark", "cheaper than", "limits", "ollama", "every ", "list of", "withhold")
 
 
 def _looks_like_release(title):
     t = title.lower()
     if any(n in t for n in NOISE_WORDS):
         return False
-    return any(m in t for m in MODEL_WORDS) and any(r in t for r in RELEASE_WORDS)
+    has_model = any(re.search(r"\b" + re.escape(m) + r"\b", t) for m in MODEL_WORDS)
+    has_release = any(r in t for r in RELEASE_WORDS)
+    return has_model and has_release
 
 
 def _feed_date(s):
@@ -224,7 +244,7 @@ def _from_feed(vendor, url, cutoff, out):
                     "url": l.group(1).strip(), "what": _blurb(it), "sort": when.isoformat()})
 
 
-def _from_search(vendor, query, cutoff, out):
+def _from_search(vendor, query, names, cutoff, out):
     import urllib.parse
     url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(query)
            + "&hl=en-US&gl=US&ceid=US:en")
@@ -243,11 +263,13 @@ def _from_search(vendor, query, cutoff, out):
             continue
         title = html.unescape(re.sub(r'<!\[CDATA\[|\]\]>', '', t.group(1))).strip()
         # only what the vendor itself published: these feeds end in " - Source"
-        if not re.search(r'[-\u2013]\s*(' + re.escape(vendor) + r')(\s|$)', title, re.I):
+        # these labs are covered by outlets rather than their own blog, so a mention
+        # plus release language is the signal; the noise list keeps explainers out
+        if not any(n.lower() in title[:70].lower() for n in names):
             continue
         if not _looks_like_release(title):
             continue
-        clean = re.sub(r'\s*[-\u2013]\s*' + re.escape(vendor) + r'\s*$', '', title, flags=re.I)
+        clean = re.sub(r'\s*[-\u2013]\s*[^-\u2013]{1,40}$', '', title).strip()
         out.append({"vendor": vendor, "title": clean, "date": when.strftime("%-d %b"),
                     "url": l.group(1).strip(), "what": _blurb(it), "sort": when.isoformat()})
 
@@ -261,8 +283,8 @@ def ai_releases(days=21, previous=None):
 
     for vendor, url in AI_FEEDS:
         _from_feed(vendor, url, cutoff, out)
-    for vendor, query in NEWS_SEARCH:
-        _from_search(vendor, query, cutoff, out)
+    for vendor, query, names in NEWS_SEARCH:
+        _from_search(vendor, query, names, cutoff, out)
 
     # Anthropic has no feed and no dates, so a headline counts the first time we see it
     try:
@@ -274,7 +296,7 @@ def ai_releases(days=21, previous=None):
             if not h.lower().startswith("introducing"):
                 continue
             key = re.sub(r'[^a-z0-9]', '', h.lower())[:40]
-            out.append({"vendor": "Anthropic", "title": h, "date": seen.get(key, ""),
+            out.append({"vendor": "anthropic", "title": h, "date": seen.get(key, ""),
                         "url": "https://www.anthropic.com/news", "what": "",
                         "sort": now.isoformat(), "undated": True, "_key": key})
     except Exception:
