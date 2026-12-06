@@ -6,7 +6,7 @@ serverless function. It writes one JSON file. The app only ever reads that file.
 """
 import json, os, sys, datetime, urllib.request, re, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sources import highlevel, openai, google, stripe, no_feed, ai_releases
+from sources import highlevel, openai, google, stripe, no_feed, ai_releases, VENDORS
 
 CHANGELOG = "https://ideas.gohighlevel.com/api/changelog/feed.rss"
 
@@ -210,7 +210,7 @@ def build():
     except Exception:
         previous = {}
     news, seen = ai_releases(days=21, previous=previous)
-    payload["news"] = {"window": "Last 21 days", "items": news, "seen": seen}
+    payload["news"] = {"window": "Last 21 days", "vendors": VENDORS, "items": news, "seen": seen}
 
     payload["content_hash"] = content_hash(payload)
     return payload

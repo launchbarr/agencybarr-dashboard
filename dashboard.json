@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:30:05.588841+00:00",
+  "generated_at": "2026-12-06T23:40:15.848217+00:00",
   "date_label": "Sun 6 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -719,12 +719,21 @@
   },
   "news": {
     "window": "Last 21 days",
+    "vendors": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Meta",
+      "xAI",
+      "AWS"
+    ],
     "items": [
       {
         "vendor": "AWS",
         "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
         "date": "4 Dec",
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+        "what": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games,\u2026",
         "sort": "2026-12-04T21:43:00+00:00"
       },
       {
@@ -732,6 +741,7 @@
         "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
         "date": "2 Dec",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "what": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
         "sort": "2026-12-02T17:00:00+00:00"
       },
       {
@@ -739,6 +749,7 @@
         "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
         "date": "1 Dec",
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+        "what": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast\u2026",
         "sort": "2026-12-01T16:00:00+00:00"
       },
       {
@@ -746,14 +757,24 @@
         "title": "Introducing Gemini 4 Neon",
         "date": "18 Nov",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+        "what": "Today, we\u2019re introducing Gemini 4 Neon",
         "sort": "2026-11-18T21:00:00+00:00"
+      },
+      {
+        "vendor": "OpenAI",
+        "title": "Introducing GPT-6.2 Astra and Sol",
+        "date": "17 Nov",
+        "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+        "what": "Introducing GPT\u20116.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex,\u2026",
+        "sort": "2026-11-17T17:45:00+00:00"
       },
       {
         "vendor": "Anthropic",
         "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
         "date": "",
         "url": "https://www.anthropic.com/news",
-        "sort": "2026-12-06T23:30:10.412779+00:00",
+        "what": "",
+        "sort": "2026-12-06T23:40:20.431422+00:00",
         "undated": true
       }
     ],
@@ -763,5 +784,5 @@
       "introducingclaudeopus55": ""
     }
   },
-  "content_hash": "78b3d42eec1e5228"
+  "content_hash": "bbd8b84a9688e9ad"
 }

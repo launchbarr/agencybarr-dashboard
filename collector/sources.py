@@ -149,19 +149,29 @@ SOURCES = {
 
 
 # ---------------------------------------------------------------- AI releases
+VENDORS = ["OpenAI", "Anthropic", "Google", "Meta", "xAI", "AWS"]
+
 AI_FEEDS = [
     ("OpenAI", "https://openai.com/news/rss.xml"),
     ("Google", "https://blog.google/products/gemini/rss/"),
     ("AWS", "https://aws.amazon.com/about-aws/whats-new/recent/feed/"),
 ]
 
+# these two block direct access, so their own published items come via news search
+NEWS_SEARCH = [
+    ("Meta", '"Meta AI" OR Muse OR Llama'),
+    ("xAI", '"xAI" OR Grok'),
+    ("OpenAI", '"OpenAI" GPT'),
+]
+
 MODEL_WORDS = ("gpt", "claude", "gemini", "ergo", "nova", "llama", "mistral", "qwen",
-               "grok", "deepseek", "gemma", "opus", "sonnet", "haiku", "glm",
-               "o1", "o3", "o4", "kimi", "minimax")
+               "grok", "deepseek", "gemma", "opus", "sonnet", "haiku", "glm", "muse",
+               "o1", "o3", "o4", "kimi", "minimax", "astra", "sol")
 RELEASE_WORDS = ("introducing", "announc", "launch", "release", "now available",
-                 "generally available", "in preview", " goes ga", "unveil")
+                 "generally available", "in preview", " goes ga", "unveil", "ships", "debut")
 NOISE_WORDS = ("crypto", "policy", "funding", "careers", "hiring", "tutorial", "webinar",
-               "podcast", "customer story", "how to", "pricing update", "partnership")
+               "podcast", "customer story", "how to", "pricing update", "partnership",
+               "stock", "shares", "lawsuit", "review", "chatgpt for", "for sales")
 
 
 def _looks_like_release(title):
@@ -179,57 +189,101 @@ def _feed_date(s):
         return None
 
 
-def ai_releases(days=14, previous=None):
+def _blurb(item, limit=150):
+    """The feed's own description, trimmed to a preview line."""
+    d = re.search(r'<description>(.*?)</description>', item, re.S)
+    if not d:
+        return ""
+    t = html.unescape(re.sub(r'<!\[CDATA\[|\]\]>', '', d.group(1)))
+    t = html.unescape(re.sub(r'<[^>]+>', ' ', t))
+    t = re.sub(r'\s+', ' ', t).strip()
+    t = re.sub(r'\s*[-–]\s*[^-–]{0,40}$', '', t)   # trailing " - Source" from news
+    if len(t) > limit:
+        t = t[:limit].rsplit(' ', 1)[0] + "\u2026"
+    return t
+
+
+def _from_feed(vendor, url, cutoff, out):
+    try:
+        x = get(url)
+    except Exception:
+        return
+    for it in re.findall(r'<item\b.*?</item>', x, re.S)[:80]:
+        t = re.search(r'<title>(.*?)</title>', it, re.S)
+        l = re.search(r'<link>(.*?)</link>', it, re.S)
+        d = re.search(r'<pubDate>(.*?)</pubDate>', it, re.S)
+        if not (t and l and d):
+            continue
+        when = _feed_date(d.group(1).strip())
+        if not when or when < cutoff:
+            continue
+        title = html.unescape(re.sub(r'<!\[CDATA\[|\]\]>', '', t.group(1))).strip()
+        if not _looks_like_release(title):
+            continue
+        out.append({"vendor": vendor, "title": title, "date": when.strftime("%-d %b"),
+                    "url": l.group(1).strip(), "what": _blurb(it), "sort": when.isoformat()})
+
+
+def _from_search(vendor, query, cutoff, out):
+    import urllib.parse
+    url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(query)
+           + "&hl=en-US&gl=US&ceid=US:en")
+    try:
+        x = get(url)
+    except Exception:
+        return
+    for it in re.findall(r'<item\b.*?</item>', x, re.S)[:40]:
+        t = re.search(r'<title>(.*?)</title>', it, re.S)
+        l = re.search(r'<link>(.*?)</link>', it, re.S)
+        d = re.search(r'<pubDate>(.*?)</pubDate>', it, re.S)
+        if not (t and l and d):
+            continue
+        when = _feed_date(d.group(1).strip())
+        if not when or when < cutoff:
+            continue
+        title = html.unescape(re.sub(r'<!\[CDATA\[|\]\]>', '', t.group(1))).strip()
+        # only what the vendor itself published: these feeds end in " - Source"
+        if not re.search(r'[-\u2013]\s*(' + re.escape(vendor) + r')(\s|$)', title, re.I):
+            continue
+        if not _looks_like_release(title):
+            continue
+        clean = re.sub(r'\s*[-\u2013]\s*' + re.escape(vendor) + r'\s*$', '', title, flags=re.I)
+        out.append({"vendor": vendor, "title": clean, "date": when.strftime("%-d %b"),
+                    "url": l.group(1).strip(), "what": _blurb(it), "sort": when.isoformat()})
+
+
+def ai_releases(days=21, previous=None):
     """New model launches from the vendors our members actually run on."""
-    import datetime as dt, re as _re, html as _html
+    import datetime as dt
     now = dt.datetime.now(dt.timezone.utc)
     cutoff = now - dt.timedelta(days=days)
     out = []
 
     for vendor, url in AI_FEEDS:
-        try:
-            x = get(url)
-        except Exception:
-            continue
-        for it in _re.findall(r'<item\b.*?</item>', x, _re.S)[:60]:
-            t = _re.search(r'<title>(.*?)</title>', it, _re.S)
-            l = _re.search(r'<link>(.*?)</link>', it, _re.S)
-            d = _re.search(r'<pubDate>(.*?)</pubDate>', it, _re.S)
-            if not (t and l and d):
-                continue
-            when = _feed_date(d.group(1).strip())
-            if not when or when < cutoff:
-                continue
-            title = _html.unescape(_re.sub(r'<!\[CDATA\[|\]\]>', '', t.group(1))).strip()
-            if not _looks_like_release(title):
-                continue
-            out.append({"vendor": vendor, "title": title, "date": when.strftime("%-d %b"),
-                        "url": l.group(1).strip(), "sort": when.isoformat()})
+        _from_feed(vendor, url, cutoff, out)
+    for vendor, query in NEWS_SEARCH:
+        _from_search(vendor, query, cutoff, out)
 
     # Anthropic has no feed and no dates, so a headline counts the first time we see it
     try:
         x = get("https://www.anthropic.com/news")
         seen = (previous or {}).get("news", {}).get("seen", {})
-        heads = _re.findall(r'<h[23][^>]*>([^<]{8,90})</h[23]>', x)[:8]
-        links = dict((_re.sub(r'[^a-z0-9]', '', h.lower())[:40], u)
-                     for h, u in zip(heads, ["https://www.anthropic.com/news"] * len(heads)))
+        heads = re.findall(r'<h[23][^>]*>([^<]{8,90})</h[23]>', x)[:8]
         for h in heads:
-            h = _html.unescape(h).strip()
+            h = html.unescape(h).strip()
             if not h.lower().startswith("introducing"):
                 continue
-            key = _re.sub(r'[^a-z0-9]', '', h.lower())[:40]
-            first = seen.get(key, "")
-            out.append({"vendor": "Anthropic", "title": h, "date": first,
-                        "url": "https://www.anthropic.com/news", "sort": now.isoformat(),
-                        "undated": True, "_key": key})
+            key = re.sub(r'[^a-z0-9]', '', h.lower())[:40]
+            out.append({"vendor": "Anthropic", "title": h, "date": seen.get(key, ""),
+                        "url": "https://www.anthropic.com/news", "what": "",
+                        "sort": now.isoformat(), "undated": True, "_key": key})
     except Exception:
-        pass
+        seen = {}
 
     seen_index = {o["_key"]: o["date"] for o in out if o.get("_key")}
     for o in out:
         o.pop("_key", None)
 
-    # at most two per vendor, so one busy release week cannot crowd out the rest
     dated_all = sorted([o for o in out if not o.get("undated")],
                        key=lambda o: o.get("sort", ""), reverse=True)
     per_vendor, dated = {}, []
@@ -239,7 +293,7 @@ def ai_releases(days=14, previous=None):
             continue
         per_vendor[o["vendor"]] = n + 1
         dated.append(o)
-        if len(dated) >= 4:
+        if len(dated) >= 6:
             break
     undated = [o for o in out if o.get("undated")][:1]
     return dated + undated, seen_index

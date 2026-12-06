@@ -505,6 +505,10 @@
   html[data-theme="dark"] .switch .knob { transform:translateX(0); }
   html[data-theme="light"] .switch .knob { transform:translateX(30px); }
 
+
+  /* preview line under a release headline, the way email preview text works */
+  .preview { color:var(--muted); font-size:14px; line-height:1.5; margin:6px 0 0; max-width:74ch; }
+  .empty { color:var(--dim); font-size:14px; margin:6px 0 14px; }
 </style>
 </head>
 <body>
@@ -947,27 +951,28 @@
     var nw = document.getElementById('newswin');
     if (nw && d.news && d.news.window) nw.textContent = d.news.window;
     if (nb) {
-      var byVendor = {}, order = [];
-      news.forEach(function (n) {
-        if (!byVendor[n.vendor]) { byVendor[n.vendor] = []; order.push(n.vendor); }
-        byVendor[n.vendor].push(n);
-      });
-      nb.innerHTML = '<div class="kpis">' + order.map(function (v) {
+      var vendors = (d.news && d.news.vendors) ? d.news.vendors.slice() : [];
+      news.forEach(function (n) { if (vendors.indexOf(n.vendor) < 0) vendors.push(n.vendor); });
+
+      nb.innerHTML = '<div class="kpis hkpis">' + vendors.map(function (v) {
+        var n = news.filter(function (x) { return x.vendor === v; }).length;
         return '<button class="cat hcat" data-cat="nv' + esc(v.replace(/\s+/g, '')) + '" role="tab">'
-          + '<span class="ct">' + esc(v) + '</span><b>' + byVendor[v].length + '</b></button>';
+          + '<span class="ct">' + esc(v) + '</span><b>' + n + '</b></button>';
       }).join('') + '</div>';
 
-      order.forEach(function (v, i) {
+      vendors.forEach(function (v) {
+        var rows = news.filter(function (x) { return x.vendor === v; });
         var p = document.createElement('div');
         p.className = 'catpanel';
         p.setAttribute('data-cat', 'nv' + v.replace(/\s+/g, ''));
         p.hidden = true;
-        p.innerHTML = byVendor[v].map(function (n) {
+        p.innerHTML = rows.length ? rows.map(function (n) {
           return '<div class="item">'
             + (n.date ? '<span class="when">' + esc(n.date) + '</span>' : '')
             + '<h2>' + esc(n.title) + '</h2>'
+            + (n.what ? '<p class="preview">' + esc(n.what) + '</p>' : '')
             + '<a class="srcdoc" href="' + esc(n.url) + '" target="_blank" rel="noopener"><span>Read more</span>' + EXT + '</a></div>';
-        }).join('');
+        }).join('') : '<p class="empty">Nothing from ' + esc(v) + ' in the last 21 days.</p>';
         nb.appendChild(p);
       });
     }
