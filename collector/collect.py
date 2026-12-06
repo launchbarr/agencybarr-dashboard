@@ -31,14 +31,48 @@ def changelog_items(days=7, now=None):
             continue
         if when < cutoff:
             continue
+        desc = summarise(item)
         out.append({
             "date": when.strftime("%-d %b"),
             "published": when.isoformat(),
             "title": html.unescape(re.sub(r'<!\[CDATA\[|\]\]>', '', title.group(1))).strip(),
+            "what": desc,
             "source": link.group(1).strip(),
         })
     return out
 
+
+
+
+def summarise(item, limit=230):
+    """The changelog body, minus the release preamble and the section headings."""
+    d = re.search(r'<description>(.*?)</description>', item, re.S)
+    if not d:
+        return ""
+    text = html.unescape(re.sub(r'<!\[CDATA\[|\]\]>', '', d.group(1)))
+    text = html.unescape(re.sub(r'<[^>]+>', ' ', text))
+    text = re.sub(r'\s+', ' ', text).strip()
+
+    # leading markdown and emoji
+    text = re.sub(r'^[\s#*\u2000-\u3300\U0001F300-\U0001FAFF]+', '', text)
+
+    # release date, when there is one
+    text = re.sub(r'^\d{1,2}(?:st|nd|rd|th)?(?:\s+of)?\s+\w+(?:\s+to\s+\d{1,2}(?:st|nd|rd|th)?(?:\s+of)?\s+\w+)?,?\s+\d{4}\s*', '', text)
+
+    # the availability line ends at a known phrase, not at a full stop
+    text = re.sub(r'^.*?(?:No setup needed|Admins turn it on|No configuration needed|No action needed)\s+', '', text, count=1)
+
+    # stop before the structured sections
+    text = re.split(r"What'?s new|What’s new|\s##\s|Key changes|Summary|📌|🚀", text)[0].strip()
+
+    out = ""
+    for part in re.split(r'(?<=[.!?])\s+', text):
+        if not part:
+            continue
+        if out and len(out) + len(part) + 1 > limit:
+            break
+        out = (out + " " + part).strip()
+    return out
 
 
 def history_block(changes, incidents, days=7):
