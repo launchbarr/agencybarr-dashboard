@@ -519,6 +519,19 @@
   #newsband .kpis { grid-template-columns:repeat(9,minmax(0,1fr)); }
   @media (max-width:980px) { #newsband .kpis { grid-template-columns:repeat(5,minmax(0,1fr)); } }
   @media (max-width:560px) { #newsband .kpis { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+
+  /* ---------- cohesion: every card carries a mark ---------- */
+  .slogo { width:22px; height:22px; border-radius:5px; object-fit:contain; flex:none; }
+  .cardicon { display:block; width:18px; height:18px; margin:0 auto 7px; color:var(--dim); }
+  .hcat .cardicon { width:14px; height:14px; margin-bottom:5px; }
+  /* AI updates: number on top, then mark beside the stacked names */
+  .hcat.news { display:flex; flex-direction:column; align-items:center; gap:0; }
+  .hcat.news b { order:0; margin:0 0 8px; }
+  .hcat.news .nrow { order:1; display:flex; align-items:center; gap:8px; min-width:0; }
+  .hcat.news .nstack { display:flex; flex-direction:column; align-items:flex-start; min-width:0; }
+  .hcat.news .ct { text-align:left; }
+  .hcat.news .cl { text-align:left; }
+  .hcat.news .vlogo { margin:0; width:18px; height:18px; }
 </style>
 </head>
 <body>
@@ -582,7 +595,7 @@
   <div class="catpanel" data-cat="hcalendars" hidden><div class="item"><span class="when">3 Dec</span><h2>Meeting room defaults and notifications</h2><p>Meeting Room Settings sets up automatic recording, transcription, default co-hosts and who gets in, once per room.</p><p class="benefit">Meetings start configured instead of being set up by hand every time.</p><a class="srcdoc" href="https://ideas.gohighlevel.com/changelog/meeting-room-default-notifications-settings" target="_blank" rel="noopener"><span>Read more</span><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a></div></div>
   </section>
 
-  <div class="statushead"><span class="seclabel">AI News</span><span class="secrange" id="newswin">Last 7 days</span></div>
+  <div class="statushead"><span class="seclabel">AI Updates</span><span class="secrange" id="newswin">Last 7 days</span></div>
   <div class="histband" id="newsband"></div>
 
 <footer>
@@ -880,6 +893,13 @@
   var ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>';
   var EXT = '<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>';
 
+  var ICON = {
+    agency: '<svg class="cardicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V6l7-3 7 3v15"/><path d="M9 10h1M14 10h1M9 14h1M14 14h1M9 18h1M14 18h1"/></svg>',
+    client: '<svg class="cardicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>',
+    'new': '<svg class="cardicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/><path d="M12 3l2 5-2-1-2 1 2-5z"/></svg>',
+    calendar: '<svg class="cardicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>'
+  };
+
   function lamp(state) { return state && state !== 'ok' ? ' bad' : ''; }
   function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]; }); }
 
@@ -921,7 +941,11 @@
       (d.sources || []).forEach(function (s) {
         var card = document.createElement('div');
         card.className = 'src';
-        card.innerHTML = '<button class="srcmain" data-src="' + esc(s.key) + '"><span class="lamp' + lamp(s.state) + '"></span><span class="snm">' + esc(s.name) + '</span></button>'
+        card.innerHTML = '<button class="srcmain" data-src="' + esc(s.key) + '">'
+          + (s.logo ? '<img class="slogo" src="' + esc(s.logo) + '" alt="">' : '<span class="lamp' + lamp(s.state) + '"></span>')
+          + '<span class="snm">' + esc(s.name) + '</span>'
+          + (s.logo ? '<span class="lamp' + lamp(s.state) + ' slamp"></span>' : '')
+          + '</button>'
           + '<a class="srclink" href="' + esc(s.status_url) + '" target="_blank" rel="noopener" aria-label="Open ' + esc(s.name) + '">' + ARROW + '</a>';
         grid.appendChild(card);
 
@@ -941,7 +965,9 @@
     var colMain = document.querySelector('.col-main');
     if (kpis && colMain) {
       kpis.innerHTML = todayCards.map(function (c) {
-        return '<button class="cat" data-cat="' + esc(c.key) + '" role="tab"><span class="ct">' + esc(c.label) + '</span><b>' + (c.count || 0) + '</b></button>';
+        return '<button class="cat" data-cat="' + esc(c.key) + '" role="tab">'
+          + (ICON[c.key] || '')
+          + '<span class="ct">' + esc(c.label) + '</span><b>' + (c.count || 0) + '</b></button>';
       }).join('');
       colMain.querySelectorAll('.catpanel').forEach(function (p) { p.remove(); });
       todayCards.forEach(function (c) {
@@ -974,11 +1000,12 @@
 
       nb.innerHTML = '<div class="kpis hkpis">' + vendors.map(function (v) {
         var n = news.filter(function (x) { return x.vendor === v.key; }).length;
-        return '<button class="cat hcat" data-cat="nv' + esc(v.key) + '" role="tab">'
-          + '<img class="vlogo" src="logos/' + esc(v.key) + '.png" alt="" loading="lazy">'
-          + '<span class="ct">' + esc(v.label) + '</span>'
+        return '<button class="cat hcat news" data-cat="nv' + esc(v.key) + '" role="tab">'
+          + '<b>' + n + '</b>'
+          + '<span class="nrow"><img class="vlogo" src="logos/' + esc(v.key) + '.png" alt="" loading="lazy">'
+          + '<span class="nstack"><span class="ct">' + esc(v.label) + '</span>'
           + (v.lab ? '<span class="cl">' + esc(v.lab) + '</span>' : '')
-          + '<b>' + n + '</b></button>';
+          + '</span></span></button>';
       }).join('') + '</div>';
 
       vendors.forEach(function (v) {
@@ -1006,7 +1033,9 @@
     var hk = hb ? hb.querySelector('.kpis') : null;
     if (hk && hb) {
       hk.innerHTML = days.map(function (day, i) {
-        return '<button class="cat hcat" data-cat="h' + esc(day.date.replace(/\s+/g, '')) + '" role="tab"><span class="ct">' + esc(day.date) + '</span><b>' + day.items.length + '</b></button>';
+        return '<button class="cat hcat" data-cat="h' + esc(day.date.replace(/\s+/g, '')) + '" role="tab">'
+          + ICON.calendar
+          + '<span class="ct">' + esc(day.date) + '</span><b>' + day.items.length + '</b></button>';
       }).join('');
       hb.querySelectorAll('.catpanel').forEach(function (p) { p.remove(); });
       days.forEach(function (day, i) {

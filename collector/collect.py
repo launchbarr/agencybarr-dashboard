@@ -106,6 +106,18 @@ def history_block(changes, incidents, days=7):
     }
 
 
+LOCAL_TZ = "America/Chicago"
+
+
+def local_now(now):
+    """Members read this in the morning, so the date is theirs, not UTC's."""
+    try:
+        from zoneinfo import ZoneInfo
+        return now.astimezone(ZoneInfo(LOCAL_TZ))
+    except Exception:
+        return now
+
+
 def greeting_for(now):
     """Weekends get a name, weekdays get the time of day."""
     if now.weekday() >= 5:
@@ -156,9 +168,9 @@ def build():
         return "ok"
 
     sources = [
-        {"key": "highlevel", "name": "HighLevel", "status_url": "https://status.gohighlevel.com",
+        {"key": "highlevel", "name": "HighLevel", "status_url": "https://status.gohighlevel.com", "logo": "logos/highlevel.png",
          "state": hl["state"], "self": "HighLevel", "children": hl["children"]},
-        {"key": "copilot", "name": "CoPilot", "status_url": "https://realwave.com",
+        {"key": "copilot", "name": "CoPilot", "status_url": "https://realwave.com", "logo": "logos/realwave.png",
          "state": worst(copilot_live, oa["state"]), "self": "Real Wave",
          "children": [
              {"name": "OpenAI", "state": oa["state"], "external": True, "status_url": "https://status.openai.com",
@@ -170,7 +182,7 @@ def build():
              {"name": "Synthflow", "state": "ok", "external": True},
              {"name": "Open Art", "state": "ok", "external": True},
          ]},
-        {"key": "directory", "name": "Directory", "status_url": "https://localdirectory.ai",
+        {"key": "directory", "name": "Directory", "status_url": "https://localdirectory.ai", "logo": "logos/directory.png",
          "state": worst(directory_live, oa["state"], gg["state"]), "self": "Local Directory AI",
          "children": [
              {"name": "OpenAI", "state": oa["state"], "external": True, "status_url": "https://status.openai.com",
@@ -180,7 +192,7 @@ def build():
              {"name": "Resend", "state": no_feed("https://status.resend.com")["state"], "external": True},
              {"name": "Anthropic", "state": no_feed("https://status.claude.com")["state"], "external": True},
          ]},
-        {"key": "stripe", "name": "Stripe", "status_url": "https://status.stripe.com",
+        {"key": "stripe", "name": "Stripe", "status_url": "https://status.stripe.com", "logo": "logos/stripe.png",
          "state": st["state"], "self": "Stripe", "children": st.get("children", [])},
     ]
 
@@ -191,8 +203,8 @@ def build():
     state = worst(*[s["state"] for s in sources])
     payload = {
         "generated_at": now.isoformat(),
-        "date_label": now.strftime("%a %-d %b"),
-        "greeting": greeting_for(now),
+        "date_label": local_now(now).strftime("%a %-d %b"),
+        "greeting": greeting_for(local_now(now)),
         "status": {
             "state": state,
             "label": "Online" if state == "ok" else ("Degraded" if state == "degraded" else "Down"),

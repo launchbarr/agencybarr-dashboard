@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:52:34.710601+00:00",
+  "generated_at": "2026-12-07T00:09:22.949141+00:00",
   "date_label": "Sun 6 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -12,6 +12,7 @@
       "key": "highlevel",
       "name": "HighLevel",
       "status_url": "https://status.gohighlevel.com",
+      "logo": "logos/highlevel.png",
       "state": "ok",
       "self": "HighLevel",
       "children": [
@@ -353,6 +354,7 @@
       "key": "copilot",
       "name": "CoPilot",
       "status_url": "https://realwave.com",
+      "logo": "logos/realwave.png",
       "state": "ok",
       "self": "Real Wave",
       "children": [
@@ -460,6 +462,7 @@
       "key": "directory",
       "name": "Directory",
       "status_url": "https://localdirectory.ai",
+      "logo": "logos/directory.png",
       "state": "ok",
       "self": "Local Directory AI",
       "children": [
@@ -569,6 +572,7 @@
       "key": "stripe",
       "name": "Stripe",
       "status_url": "https://status.stripe.com",
+      "logo": "logos/stripe.png",
       "state": "ok",
       "self": "Stripe",
       "children": [
@@ -821,7 +825,7 @@
         "date": "",
         "url": "https://www.anthropic.com/news",
         "what": "",
-        "sort": "2026-12-06T23:52:40.161171+00:00",
+        "sort": "2026-12-07T00:09:27.719132+00:00",
         "undated": true
       }
     ],
@@ -831,5 +835,5 @@
       "introducingclaudeopus55": ""
     }
   },
-  "content_hash": "90f681eef118709f"
+  "content_hash": "0b69bcf7b9e65e1d"
 }
