@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:33:30.675532+00:00",
+  "generated_at": "2026-12-07T21:56:43.017407+00:00",
   "date_label": "Mon 7 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -631,8 +631,8 @@
         "kind": "mixed",
         "items": [
           {
-            "title": "Images are not visible to users",
-            "what": "Our team is investigating the cause and working to restore image visibility as quickly as possible.",
+            "title": "We are running down delays in contacts and tasks updates",
+            "what": "Our team is actively investigating the issue and working to restore normal update speeds as quickly as possible. We apologize for the inconvenience and appreciate your patience while we work to resolve this.",
             "source": "https://status.gohighlevel.com"
           },
           {
@@ -852,5 +852,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "56298bca29f85b19"
+  "content_hash": "fbbcd00d3bf05d20"
 }
