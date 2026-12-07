@@ -242,21 +242,31 @@ def _blurb(item, limit=150):
 
 
 def _article_blurb(url, limit=150):
-    """Anthropic publishes no feed, so the summary comes from the article itself."""
+    """A lab's own summary of the post. og:description is often just site boilerplate."""
     try:
         x = get(url)
     except Exception:
         return ""
-    m = re.search(r'<meta[^>]+(?:property|name)="(?:og:)?description"[^>]+content="([^"]{20,400})"', x, re.I)
-    if not m:
-        m = re.search(r'<p[^>]*>([^<]{40,400})</p>', x)
-    if not m:
-        return ""
-    t = html.unescape(m.group(1))
-    t = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', t)).strip()
-    if len(t) > limit:
-        t = t[:limit].rsplit(' ', 1)[0] + "\u2026"
-    return t
+    BOILER = ("Anthropic is an AI safety and research company",
+              "OpenAI", "leading AI research")
+    candidates = []
+    for m in re.finditer(r'<meta[^>]+(?:property|name)="(?:og:)?description"[^>]+content="([^"]{20,400})"', x, re.I):
+        candidates.append(html.unescape(m.group(1)))
+    for m in re.finditer(r'<p[^>]*>(.*?)</p>', x, re.S):
+        t = html.unescape(re.sub(r'<[^>]+>', '', m.group(1)))
+        candidates.append(t)
+    for t in candidates:
+        t = re.sub(r'\s+', ' ', t).strip()
+        if len(t) < 60:
+            continue
+        if any(t.startswith(b) or t == b for b in BOILER):
+            continue
+        if t.startswith("Skip to main content") or "{" in t:
+            continue
+        if len(t) > limit:
+            t = t[:limit].rsplit(' ', 1)[0] + "\u2026"
+        return t
+    return ""
 
 
 def _from_feed(vendor, url, cutoff, out):

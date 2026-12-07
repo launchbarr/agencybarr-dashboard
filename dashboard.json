@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:51:17.212276+00:00",
+  "generated_at": "2026-12-07T00:53:02.194103+00:00",
   "date_label": "Sun 6 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -761,7 +761,7 @@
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "date": "5 Dec",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "what": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "what": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that\u2026",
         "sort": "2026-12-05T19:47:04.749000+00:00"
       },
       {
@@ -839,5 +839,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "f6e4fa8e654211e8"
+  "content_hash": "3f4424b47c8dd6f5"
 }
