@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:10:48.701870+00:00",
+  "generated_at": "2026-12-07T15:00:13.677303+00:00",
   "date_label": "Mon 7 Dec",
   "greeting": "Morning",
   "status": {
@@ -758,19 +758,19 @@
     "items": [
       {
         "vendor": "meta",
-        "title": "Meta\u2019s Muse AI Agent Is Now Available on the iPhone App Store in the EU",
+        "title": "Meta launches Muse AI agent in EU",
         "date": "7 Dec",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPamhub01NblhaSnNBMkVLOFpNSlRwc2JocmhCUWp1SnctZ3RDREI3akhrSjhkMldVWDZqd2lISnJOaXl6NDNnTzhva04zOGZxUHFQYms0TkhsYUlkRTNGLS0wMGxCRXRPbFBaWnZBZlhGQVc0SUY1cnprczlzZWVkMHJjVnRtUE5mLUp0d1g0OV9oYnc1anRTWGhreEhGVjZrbnRwcHJFUQ?oc=5",
-        "what": "Meta\u2019s Muse AI Agent Is Now Available on the iPhone App Store in the EU The Mac Observer",
-        "sort": "2026-12-07T11:39:13+00:00"
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtU3kxU3NCRVlEOC1pY3VnclY2N0c0NllleVdLdkt4ZGJ0RWp6TmdjSzNJY3N6OGliWG1OV19LbzZyV3QtVFBhUDFHWHRUa1dKS3hWdHNOb1pIQ25TbWJTYlNyUU14NzhBajJ6Vy01cw?oc=5",
+        "what": "Meta launches Muse AI agent in EU whbl.com",
+        "sort": "2026-12-07T14:41:42+00:00"
       },
       {
         "vendor": "meta",
-        "title": "Muse AI agent from Meta is now available in the EU",
+        "title": "Meta Launches Muse AI Agent in EU With Autonomous Task Powers",
         "date": "7 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWJyYjFnN3JQVXRRZF9SZkRTLUJqcE43ZkFobHVHcl91MEZub3ZrWFpqa0liYnF0b05wZTF6X2Q5R2pScjRRb0tQSjlUcjk5VkFVb0Q3TEJkUUdOMi1rd2R5cXVGWVR5amNuWkpjRTg5U0ppYXJFelhXaDNPTUFUTTV5MWR6TTRxS0E?oc=5",
-        "what": "Muse AI agent from Meta is now available in the EU TestingCatalog AI News",
-        "sort": "2026-12-07T09:05:26+00:00"
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNelJSanh4QmhtSlhDSHI1R0dNZmZiRXhSUWRZS21kbTlHTWdOVDZVcmp5eWNFdi1ZNGtkTWduYmdUSlJHZ09lR09nRGNBQWtLR3hocjRCVXo1M3R1MTVzWmp4YVExWkdWRUZTT1VSLTlnUWFDVjQxTjFiYkZBbGwwVS02c1podHhkSmFLbU1SR2d3UzR1LWNVOXJn?oc=5",
+        "what": "Meta Launches Muse AI Agent in EU With Autonomous Task Powers The Tech Buzz",
+        "sort": "2026-12-07T14:34:25+00:00"
       },
       {
         "vendor": "anthropic",
@@ -847,5 +847,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "c98b80d94151e779"
+  "content_hash": "feb68512978f6102"
 }
