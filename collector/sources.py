@@ -190,16 +190,32 @@ NOISE_WORDS = ("crypto", "policy", "funding", "careers", "hiring", "tutorial", "
                "stock", "shares", "lawsuit", "review", "chatgpt for", "for sales",
                "release dates", "what is", "explained", "guide", "weighs", "safety",
                "risk", "revenue", "reportedly", "rumour", "rumor", "vs ", "comparison",
-               "benchmark", "cheaper than", "limits", "ollama", "every ", "list of", "withhold")
+               "benchmark", "cheaper than", "limits", "ollama", "every ", "list of", "withhold", "surges", "firm",
+               "market", "valuation", "raises $")
 
 
-def _looks_like_release(title):
+# things a lab publishes on its own site that matter even without a model in the title
+SIGNAL_WORDS = ("joint statement", "statement", "safety", "alignment", "frontier",
+                "research", "evaluation", "risk", "governance")
+CORPORATE_NOISE = ("ipo", "public offering", "joins", "appoints", "hires", "board",
+                   "funding round", "valuation", "acquires", "partnership",
+                   "expands partnership", "prices")
+
+
+def _looks_like_release(title, vendor_authored=False):
     t = title.lower()
-    if any(n in t for n in NOISE_WORDS):
+    # the noise list exists to filter third party coverage, not a lab's own blog
+    if not vendor_authored and any(n in t for n in NOISE_WORDS):
         return False
     has_model = any(re.search(r"\b" + re.escape(m) + r"\b", t) for m in MODEL_WORDS)
     has_release = any(r in t for r in RELEASE_WORDS)
-    return has_model and has_release
+    if has_model and has_release:
+        return True
+    # a lab's own blog carries weight even when the headline is not a launch,
+    # but corporate housekeeping stays out
+    if vendor_authored and not any(c in t for c in CORPORATE_NOISE):
+        return any(sg in t for sg in SIGNAL_WORDS)
+    return False
 
 
 def _feed_date(s):
@@ -258,7 +274,7 @@ def _from_feed(vendor, url, cutoff, out):
         if not when or when < cutoff:
             continue
         title = html.unescape(re.sub(r'<!\[CDATA\[|\]\]>', '', t.group(1))).strip()
-        if not _looks_like_release(title):
+        if not _looks_like_release(title, vendor_authored=True):
             continue
         out.append({"vendor": vendor, "title": title, "date": when.strftime("%-d %b"),
                     "url": l.group(1).strip(), "what": _blurb(it), "sort": when.isoformat()})
@@ -330,7 +346,7 @@ def ai_releases(days=21, previous=None):
             if not h1:
                 continue
             title = html.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).strip()
-            if not _looks_like_release(title):
+            if not _looks_like_release(title, vendor_authored=True):
                 continue
             out.append({"vendor": "anthropic", "title": title,
                         "date": when.strftime("%-d %b"), "url": url,
@@ -344,6 +360,16 @@ def ai_releases(days=21, previous=None):
 
     dated_all = sorted([o for o in out if not o.get("undated")],
                        key=lambda o: o.get("sort", ""), reverse=True)
+    # the same announcement often appears on two labs' blogs; keep one
+    seen_titles, deduped = set(), []
+    for o in dated_all:
+        key = "".join(sorted(set(re.findall(r"[a-z]{4,}", o["title"].lower()))))
+        if key in seen_titles:
+            continue
+        seen_titles.add(key)
+        deduped.append(o)
+    dated_all = deduped
+
     per_vendor, dated = {}, []
     for o in dated_all:
         cap = 4 if o["vendor"] == "openweights" else 2

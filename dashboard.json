@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:47:04.110934+00:00",
+  "generated_at": "2026-12-07T00:51:17.212276+00:00",
   "date_label": "Sun 6 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -757,6 +757,14 @@
     ],
     "items": [
       {
+        "vendor": "anthropic",
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "date": "5 Dec",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "what": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "sort": "2026-12-05T19:47:04.749000+00:00"
+      },
+      {
         "vendor": "openweights",
         "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
         "date": "4 Dec",
@@ -797,6 +805,22 @@
         "sort": "2026-12-04T13:41:49+00:00"
       },
       {
+        "vendor": "openai",
+        "title": "How we measure alignment",
+        "date": "3 Dec",
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "what": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can\u2026",
+        "sort": "2026-12-03T12:00:00+00:00"
+      },
+      {
+        "vendor": "openai",
+        "title": "The demand for frontier intelligence",
+        "date": "2 Dec",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "what": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+        "sort": "2026-12-02T20:00:00+00:00"
+      },
+      {
         "vendor": "google",
         "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
         "date": "2 Dec",
@@ -815,5 +839,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "b080950df189b3d4"
+  "content_hash": "f6e4fa8e654211e8"
 }
