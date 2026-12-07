@@ -532,6 +532,12 @@
   .hcat.news .ct { text-align:left; }
   .hcat.news .cl { text-align:left; }
   .hcat.news .vlogo { margin:0; width:18px; height:18px; }
+
+  /* icons sit on the same line as the name or date */
+  .cardicon { display:inline-block; width:13px; height:13px; margin:0 5px 0 0;
+              vertical-align:-2px; color:var(--dim); }
+  .hkpis .cardicon { width:11px; height:11px; margin-right:4px; }
+  .hcat .cardicon { margin-bottom:0; }
 </style>
 </head>
 <body>
@@ -896,7 +902,7 @@
   var ICON = {
     agency: '<svg class="cardicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V6l7-3 7 3v15"/><path d="M9 10h1M14 10h1M9 14h1M14 14h1M9 18h1M14 18h1"/></svg>',
     client: '<svg class="cardicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>',
-    'new': '<svg class="cardicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/><path d="M12 3l2 5-2-1-2 1 2-5z"/></svg>',
+    'new': '<svg class="cardicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.5.4.8 1 .8 1.6V16h5.4v-.5c0-.6.3-1.2.8-1.6A6 6 0 0 0 12 3z"/></svg>',
     calendar: '<svg class="cardicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>'
   };
 
@@ -966,8 +972,7 @@
     if (kpis && colMain) {
       kpis.innerHTML = todayCards.map(function (c) {
         return '<button class="cat" data-cat="' + esc(c.key) + '" role="tab">'
-          + (ICON[c.key] || '')
-          + '<span class="ct">' + esc(c.label) + '</span><b>' + (c.count || 0) + '</b></button>';
+          + '<span class="ct">' + (ICON[c.key] || '') + esc(c.label) + '</span><b>' + (c.count || 0) + '</b></button>';
       }).join('');
       colMain.querySelectorAll('.catpanel').forEach(function (p) { p.remove(); });
       todayCards.forEach(function (c) {
@@ -1034,8 +1039,7 @@
     if (hk && hb) {
       hk.innerHTML = days.map(function (day, i) {
         return '<button class="cat hcat" data-cat="h' + esc(day.date.replace(/\s+/g, '')) + '" role="tab">'
-          + ICON.calendar
-          + '<span class="ct">' + esc(day.date) + '</span><b>' + day.items.length + '</b></button>';
+          + '<span class="ct">' + ICON.calendar + esc(day.date) + '</span><b>' + day.items.length + '</b></button>';
       }).join('');
       hb.querySelectorAll('.catpanel').forEach(function (p) { p.remove(); });
       days.forEach(function (day, i) {

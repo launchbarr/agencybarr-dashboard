@@ -151,12 +151,13 @@ SOURCES = {
 # ---------------------------------------------------------------- AI releases
 # key, label, lab, alternate names the press uses
 VENDOR_SPECS = [
-    ("openai", "OpenAI", "", ["OpenAI"]),
-    ("anthropic", "Anthropic", "", ["Anthropic"]),
-    ("google", "Google", "", ["Google"]),
-    ("meta", "Meta", "", ["Meta"]),
-    ("xai", "xAI", "", ["xAI"]),
-    ("aws", "AWS", "", ["AWS"]),
+    # product, lab: members may know one and not the other
+    ("openai", "ChatGPT", "OpenAI", ["OpenAI"]),
+    ("anthropic", "Claude", "Anthropic", ["Anthropic"]),
+    ("google", "Gemini", "Google", ["Google"]),
+    ("meta", "Muse", "Meta", ["Meta"]),
+    ("xai", "Grok", "xAI", ["xAI"]),
+    ("aws", "Ergo", "AWS", ["AWS"]),
     ("deepseek", "DeepSeek", "", ["DeepSeek"]),
     ("kimi", "Kimi", "Moonshot", ["Kimi", "Moonshot"]),
     ("qwen", "Qwen", "Alibaba", ["Qwen", "Alibaba"]),

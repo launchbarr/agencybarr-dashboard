@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:09:22.949141+00:00",
+  "generated_at": "2026-12-07T00:17:04.330717+00:00",
   "date_label": "Sun 6 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -726,33 +726,33 @@
     "vendors": [
       {
         "key": "openai",
-        "label": "OpenAI",
-        "lab": ""
+        "label": "ChatGPT",
+        "lab": "OpenAI"
       },
       {
         "key": "anthropic",
-        "label": "Anthropic",
-        "lab": ""
+        "label": "Claude",
+        "lab": "Anthropic"
       },
       {
         "key": "google",
-        "label": "Google",
-        "lab": ""
+        "label": "Gemini",
+        "lab": "Google"
       },
       {
         "key": "meta",
-        "label": "Meta",
-        "lab": ""
+        "label": "Muse",
+        "lab": "Meta"
       },
       {
         "key": "xai",
-        "label": "xAI",
-        "lab": ""
+        "label": "Grok",
+        "lab": "xAI"
       },
       {
         "key": "aws",
-        "label": "AWS",
-        "lab": ""
+        "label": "Ergo",
+        "lab": "AWS"
       },
       {
         "key": "deepseek",
@@ -825,7 +825,7 @@
         "date": "",
         "url": "https://www.anthropic.com/news",
         "what": "",
-        "sort": "2026-12-07T00:09:27.719132+00:00",
+        "sort": "2026-12-07T00:17:10.167071+00:00",
         "undated": true
       }
     ],
@@ -835,5 +835,5 @@
       "introducingclaudeopus55": ""
     }
   },
-  "content_hash": "0b69bcf7b9e65e1d"
+  "content_hash": "ce5ee33b1c9d47f7"
 }
