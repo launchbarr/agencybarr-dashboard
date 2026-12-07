@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:56:43.017407+00:00",
+  "generated_at": "2026-12-07T22:59:05.166900+00:00",
   "date_label": "Mon 7 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -795,6 +795,14 @@
       },
       {
         "vendor": "openweights",
+        "title": "Qwen 4 Launch: Alibaba Open-Source Promise in Doubt",
+        "date": "5 Dec",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQampWbG5WUTgzWGd1Sld6UHBNTmN4dEVMMUVSZXdoc2JpeTl3MHplX09MWTdzRk9HeDVoaFVnaGV0Uk11Z0xDSWgyMVI4RVFUNzA3VkZ5U2phaXNyb1RKLVJ1VjJfOS15TXQzYWZIX05VSEhqbG5kWlplZjJZcWxXWG90dGNrRjJTa0lUNQ?oc=5",
+        "what": "Qwen 4 Launch: Alibaba Open",
+        "sort": "2026-12-05T10:25:42+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
         "date": "4 Dec",
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
@@ -816,14 +824,6 @@
         "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
         "what": "Claude Science integrates the tools researchers use most, produces auditable artifacts, and provides flexible access to computing resources.",
         "sort": "2026-12-04T19:59:32.280000+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-        "date": "4 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdC1YSVl1SDNBbkgzU2dDbnVMZmxmdmpULW11NF82NmllQkp4RWlRNlBrWTlqV0NiWVM3cXV1T3dpekNHenJQbFItX3RMODhRUGxmTTl3Q2xFYmxUNXYwMFFDY0c2ZUNfQ25WUHdxZ1VYczdNa0xDUm9nMEtnTWxnQ3VtTmsweEwwblY0VEJXSnRmNXlyRVNj0gGXAUFVX3lxTE50LVhJWXVIM0FuSDNTZ0NudUxmbGZ2alQtbXU0XzY2aWVCSnhFaVE2UGtZOWpXQ2JZUzdxdXVPd2l6Q0d6clBsUi1fdEw4OFFQbGZNOXdDbEVibFQ1djAwUUNjRzZlQ19DblZQd3FnVVhzN01rTENSb2cwS2dNbGdDdW1OazB4TDBuVjRUQldKdGY1eXJFU2M?oc=5",
-        "what": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model MarkTechPost",
-        "sort": "2026-12-04T16:37:31+00:00"
       },
       {
         "vendor": "openai",
@@ -852,5 +852,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "fbbcd00d3bf05d20"
+  "content_hash": "dcfa8cbcd7075c7e"
 }
