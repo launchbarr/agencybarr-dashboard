@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:32:05.538072+00:00",
+  "generated_at": "2026-12-07T09:27:43.594108+00:00",
   "date_label": "Mon 7 Dec",
   "greeting": "Morning",
   "status": {
@@ -632,6 +632,13 @@
         "items": [
           {
             "date": "7 Dec",
+            "published": "2026-12-07T07:35:45+00:00",
+            "title": "Multi-Part Replies with Human-Like Typos in Conversation AI",
+            "what": "A Conversation AI reply used to land as one long block of text. Now your agent can send a reply as a few short messages, with a natural pause between each one, just like a person texting.",
+            "source": "https://ideas.gohighlevel.com/changelog/multi-part-replies-with-human-like-typos-in-conversation-ai"
+          },
+          {
+            "date": "7 Dec",
             "published": "2026-12-07T06:04:00+00:00",
             "title": "Campaign Sync in Ad Manager now supports Google Ads",
             "what": "Ad Manager now syncs automatically in both directions with Google Ads. Connect your Google Ads account and your campaigns up to past 30 days can sync in HighLevel as per your selection.",
@@ -711,19 +718,6 @@
             "source": "https://ideas.gohighlevel.com/changelog/ai-studio-apps-security-updates-cve-patches"
           }
         ]
-      },
-      {
-        "date": "3 Dec",
-        "kind": "changes",
-        "items": [
-          {
-            "date": "3 Dec",
-            "published": "2026-12-03T16:28:33+00:00",
-            "title": "Affiliate Webhooks (Beta) - Support Article",
-            "what": "Affiliate Webhooks \u2013 Now in Beta! We're excited to introduce Affiliate Webhooks , empowering affiliates to proactively support their referred customers, improve retention, and protect their recurring commissions.",
-            "source": "https://ideas.gohighlevel.com/changelog/affiliate-webhooks-beta-support-article"
-          }
-        ]
       }
     ]
   },
@@ -762,6 +756,14 @@
       }
     ],
     "items": [
+      {
+        "vendor": "meta",
+        "title": "Muse AI agent from Meta is now available in the EU",
+        "date": "7 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWJyYjFnN3JQVXRRZF9SZkRTLUJqcE43ZkFobHVHcl91MEZub3ZrWFpqa0liYnF0b05wZTF6X2Q5R2pScjRRb0tQSjlUcjk5VkFVb0Q3TEJkUUdOMi1rd2R5cXVGWVR5amNuWkpjRTg5U0ppYXJFelhXaDNPTUFUTTV5MWR6TTRxS0E?oc=5",
+        "what": "Muse AI agent from Meta is now available in the EU TestingCatalog AI News",
+        "sort": "2026-12-07T09:05:57+00:00"
+      },
       {
         "vendor": "anthropic",
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -845,5 +847,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "b5a675b1d8fa71f8"
+  "content_hash": "1c85b69978187715"
 }
