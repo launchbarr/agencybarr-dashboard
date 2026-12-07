@@ -157,7 +157,7 @@ CARDS = [
     ("google",      "Gemini",       "Google"),
     ("meta",        "Muse",         "Meta"),
     ("xai",         "Grok",         "xAI"),
-    ("openweights", "Open weights", "Qwen, Kimi, GLM"),
+    ("openweights", "Open", "Weights"),
 ]
 VENDORS = [{"key": k, "label": l, "lab": lab} for k, l, lab in CARDS]
 
@@ -219,6 +219,25 @@ def _blurb(item, limit=150):
     t = html.unescape(re.sub(r'<[^>]+>', ' ', t))
     t = re.sub(r'\s+', ' ', t).strip()
     t = re.sub(r'\s*[-–]\s*[^-–]{0,40}$', '', t)   # trailing " - Source" from news
+    if len(t) > limit:
+        t = t[:limit].rsplit(' ', 1)[0] + "\u2026"
+    return t
+
+
+
+def _article_blurb(url, limit=150):
+    """Anthropic publishes no feed, so the summary comes from the article itself."""
+    try:
+        x = get(url)
+    except Exception:
+        return ""
+    m = re.search(r'<meta[^>]+(?:property|name)="(?:og:)?description"[^>]+content="([^"]{20,400})"', x, re.I)
+    if not m:
+        m = re.search(r'<p[^>]*>([^<]{40,400})</p>', x)
+    if not m:
+        return ""
+    t = html.unescape(m.group(1))
+    t = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', t)).strip()
     if len(t) > limit:
         t = t[:limit].rsplit(' ', 1)[0] + "\u2026"
     return t
@@ -287,23 +306,39 @@ def ai_releases(days=21, previous=None):
     for vendor, query, names in NEWS_SEARCH:
         _from_search(vendor, query, names, cutoff, out)
 
-    # Anthropic has no feed and no dates, so a headline counts the first time we see it
+    # Anthropic has no feed, but its sitemap carries real URLs and dates
     try:
-        x = get("https://www.anthropic.com/news")
-        seen = (previous or {}).get("news", {}).get("seen", {})
-        heads = re.findall(r'<h[23][^>]*>([^<]{8,90})</h[23]>', x)[:8]
-        for h in heads:
-            h = html.unescape(h).strip()
-            if not h.lower().startswith("introducing"):
+        sm = get("https://www.anthropic.com/sitemap.xml")
+        entries = re.findall(r"<url>\s*<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", sm)
+        recent = [(u, m) for u, m in entries if "/news/" in u]
+        recent.sort(key=lambda p: p[1], reverse=True)
+        checked = 0
+        for url, mod in recent:
+            if checked >= 5:
+                break
+            when = _feed_date(mod.replace("Z", " +0000")) or None
+            if not when:
+                try:
+                    when = dt.datetime.fromisoformat(mod.replace("Z", "+00:00"))
+                except Exception:
+                    continue
+            if when < cutoff:
                 continue
-            key = re.sub(r'[^a-z0-9]', '', h.lower())[:40]
-            out.append({"vendor": "anthropic", "title": h, "date": seen.get(key, ""),
-                        "url": "https://www.anthropic.com/news", "what": "",
-                        "sort": now.isoformat(), "undated": True, "_key": key})
+            checked += 1
+            page = get(url)
+            h1 = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S) or re.search(r'property="og:title" content="([^"]+)"', page)
+            if not h1:
+                continue
+            title = html.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).strip()
+            if not _looks_like_release(title):
+                continue
+            out.append({"vendor": "anthropic", "title": title,
+                        "date": when.strftime("%-d %b"), "url": url,
+                        "what": _article_blurb(url), "sort": when.isoformat()})
     except Exception:
-        seen = {}
+        pass
 
-    seen_index = {o["_key"]: o["date"] for o in out if o.get("_key")}
+    seen_index = {}
     for o in out:
         o.pop("_key", None)
 
@@ -319,5 +354,5 @@ def ai_releases(days=21, previous=None):
         dated.append(o)
         if len(dated) >= 12:
             break
-    undated = [o for o in out if o.get("undated")][:1]
+    undated = []
     return dated + undated, seen_index

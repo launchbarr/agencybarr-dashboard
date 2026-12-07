@@ -518,6 +518,8 @@
   /* six cards, filling the row: one per frontier lab plus the aggregate */
   #newsband .kpis { grid-template-columns:repeat(6,minmax(0,1fr)); }
   #newsband .hcat.news .ct, #newsband .hcat.news .cl { white-space:normal; overflow-wrap:anywhere; }
+  /* lab and model read at the same weight and size */
+  #newsband .hcat.news .cl { font-size:9.5px; letter-spacing:.06em; color:var(--muted); }
   @media (max-width:980px) { #newsband .kpis { grid-template-columns:repeat(3,minmax(0,1fr)); } }
   @media (max-width:560px) { #newsband .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 
@@ -1047,7 +1049,7 @@
         var p = document.createElement('div');
         p.className = 'catpanel'; p.setAttribute('data-cat', 'h' + day.date.replace(/\s+/g, '')); p.hidden = true;
         p.innerHTML = day.items.map(function (it) {
-          return '<div class="item"><span class="when">' + esc(day.date) + '</span><h2>' + esc(it.title) + '</h2>'
+          return '<div class="item"><span class="when">' + esc(day.date) + ' \u00b7 HighLevel</span><h2>' + esc(it.title) + '</h2>'
             + (it.what ? '<p>' + esc(it.what) + '</p>' : '')
             + (it.why ? '<p class="benefit">' + esc(it.why) + '</p>' : '')
             + '<a class="srcdoc" href="' + esc(it.source) + '" target="_blank" rel="noopener"><span>Read more</span>' + EXT + '</a></div>';
