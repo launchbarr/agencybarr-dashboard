@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T00:53:02.194103+00:00",
-  "date_label": "Sun 6 Dec",
-  "greeting": "Happy Sunday",
+  "generated_at": "2026-12-07T07:32:05.538072+00:00",
+  "date_label": "Mon 7 Dec",
+  "greeting": "Morning",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -627,6 +627,19 @@
     "summary": "1 incident, 10 changes",
     "days": [
       {
+        "date": "7 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "7 Dec",
+            "published": "2026-12-07T06:04:00+00:00",
+            "title": "Campaign Sync in Ad Manager now supports Google Ads",
+            "what": "Ad Manager now syncs automatically in both directions with Google Ads. Connect your Google Ads account and your campaigns up to past 30 days can sync in HighLevel as per your selection.",
+            "source": "https://ideas.gohighlevel.com/changelog/campaign-sync-in-ad-manager-now-supports-google-ads"
+          }
+        ]
+      },
+      {
         "date": "5 Dec",
         "kind": "incident",
         "items": [
@@ -709,13 +722,6 @@
             "title": "Affiliate Webhooks (Beta) - Support Article",
             "what": "Affiliate Webhooks \u2013 Now in Beta! We're excited to introduce Affiliate Webhooks , empowering affiliates to proactively support their referred customers, improve retention, and protect their recurring commissions.",
             "source": "https://ideas.gohighlevel.com/changelog/affiliate-webhooks-beta-support-article"
-          },
-          {
-            "date": "3 Dec",
-            "published": "2026-12-03T15:49:06+00:00",
-            "title": "Meeting Room: Default notifications & settings",
-            "what": "Auto-record every call, set default co-hosts, and control who gets in, all from one place. Meeting Room Settings lets you configure your meetings once so you spend less time on setup and more time with your participants.",
-            "source": "https://ideas.gohighlevel.com/changelog/meeting-room-default-notifications-settings"
           }
         ]
       }
@@ -839,5 +845,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "3f4424b47c8dd6f5"
+  "content_hash": "b5a675b1d8fa71f8"
 }
