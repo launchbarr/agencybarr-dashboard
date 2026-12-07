@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:17:04.330717+00:00",
+  "generated_at": "2026-12-07T00:30:31.298671+00:00",
   "date_label": "Sun 6 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -750,29 +750,19 @@
         "lab": "xAI"
       },
       {
-        "key": "aws",
-        "label": "Ergo",
-        "lab": "AWS"
-      },
-      {
         "key": "deepseek",
         "label": "DeepSeek",
         "lab": ""
       },
       {
-        "key": "kimi",
-        "label": "Kimi",
-        "lab": "Moonshot"
-      },
-      {
-        "key": "qwen",
-        "label": "Qwen",
-        "lab": "Alibaba"
+        "key": "openweights",
+        "label": "Open weights",
+        "lab": "Qwen, Kimi, GLM"
       }
     ],
     "items": [
       {
-        "vendor": "aws",
+        "vendor": "openweights",
         "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
         "date": "4 Dec",
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
@@ -780,7 +770,23 @@
         "sort": "2026-12-04T21:43:00+00:00"
       },
       {
-        "vendor": "qwen",
+        "vendor": "openweights",
+        "title": "MiniMax M4 launches by API, open weights promised later",
+        "date": "4 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NVHFvVXNQdmVwanU4QVpRQktZYUlxQTB4SmUxLXJEbDlKblhncFFZckNsSWxNZ3RIY05tSkQ5b0FIOTZ1RnJRZFE2OWQ1N0k2NGhISTd1LThORXJ3OEhNMDdXQmFsZzAz?oc=5",
+        "what": "MiniMax M4 launches by API, open weights promised later BetaNews",
+        "sort": "2026-12-04T20:06:35+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+        "date": "4 Dec",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdC1YSVl1SDNBbkgzU2dDbnVMZmxmdmpULW11NF82NmllQkp4RWlRNlBrWTlqV0NiWVM3cXV1T3dpekNHenJQbFItX3RMODhRUGxmTTl3Q2xFYmxUNXYwMFFDY0c2ZUNfQ25WUHdxZ1VYczdNa0xDUm9nMEtnTWxnQ3VtTmsweEwwblY0VEJXSnRmNXlyRVNj0gGXAUFVX3lxTE50LVhJWXVIM0FuSDNTZ0NudUxmbGZ2alQtbXU0XzY2aWVCSnhFaVE2UGtZOWpXQ2JZUzdxdXVPd2l6Q0d6clBsUi1fdEw4OFFQbGZNOXdDbEVibFQ1djAwUUNjRzZlQ19DblZQd3FnVVhzN01rTENSb2cwS2dNbGdDdW1OazB4TDBuVjRUQldKdGY1eXJFU2M?oc=5",
+        "what": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model MarkTechPost",
+        "sort": "2026-12-04T16:37:31+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Alibaba's Qwen releases Qwen4-35B-A3B",
         "date": "4 Dec",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemhjMzVzQWo3ZEI4ZF9fQ25tanAyVzVmRmtUa3cxM0p1YXhnRVBCeFVldW9GRHJieUJGRUpDWWJTdDRkYWNNMVRlVm9YMDBVVUNpSjFSTXQ3R1F0YnNEQ3h2ZVFsMml5LW10X2cteWhwZF93ZWxaMFBGMFhLcmdUNU5BR00wTXhQS0QzWnB4b2xWRzgybUZV?oc=5",
@@ -796,14 +802,6 @@
         "sort": "2026-12-02T17:00:00+00:00"
       },
       {
-        "vendor": "qwen",
-        "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
-        "date": "2 Dec",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5",
-        "what": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work MarkTechPost",
-        "sort": "2026-12-02T13:42:13+00:00"
-      },
-      {
         "vendor": "meta",
         "title": "Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed?",
         "date": "1 Dec",
@@ -812,20 +810,12 @@
         "sort": "2026-12-01T22:53:19+00:00"
       },
       {
-        "vendor": "aws",
-        "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
-        "date": "1 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
-        "what": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast\u2026",
-        "sort": "2026-12-01T16:00:00+00:00"
-      },
-      {
         "vendor": "anthropic",
         "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
         "date": "",
         "url": "https://www.anthropic.com/news",
         "what": "",
-        "sort": "2026-12-07T00:17:10.167071+00:00",
+        "sort": "2026-12-07T00:30:36.854867+00:00",
         "undated": true
       }
     ],
@@ -835,5 +825,5 @@
       "introducingclaudeopus55": ""
     }
   },
-  "content_hash": "ce5ee33b1c9d47f7"
+  "content_hash": "d4c03fd2ee639e4b"
 }

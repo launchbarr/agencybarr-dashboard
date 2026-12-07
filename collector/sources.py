@@ -149,35 +149,36 @@ SOURCES = {
 
 
 # ---------------------------------------------------------------- AI releases
-# key, label, lab, alternate names the press uses
-VENDOR_SPECS = [
-    # product, lab: members may know one and not the other
-    ("openai", "ChatGPT", "OpenAI", ["OpenAI"]),
-    ("anthropic", "Claude", "Anthropic", ["Anthropic"]),
-    ("google", "Gemini", "Google", ["Google"]),
-    ("meta", "Muse", "Meta", ["Meta"]),
-    ("xai", "Grok", "xAI", ["xAI"]),
-    ("aws", "Ergo", "AWS", ["AWS"]),
-    ("deepseek", "DeepSeek", "", ["DeepSeek"]),
-    ("kimi", "Kimi", "Moonshot", ["Kimi", "Moonshot"]),
-    ("qwen", "Qwen", "Alibaba", ["Qwen", "Alibaba"]),
+# One card per lab an agency actually chooses between, plus one aggregate for
+# the open-weight challengers, which are many and individually quiet.
+CARDS = [
+    ("openai",      "ChatGPT",      "OpenAI"),
+    ("anthropic",   "Claude",       "Anthropic"),
+    ("google",      "Gemini",       "Google"),
+    ("meta",        "Muse",         "Meta"),
+    ("xai",         "Grok",         "xAI"),
+    ("deepseek",    "DeepSeek",     ""),
+    ("openweights", "Open weights", "Qwen, Kimi, GLM"),
 ]
-VENDORS = [{"key": k, "label": l, "lab": lab} for k, l, lab, _ in VENDOR_SPECS]
+VENDORS = [{"key": k, "label": l, "lab": lab} for k, l, lab in CARDS]
 
 AI_FEEDS = [
     ("openai", "https://openai.com/news/rss.xml"),
     ("google", "https://blog.google/products/gemini/rss/"),
-    ("aws", "https://aws.amazon.com/about-aws/whats-new/recent/feed/"),
+    # AWS's page announces everyone's models on Bedrock, so it belongs in the aggregate
+    ("openweights", "https://aws.amazon.com/about-aws/whats-new/recent/feed/"),
 ]
 
-# these two block direct access, so their own published items come via news search
 NEWS_SEARCH = [
     ("meta", '"Meta AI" OR Muse OR Llama', ["Meta"]),
     ("xai", '"xAI" OR Grok', ["xAI"]),
     ("openai", '"OpenAI" GPT', ["OpenAI"]),
     ("deepseek", 'DeepSeek model OR "DeepSeek V"', ["DeepSeek"]),
-    ("kimi", 'Kimi Moonshot model', ["Kimi", "Moonshot"]),
-    ("qwen", 'Qwen Alibaba model', ["Qwen", "Alibaba"]),
+    ("openweights", 'Qwen Alibaba model', ["Qwen", "Alibaba"]),
+    ("openweights", 'Kimi Moonshot model', ["Kimi", "Moonshot"]),
+    ("openweights", 'GLM Z.ai model', ["GLM", "Z.ai"]),
+    ("openweights", 'Mistral model release', ["Mistral"]),
+    ("openweights", 'MiniMax model release', ["MiniMax"]),
 ]
 
 MODEL_WORDS = ("gpt", "claude", "gemini", "ergo", "nova", "llama", "mistral", "qwen",
@@ -311,12 +312,13 @@ def ai_releases(days=21, previous=None):
                        key=lambda o: o.get("sort", ""), reverse=True)
     per_vendor, dated = {}, []
     for o in dated_all:
+        cap = 4 if o["vendor"] == "openweights" else 2
         n = per_vendor.get(o["vendor"], 0)
-        if n >= 2:
+        if n >= cap:
             continue
         per_vendor[o["vendor"]] = n + 1
         dated.append(o)
-        if len(dated) >= 6:
+        if len(dated) >= 12:
             break
     undated = [o for o in out if o.get("undated")][:1]
     return dated + undated, seen_index
