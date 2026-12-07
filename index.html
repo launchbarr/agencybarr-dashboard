@@ -515,10 +515,11 @@
 
   .hkpis .cl { display:block; font-family:'Manrope',sans-serif; font-weight:600; font-size:8.5px;
                letter-spacing:.1em; text-transform:uppercase; color:var(--dim); margin-top:1px; }
-  /* nine labs need more room than seven dates */
-  #newsband .kpis { grid-template-columns:repeat(9,minmax(0,1fr)); }
-  @media (max-width:980px) { #newsband .kpis { grid-template-columns:repeat(5,minmax(0,1fr)); } }
-  @media (max-width:560px) { #newsband .kpis { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+  /* six cards, filling the row: one per frontier lab plus the aggregate */
+  #newsband .kpis { grid-template-columns:repeat(6,minmax(0,1fr)); }
+  #newsband .hcat.news .ct, #newsband .hcat.news .cl { white-space:normal; overflow-wrap:anywhere; }
+  @media (max-width:980px) { #newsband .kpis { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+  @media (max-width:560px) { #newsband .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 
   /* ---------- cohesion: every card carries a mark ---------- */
   .slogo { width:22px; height:22px; border-radius:5px; object-fit:contain; flex:none; }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:30:31.298671+00:00",
+  "generated_at": "2026-12-07T00:34:52.115845+00:00",
   "date_label": "Sun 6 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -750,11 +750,6 @@
         "lab": "xAI"
       },
       {
-        "key": "deepseek",
-        "label": "DeepSeek",
-        "lab": ""
-      },
-      {
         "key": "openweights",
         "label": "Open weights",
         "lab": "Qwen, Kimi, GLM"
@@ -815,7 +810,7 @@
         "date": "",
         "url": "https://www.anthropic.com/news",
         "what": "",
-        "sort": "2026-12-07T00:30:36.854867+00:00",
+        "sort": "2026-12-07T00:34:57.231290+00:00",
         "undated": true
       }
     ],
@@ -825,5 +820,5 @@
       "introducingclaudeopus55": ""
     }
   },
-  "content_hash": "d4c03fd2ee639e4b"
+  "content_hash": "088ee26064dbc887"
 }

@@ -157,7 +157,6 @@ CARDS = [
     ("google",      "Gemini",       "Google"),
     ("meta",        "Muse",         "Meta"),
     ("xai",         "Grok",         "xAI"),
-    ("deepseek",    "DeepSeek",     ""),
     ("openweights", "Open weights", "Qwen, Kimi, GLM"),
 ]
 VENDORS = [{"key": k, "label": l, "lab": lab} for k, l, lab in CARDS]
@@ -173,7 +172,7 @@ NEWS_SEARCH = [
     ("meta", '"Meta AI" OR Muse OR Llama', ["Meta"]),
     ("xai", '"xAI" OR Grok', ["xAI"]),
     ("openai", '"OpenAI" GPT', ["OpenAI"]),
-    ("deepseek", 'DeepSeek model OR "DeepSeek V"', ["DeepSeek"]),
+    ("openweights", 'DeepSeek model OR "DeepSeek V"', ["DeepSeek"]),
     ("openweights", 'Qwen Alibaba model', ["Qwen", "Alibaba"]),
     ("openweights", 'Kimi Moonshot model', ["Kimi", "Moonshot"]),
     ("openweights", 'GLM Z.ai model', ["GLM", "Z.ai"]),
