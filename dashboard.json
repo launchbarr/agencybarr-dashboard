@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:04:08.485979+00:00",
+  "generated_at": "2026-12-07T20:33:30.675532+00:00",
   "date_label": "Mon 7 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -763,19 +763,19 @@
     "items": [
       {
         "vendor": "meta",
+        "title": "Meta's Muse launches in EU",
+        "date": "7 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BTEJCRjhnRUxPMDZ0NkxEQW5WbmZSZm9qbXY5SHVybzVDMm9hRnNQdGtyOGVBZFY1bTJNc2lWdi1GZzhLcFFLbmRXMkxjZC1JRUFIRnhCMTF6Unl1ckstdmVvYw?oc=5",
+        "what": "Meta's Muse launches in EU Tech Xplore",
+        "sort": "2026-12-07T20:00:02+00:00"
+      },
+      {
+        "vendor": "meta",
         "title": "Meta\u2019s New Muse AI Agent is Now Available in the EU",
         "date": "7 Dec",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWlFxWjZFczg1ZEtyUTRGcmFORUhnOEkwcWo5dnRVWnpoTFd1a29WOU9yZm9OZjBuME1VTHVJX0lOS1oyWkR5WEJ5TU10c2V0X1dDQVRGa2lUSUpzcEpiS2h5dHhsRDZpZFZzd0RDa0p3d3Q5T3RXc2JlcHdGNXI5bXFndDYtZkNIbHJBTHgyZw?oc=5",
         "what": "Meta\u2019s New Muse AI Agent is Now Available in the EU Thurrott.com",
         "sort": "2026-12-07T18:38:44+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Meta Accelerates Muse AI Expansion With EU Launch",
-        "date": "7 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSQnpBUWhBbmlWLXQtS0VPV3FRRGNRMGs3eC1xT3ZDemNud3BJejl6cmplNFJIMkFESWd0S0J1ZFlqYjI5N3FGRkZvdDZiRjF6bWpKbGhpZl9QMUhuaHJ4ZGphTFY5Q1E?oc=5",
-        "what": "Meta Accelerates Muse AI Expansion With EU Launch SQ Magazine",
-        "sort": "2026-12-07T17:03:07+00:00"
       },
       {
         "vendor": "openweights",
@@ -803,10 +803,10 @@
       },
       {
         "vendor": "openweights",
-        "title": "MiniMax M4 launches by API, open weights promised later",
+        "title": "MiniMax launches 2.74-trillion-parameter M4 by API, holds back weights",
         "date": "4 Dec",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NVHFvVXNQdmVwanU4QVpRQktZYUlxQTB4SmUxLXJEbDlKblhncFFZckNsSWxNZ3RIY05tSkQ5b0FIOTZ1RnJRZFE2OWQ1N0k2NGhISTd1LThORXJ3OEhNMDdXQmFsZzAz?oc=5",
-        "what": "MiniMax M4 launches by API, open weights promised later BetaNews",
+        "what": "MiniMax launches 2.74-trillion-parameter M4 by API, holds back weights BetaNews",
         "sort": "2026-12-04T20:06:35+00:00"
       },
       {
@@ -852,5 +852,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "3a18b9b5d7bc5066"
+  "content_hash": "56298bca29f85b19"
 }
