@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:03:37.927877+00:00",
+  "generated_at": "2026-12-07T17:02:31.833835+00:00",
   "date_label": "Mon 7 Dec",
   "greeting": "Morning",
   "status": {
@@ -758,19 +758,19 @@
     "items": [
       {
         "vendor": "meta",
+        "title": "Meta\u2019s Muse AI agent expands to the EU following US Charm hardware release",
+        "date": "7 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdTB3MzRTMm5fZmd0M1l2SXk0cXYyRElYNVZ2d2h6bWZBNm5nLWV4V0trMlE2M040NU01UnVPbUZOVWlfVzRXT1FKVTRBQkg0YUdVZXZpWE9yd0VNSmxmT1BBTGJ1RjdQS0NCTjRFVnZ2T3RuTk1MZDRaUVQyM2M0TXBYdDlRd1poNDZvRFR3NHRKNFllQ2VDTmNzRnE0dEhpLXZPRk40c1A?oc=5",
+        "what": "Meta\u2019s Muse AI agent expands to the EU following US Charm hardware release 9to5Mac",
+        "sort": "2026-12-07T16:14:00+00:00"
+      },
+      {
+        "vendor": "meta",
         "title": "Meta launches Muse in the EU across iOS, Android, and muse.ai for users",
         "date": "7 Dec",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVTBXWDhfTk9NMnNfbG1fd053enpTOE1yUW5MXzJoWjZyTDJpcUFZYTNod0Q1Y00tSWFUcnRmakp5RGE4UzYxV1N0TkFzVzFjajBjYWtDdnlodmp0anJEeHc3VEJBZ2pnbWlPTTl5QzV4NlE0LUwwcmFOazdENmItQmJNbGk4SWxKMDhGZTNHMFBKbG51XzlPMHJuc1FzVU1rYWhXVkl2Rlphc3k0alE?oc=5",
         "what": "Meta launches Muse in the EU across iOS, Android, and muse.ai for users OODA Loop",
         "sort": "2026-12-07T15:57:48+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Meta\u2019s Muse Agent Launches in Europe, A.I. Training Included",
-        "date": "7 Dec",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zWjM5bjZmMmU0eGZobUEzS2xZaTFZTEo2SXdQdW50ZmpITTZtdU1YMEJOc0pScTZOTjV5c3dyYk1fSzBhckt0OGo3WmFHamVOYTFRY3JlLWpNYU1oWGtqYU1iZjA0eTRodlg4?oc=5",
-        "what": "Meta\u2019s Muse Agent Launches in Europe, A.I. Training Included www.trendingtopics.eu",
-        "sort": "2026-12-07T15:43:49+00:00"
       },
       {
         "vendor": "anthropic",
@@ -847,5 +847,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "ff1d6c592c458f1a"
+  "content_hash": "88adce2ef971ff45"
 }
