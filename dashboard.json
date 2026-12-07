@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:27:43.594108+00:00",
+  "generated_at": "2026-12-07T11:10:32.809279+00:00",
   "date_label": "Mon 7 Dec",
   "greeting": "Morning",
   "status": {
@@ -757,14 +757,6 @@
     ],
     "items": [
       {
-        "vendor": "meta",
-        "title": "Muse AI agent from Meta is now available in the EU",
-        "date": "7 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWJyYjFnN3JQVXRRZF9SZkRTLUJqcE43ZkFobHVHcl91MEZub3ZrWFpqa0liYnF0b05wZTF6X2Q5R2pScjRRb0tQSjlUcjk5VkFVb0Q3TEJkUUdOMi1rd2R5cXVGWVR5amNuWkpjRTg5U0ppYXJFelhXaDNPTUFUTTV5MWR6TTRxS0E?oc=5",
-        "what": "Muse AI agent from Meta is now available in the EU TestingCatalog AI News",
-        "sort": "2026-12-07T09:05:57+00:00"
-      },
-      {
         "vendor": "anthropic",
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "date": "5 Dec",
@@ -781,36 +773,12 @@
         "sort": "2026-12-04T21:43:00+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "MiniMax M4 launches by API, open weights promised later",
-        "date": "4 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NVHFvVXNQdmVwanU4QVpRQktZYUlxQTB4SmUxLXJEbDlKblhncFFZckNsSWxNZ3RIY05tSkQ5b0FIOTZ1RnJRZFE2OWQ1N0k2NGhISTd1LThORXJ3OEhNMDdXQmFsZzAz?oc=5",
-        "what": "MiniMax M4 launches by API, open weights promised later BetaNews",
-        "sort": "2026-12-04T20:06:35+00:00"
-      },
-      {
         "vendor": "anthropic",
         "title": "Claude Science, an AI workbench for scientists, is now available",
         "date": "4 Dec",
         "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
         "what": "Claude Science integrates the tools researchers use most, produces auditable artifacts, and provides flexible access to computing resources.",
         "sort": "2026-12-04T19:59:32.280000+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-        "date": "4 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdC1YSVl1SDNBbkgzU2dDbnVMZmxmdmpULW11NF82NmllQkp4RWlRNlBrWTlqV0NiWVM3cXV1T3dpekNHenJQbFItX3RMODhRUGxmTTl3Q2xFYmxUNXYwMFFDY0c2ZUNfQ25WUHdxZ1VYczdNa0xDUm9nMEtnTWxnQ3VtTmsweEwwblY0VEJXSnRmNXlyRVNj0gGXAUFVX3lxTE50LVhJWXVIM0FuSDNTZ0NudUxmbGZ2alQtbXU0XzY2aWVCSnhFaVE2UGtZOWpXQ2JZUzdxdXVPd2l6Q0d6clBsUi1fdEw4OFFQbGZNOXdDbEVibFQ1djAwUUNjRzZlQ19DblZQd3FnVVhzN01rTENSb2cwS2dNbGdDdW1OazB4TDBuVjRUQldKdGY1eXJFU2M?oc=5",
-        "what": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model MarkTechPost",
-        "sort": "2026-12-04T16:37:31+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Alibaba's Qwen releases Qwen4-35B-A3B",
-        "date": "4 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemhjMzVzQWo3ZEI4ZF9fQ25tanAyVzVmRmtUa3cxM0p1YXhnRVBCeFVldW9GRHJieUJGRUpDWWJTdDRkYWNNMVRlVm9YMDBVVUNpSjFSTXQ3R1F0YnNEQ3h2ZVFsMml5LW10X2cteWhwZF93ZWxaMFBGMFhLcmdUNU5BR00wTXhQS0QzWnB4b2xWRzgybUZV?oc=5",
-        "what": "Alibaba's Qwen releases Qwen4-35B",
-        "sort": "2026-12-04T13:41:49+00:00"
       },
       {
         "vendor": "openai",
@@ -837,15 +805,31 @@
         "sort": "2026-12-02T17:00:00+00:00"
       },
       {
-        "vendor": "meta",
-        "title": "Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed?",
+        "vendor": "openweights",
+        "title": "AWS Ops Agent code change risk analysis is now generally available",
+        "date": "2 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+        "what": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they\u2026",
+        "sort": "2026-12-02T16:00:00+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
         "date": "1 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xREdXajRJcG01VmcwX1BnTks1RUVacmtmZEg0VDI2eU1fMFNfU1ppQlVvY2tmRnlXQndSVFo3UWJpVXVqUXJvZDhHM3RBSW5iNGlqdFNNZmhDNV9TREd6T3R3aTFzQQ?oc=5",
-        "what": "Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed? Mashable",
-        "sort": "2026-12-01T22:53:19+00:00"
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+        "what": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you\u2026",
+        "sort": "2026-12-01T16:00:00+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+        "date": "1 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+        "what": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast\u2026",
+        "sort": "2026-12-01T16:00:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "1c85b69978187715"
+  "content_hash": "8fee7057f6b93e1e"
 }
