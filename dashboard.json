@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:59:33.571422+00:00",
+  "generated_at": "2026-12-08T17:06:32.696948+00:00",
   "date_label": "Tue 8 Dec",
   "greeting": "Morning",
   "status": {
@@ -762,20 +762,28 @@
     ],
     "items": [
       {
-        "vendor": "meta",
-        "title": "Meta launches Muse in Apple CarPlay \u2013 you can talk to it, but it can't control your car",
+        "vendor": "google",
+        "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
         "date": "8 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4eWY4SkdzX2c2eUpZdmRzQUhoMmpWeE1XdkN5SXNKR09sSTRwX1RoOXhvMzhLTWkzNnZFYTMtTVdfWlgzaWpXa1dIYXl6V1JDa2FMc0ZKMERKZm9nU2hkeXRRb2JzbU3SAWxBVV95cUxQcENucjNfdWJuS2o1U2JzY0FHRkJkUmEycGtUaFF1LUNvZDYwaFR6by1wVng4aW1SdGxNcF84MExpSGx5LTlCR1JYMEstQnFibVV4a0pub09FdDdqQkhVWG1rcHhUWDljdFNmS3E?oc=5",
-        "what": "Meta launches Muse in Apple CarPlay \u2013 you can talk to it, but it can't control your car Mezha",
-        "sort": "2026-12-08T13:37:00+00:00"
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+        "what": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
+        "sort": "2026-12-08T17:00:00+00:00"
       },
       {
         "vendor": "meta",
-        "title": "Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed?",
+        "title": "Meta Releases Muse Ember 1.1 With Lower Prices and Higher Agent Scores",
         "date": "8 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xREdXajRJcG01VmcwX1BnTks1RUVacmtmZEg0VDI2eU1fMFNfU1ppQlVvY2tmRnlXQndSVFo3UWJpVXVqUXJvZDhHM3RBSW5iNGlqdFNNZmhDNV9TREd6T3R3aTFzQQ?oc=5",
-        "what": "Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed? Mashable",
-        "sort": "2026-12-08T12:36:51+00:00"
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPanV0Ny04NEhXUVpKMUoxcWpGakRKcFdMejZCQ09XVTVhbjlMVUlqSmh2RUhTT1dOVVlNTWF6WnpqLWFZcUJIZl9NNEtkRTZlVjJDTE1UV3NTNm9HajBlUFdGU3RldlFVOFFkSHdUdkF4b0J5dUZ5eF9rbE12cXZxM2h5OFAxdWJKTERRaFFYZXVvMnhjTHNv?oc=5",
+        "what": "Meta Releases Muse Ember 1.1 With Lower Prices and Higher Agent Scores Unite.AI",
+        "sort": "2026-12-08T16:46:06+00:00"
+      },
+      {
+        "vendor": "meta",
+        "title": "Meta launches Muse Charm, a Tamagotchi-style device for its Muse AI agent",
+        "date": "8 Dec",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOTlrSGpfRDUyd1B1T1VPcDhaYmRCNzl0ZVdWdl9DUG9UWHpKRXA4MU5sa0hqQ1IwLW9ZaUpDUVVhZW9HdUtBQTA3M2JpbnZHWTZYNUpXblFOeXU0YUUwUU43cGtBeVRjM3hHN1BZcTBubkp2VHV6a2RqZ3oyMEJZZFZrNmtaenBza3RMT0pBcWswZGZuRXB1ZmFENXQ?oc=5",
+        "what": "Meta launches Muse Charm, a Tamagotchi-style device for its Muse AI agent ForkLog",
+        "sort": "2026-12-08T16:07:26+00:00"
       },
       {
         "vendor": "openweights",
@@ -852,5 +860,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "04d428ff3c260414"
+  "content_hash": "aafdcd751ce9df05"
 }
