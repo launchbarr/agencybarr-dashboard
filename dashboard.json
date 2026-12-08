@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T22:59:05.166900+00:00",
+  "generated_at": "2026-12-08T01:05:10.446601+00:00",
   "date_label": "Mon 7 Dec",
-  "greeting": "Afternoon",
+  "greeting": "Evening",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -763,19 +763,19 @@
     "items": [
       {
         "vendor": "meta",
+        "title": "Meta Launches Muse and Local Connectors in EU",
+        "date": "8 Dec",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOakFWSEtzQ21RRmdNS3NfRzRma3RCNjJ1czFfazBTWHVaVEZzb2Nlc2hibUQyaFpWSUJ6X3JZTDBPTWlSZVBGeWlRU25ScDJVWmNqWEJvbGZCd1V0cnZmcXZHUVVvTl9PbHFUc2UwTmRja1FyM24tUHpzWk1xZlNsZ0l2RlpKdTkwSWhsVHBLaUpBSmdzeDJZRkxXTTFyS2pkT1lkQUhn?oc=5",
+        "what": "Meta Launches Muse and Local Connectors in EU PYMNTS.com",
+        "sort": "2026-12-08T00:02:33+00:00"
+      },
+      {
+        "vendor": "meta",
         "title": "Meta's Muse launches in EU",
         "date": "7 Dec",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BTEJCRjhnRUxPMDZ0NkxEQW5WbmZSZm9qbXY5SHVybzVDMm9hRnNQdGtyOGVBZFY1bTJNc2lWdi1GZzhLcFFLbmRXMkxjZC1JRUFIRnhCMTF6Unl1ckstdmVvYw?oc=5",
         "what": "Meta's Muse launches in EU Tech Xplore",
         "sort": "2026-12-07T20:00:02+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Meta\u2019s New Muse AI Agent is Now Available in the EU",
-        "date": "7 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWlFxWjZFczg1ZEtyUTRGcmFORUhnOEkwcWo5dnRVWnpoTFd1a29WOU9yZm9OZjBuME1VTHVJX0lOS1oyWkR5WEJ5TU10c2V0X1dDQVRGa2lUSUpzcEpiS2h5dHhsRDZpZFZzd0RDa0p3d3Q5T3RXc2JlcHdGNXI5bXFndDYtZkNIbHJBTHgyZw?oc=5",
-        "what": "Meta\u2019s New Muse AI Agent is Now Available in the EU Thurrott.com",
-        "sort": "2026-12-07T18:38:44+00:00"
       },
       {
         "vendor": "openweights",
@@ -784,6 +784,14 @@
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
         "what": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search\u2026",
         "sort": "2026-12-07T15:11:00+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+        "date": "7 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+        "what": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia\u2026",
+        "sort": "2026-12-07T08:00:00+00:00"
       },
       {
         "vendor": "anthropic",
@@ -808,14 +816,6 @@
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
         "what": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games,\u2026",
         "sort": "2026-12-04T21:43:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "MiniMax launches 2.74-trillion-parameter M4 by API, holds back weights",
-        "date": "4 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NVHFvVXNQdmVwanU4QVpRQktZYUlxQTB4SmUxLXJEbDlKblhncFFZckNsSWxNZ3RIY05tSkQ5b0FIOTZ1RnJRZFE2OWQ1N0k2NGhISTd1LThORXJ3OEhNMDdXQmFsZzAz?oc=5",
-        "what": "MiniMax launches 2.74-trillion-parameter M4 by API, holds back weights BetaNews",
-        "sort": "2026-12-04T20:06:35+00:00"
       },
       {
         "vendor": "anthropic",
@@ -852,5 +852,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "dcfa8cbcd7075c7e"
+  "content_hash": "7a9d870924e10685"
 }
