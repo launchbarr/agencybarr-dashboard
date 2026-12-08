@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:25:30.741043+00:00",
+  "generated_at": "2026-12-08T03:59:29.347462+00:00",
   "date_label": "Mon 7 Dec",
   "greeting": "Evening",
   "status": {
@@ -763,19 +763,19 @@
     "items": [
       {
         "vendor": "meta",
-        "title": "Meta Launches Muse and Local Connectors in EU",
-        "date": "8 Dec",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOakFWSEtzQ21RRmdNS3NfRzRma3RCNjJ1czFfazBTWHVaVEZzb2Nlc2hibUQyaFpWSUJ6X3JZTDBPTWlSZVBGeWlRU25ScDJVWmNqWEJvbGZCd1V0cnZmcXZHUVVvTl9PbHFUc2UwTmRja1FyM24tUHpzWk1xZlNsZ0l2RlpKdTkwSWhsVHBLaUpBSmdzeDJZRkxXTTFyS2pkT1lkQUhn?oc=5",
-        "what": "Meta Launches Muse and Local Connectors in EU PYMNTS.com",
-        "sort": "2026-12-08T00:02:33+00:00"
-      },
-      {
-        "vendor": "meta",
         "title": "Meta's Muse launches in EU",
         "date": "7 Dec",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BTEJCRjhnRUxPMDZ0NkxEQW5WbmZSZm9qbXY5SHVybzVDMm9hRnNQdGtyOGVBZFY1bTJNc2lWdi1GZzhLcFFLbmRXMkxjZC1JRUFIRnhCMTF6Unl1ckstdmVvYw?oc=5",
         "what": "Meta's Muse launches in EU Tech Xplore",
         "sort": "2026-12-07T20:00:02+00:00"
+      },
+      {
+        "vendor": "meta",
+        "title": "Meta\u2019s New Muse AI Agent is Now Available in the EU",
+        "date": "7 Dec",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWlFxWjZFczg1ZEtyUTRGcmFORUhnOEkwcWo5dnRVWnpoTFd1a29WOU9yZm9OZjBuME1VTHVJX0lOS1oyWkR5WEJ5TU10c2V0X1dDQVRGa2lUSUpzcEpiS2h5dHhsRDZpZFZzd0RDa0p3d3Q5T3RXc2JlcHdGNXI5bXFndDYtZkNIbHJBTHgyZw?oc=5",
+        "what": "Meta\u2019s New Muse AI Agent is Now Available in the EU Thurrott.com",
+        "sort": "2026-12-07T18:39:09+00:00"
       },
       {
         "vendor": "openweights",
@@ -784,14 +784,6 @@
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
         "what": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search\u2026",
         "sort": "2026-12-07T15:11:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Alibaba Launches New Qwen AI Model With 1 Million Token Context Window: What It Can Do",
-        "date": "7 Dec",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbm1XdkgyQ2dVVGNCYmp5ZzVSa1haNWtwMlFuLU5QcVoxR3JOZnJCSWkyWGs3a213VTl3eDlPejhDaVZGMmY0VFdYTEFLS2NPSWFsNVlSUmZBTUZWeUNQZGpiekRyVjBDX3NvUlBxWXFtQ0pVcnNNZUFDdDg4WWpiN1ozc3hrdExPSW9RY25lckJNb2daekxBSGZuRmRYT1Y2T0ZVSkMyR1ZtNXJrSXAtWmx6bjZQZzVaRVVTN2NUYzg4d0cxY1HSAcsBQVVfeXFMTTNERzRiQlNVOUVlTkN5ZzJPeHVmdlVLOUtRMnV0Y1VCSWYxaXF4eU11WFQ0eHhMMXRTOWh1a1VPUUF3UFpCVDBfNWZaNmRKWXZ3WVVnWkk2N2dYRTZaaFVJUWJMWFdQbWE3NGN2dGxjZVNjZThxNFM4bDgycUxreFEzQ2x2U1ZyZzlSX29LS28wTnd6a3dqbGxmTlROUXlrdi1hMVd5UlV2a1NIeGRsZjhGMzVULWlLbWRjTEJVTGdYMll0TWY1bmJVNUk?oc=5",
-        "what": "Alibaba Launches New Qwen AI Model With 1 Million Token Context Window: What It Can Do News18",
-        "sort": "2026-12-07T12:32:57+00:00"
       },
       {
         "vendor": "openweights",
@@ -816,6 +808,14 @@
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQampWbG5WUTgzWGd1Sld6UHBNTmN4dEVMMUVSZXdoc2JpeTl3MHplX09MWTdzRk9HeDVoaFVnaGV0Uk11Z0xDSWgyMVI4RVFUNzA3VkZ5U2phaXNyb1RKLVJ1VjJfOS15TXQzYWZIX05VSEhqbG5kWlplZjJZcWxXWG90dGNrRjJTa0lUNQ?oc=5",
         "what": "Qwen 4 Launch: Alibaba Open",
         "sort": "2026-12-05T10:25:42+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+        "date": "4 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+        "what": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games,\u2026",
+        "sort": "2026-12-04T21:43:00+00:00"
       },
       {
         "vendor": "anthropic",
@@ -852,5 +852,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "746a319ddf9ed684"
+  "content_hash": "7c0b704981cf2341"
 }
