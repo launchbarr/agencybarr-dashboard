@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:05:10.446601+00:00",
+  "generated_at": "2026-12-08T02:25:30.741043+00:00",
   "date_label": "Mon 7 Dec",
   "greeting": "Evening",
   "status": {
@@ -787,6 +787,14 @@
       },
       {
         "vendor": "openweights",
+        "title": "Alibaba Launches New Qwen AI Model With 1 Million Token Context Window: What It Can Do",
+        "date": "7 Dec",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbm1XdkgyQ2dVVGNCYmp5ZzVSa1haNWtwMlFuLU5QcVoxR3JOZnJCSWkyWGs3a213VTl3eDlPejhDaVZGMmY0VFdYTEFLS2NPSWFsNVlSUmZBTUZWeUNQZGpiekRyVjBDX3NvUlBxWXFtQ0pVcnNNZUFDdDg4WWpiN1ozc3hrdExPSW9RY25lckJNb2daekxBSGZuRmRYT1Y2T0ZVSkMyR1ZtNXJrSXAtWmx6bjZQZzVaRVVTN2NUYzg4d0cxY1HSAcsBQVVfeXFMTTNERzRiQlNVOUVlTkN5ZzJPeHVmdlVLOUtRMnV0Y1VCSWYxaXF4eU11WFQ0eHhMMXRTOWh1a1VPUUF3UFpCVDBfNWZaNmRKWXZ3WVVnWkk2N2dYRTZaaFVJUWJMWFdQbWE3NGN2dGxjZVNjZThxNFM4bDgycUxreFEzQ2x2U1ZyZzlSX29LS28wTnd6a3dqbGxmTlROUXlrdi1hMVd5UlV2a1NIeGRsZjhGMzVULWlLbWRjTEJVTGdYMll0TWY1bmJVNUk?oc=5",
+        "what": "Alibaba Launches New Qwen AI Model With 1 Million Token Context Window: What It Can Do News18",
+        "sort": "2026-12-07T12:32:57+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
         "date": "7 Dec",
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
@@ -808,14 +816,6 @@
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQampWbG5WUTgzWGd1Sld6UHBNTmN4dEVMMUVSZXdoc2JpeTl3MHplX09MWTdzRk9HeDVoaFVnaGV0Uk11Z0xDSWgyMVI4RVFUNzA3VkZ5U2phaXNyb1RKLVJ1VjJfOS15TXQzYWZIX05VSEhqbG5kWlplZjJZcWxXWG90dGNrRjJTa0lUNQ?oc=5",
         "what": "Qwen 4 Launch: Alibaba Open",
         "sort": "2026-12-05T10:25:42+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
-        "date": "4 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-        "what": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games,\u2026",
-        "sort": "2026-12-04T21:43:00+00:00"
       },
       {
         "vendor": "anthropic",
@@ -852,5 +852,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "7a9d870924e10685"
+  "content_hash": "746a319ddf9ed684"
 }
