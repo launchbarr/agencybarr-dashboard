@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:13:22.251864+00:00",
+  "generated_at": "2026-12-08T09:00:52.546262+00:00",
   "date_label": "Tue 8 Dec",
   "greeting": "Morning",
   "status": {
@@ -763,19 +763,19 @@
     "items": [
       {
         "vendor": "meta",
+        "title": "Meta Muse AI Agent Launches in EU With AI Training Toggle for Your Chats, Default Unstated",
+        "date": "8 Dec",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWVhtM1JQYzRZcndabTBVU0dmX2VCTlBJVEhNeEZJaTJhODN0bW1NQmJuY3dQSmhfekxQWUJ6ZVYybms3VEFHbDFMbEExZUtKbFpWRm1oUnBTaTZHNzBjQUVsOE1aT2pXVGhDNGNXZDNZbXFGNmNCaGtiRUtMUWg2ME1XdGJNUmZiUTB1aXl0WEowRnZydDh0bWJqNVEyTkpDU1JUQU9zb0pfUHpXcEgtZlFNbjVXSkQ1Z2tGNUQzc0tfTTdRenNWeEx1ZkM?oc=5",
+        "what": "Meta Muse AI Agent Launches in EU With AI Training Toggle for Your Chats, Default Unstated Tech Times",
+        "sort": "2026-12-08T07:24:21+00:00"
+      },
+      {
+        "vendor": "meta",
         "title": "Meta launches Muse in the EU",
         "date": "8 Dec",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VMGpDbFNqUWJPZlVwR1huYXVmU2Nsbno4b2dKYjZqSHAwR25xNV8xNGc2RkJlY1RJSUdhcWgtOUd0aklIc3FBRWRuRjhOMDBhQkpKQXhLak1pTllOeTFvWFNTM1lwMXdVNjRvQ1NHeGJOU3BYbll0QU0zeWZCenc?oc=5",
         "what": "Meta launches Muse in the EU Social Media Today | News",
         "sort": "2026-12-08T05:13:51+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Meta Launches Muse and Local Connectors in EU",
-        "date": "8 Dec",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOakFWSEtzQ21RRmdNS3NfRzRma3RCNjJ1czFfazBTWHVaVEZzb2Nlc2hibUQyaFpWSUJ6X3JZTDBPTWlSZVBGeWlRU25ScDJVWmNqWEJvbGZCd1V0cnZmcXZHUVVvTl9PbHFUc2UwTmRja1FyM24tUHpzWk1xZlNsZ0l2RlpKdTkwSWhsVHBLaUpBSmdzeDJZRkxXTTFyS2pkT1lkQUhn?oc=5",
-        "what": "Meta Launches Muse and Local Connectors in EU PYMNTS.com",
-        "sort": "2026-12-08T00:02:33+00:00"
       },
       {
         "vendor": "openweights",
@@ -784,14 +784,6 @@
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
         "what": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search\u2026",
         "sort": "2026-12-07T15:11:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Alibaba Launches New Qwen AI Model With 1 Million Token Context Window: What It Can Do",
-        "date": "7 Dec",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbm1XdkgyQ2dVVGNCYmp5ZzVSa1haNWtwMlFuLU5QcVoxR3JOZnJCSWkyWGs3a213VTl3eDlPejhDaVZGMmY0VFdYTEFLS2NPSWFsNVlSUmZBTUZWeUNQZGpiekRyVjBDX3NvUlBxWXFtQ0pVcnNNZUFDdDg4WWpiN1ozc3hrdExPSW9RY25lckJNb2daekxBSGZuRmRYT1Y2T0ZVSkMyR1ZtNXJrSXAtWmx6bjZQZzVaRVVTN2NUYzg4d0cxY1HSAcsBQVVfeXFMTTNERzRiQlNVOUVlTkN5ZzJPeHVmdlVLOUtRMnV0Y1VCSWYxaXF4eU11WFQ0eHhMMXRTOWh1a1VPUUF3UFpCVDBfNWZaNmRKWXZ3WVVnWkk2N2dYRTZaaFVJUWJMWFdQbWE3NGN2dGxjZVNjZThxNFM4bDgycUxreFEzQ2x2U1ZyZzlSX29LS28wTnd6a3dqbGxmTlROUXlrdi1hMVd5UlV2a1NIeGRsZjhGMzVULWlLbWRjTEJVTGdYMll0TWY1bmJVNUk?oc=5",
-        "what": "Alibaba Launches New Qwen AI Model With 1 Million Token Context Window: What It Can Do News18",
-        "sort": "2026-12-07T12:32:57+00:00"
       },
       {
         "vendor": "openweights",
@@ -816,6 +808,14 @@
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
         "what": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games,\u2026",
         "sort": "2026-12-04T21:43:00+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "MiniMax launches 2.74-trillion-parameter M4 by API, holds back weights",
+        "date": "4 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NVHFvVXNQdmVwanU4QVpRQktZYUlxQTB4SmUxLXJEbDlKblhncFFZckNsSWxNZ3RIY05tSkQ5b0FIOTZ1RnJRZFE2OWQ1N0k2NGhISTd1LThORXJ3OEhNMDdXQmFsZzAz?oc=5",
+        "what": "MiniMax launches 2.74-trillion-parameter M4 by API, holds back weights BetaNews",
+        "sort": "2026-12-04T20:06:35+00:00"
       },
       {
         "vendor": "anthropic",
@@ -852,5 +852,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "a9ce17ad015170d4"
+  "content_hash": "5de26d342c48a7ca"
 }
