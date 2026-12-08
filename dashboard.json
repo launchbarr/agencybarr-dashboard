@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:03:02.024498+00:00",
+  "generated_at": "2026-12-08T21:54:52.627228+00:00",
   "date_label": "Tue 8 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -779,11 +779,11 @@
       },
       {
         "vendor": "meta",
-        "title": "Meta Releases Muse Ember 1.1 With Lower Prices and Higher Agent Scores",
+        "title": "Meta launches Muse Charm, a Tamagotchi-style device for its Muse AI agent",
         "date": "8 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPanV0Ny04NEhXUVpKMUoxcWpGakRKcFdMejZCQ09XVTVhbjlMVUlqSmh2RUhTT1dOVVlNTWF6WnpqLWFZcUJIZl9NNEtkRTZlVjJDTE1UV3NTNm9HajBlUFdGU3RldlFVOFFkSHdUdkF4b0J5dUZ5eF9rbE12cXZxM2h5OFAxdWJKTERRaFFYZXVvMnhjTHNv?oc=5",
-        "what": "Meta Releases Muse Ember 1.1 With Lower Prices and Higher Agent Scores Unite.AI",
-        "sort": "2026-12-08T16:46:06+00:00"
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOTlrSGpfRDUyd1B1T1VPcDhaYmRCNzl0ZVdWdl9DUG9UWHpKRXA4MU5sa0hqQ1IwLW9ZaUpDUVVhZW9HdUtBQTA3M2JpbnZHWTZYNUpXblFOeXU0YUUwUU43cGtBeVRjM3hHN1BZcTBubkp2VHV6a2RqZ3oyMEJZZFZrNmtaenBza3RMT0pBcWswZGZuRXB1ZmFENXQ?oc=5",
+        "what": "Meta launches Muse Charm, a Tamagotchi-style device for its Muse AI agent ForkLog",
+        "sort": "2026-12-08T16:07:26+00:00"
       },
       {
         "vendor": "openweights",
@@ -860,5 +860,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "3b27cd40ad17ff54"
+  "content_hash": "9371e98d104e6810"
 }
