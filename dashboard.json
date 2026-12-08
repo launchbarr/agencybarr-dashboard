@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T05:03:34.981638+00:00",
-  "date_label": "Mon 7 Dec",
-  "greeting": "Evening",
+  "generated_at": "2026-12-08T06:00:30.386656+00:00",
+  "date_label": "Tue 8 Dec",
+  "greeting": "Morning",
   "status": {
-    "state": "ok",
-    "label": "Online",
+    "state": "degraded",
+    "label": "Degraded",
     "open_incidents": 0
   },
   "sources": [
@@ -573,7 +573,7 @@
       "name": "Stripe",
       "status_url": "https://status.stripe.com",
       "logo": "logos/stripe.png",
-      "state": "ok",
+      "state": "degraded",
       "self": "Stripe",
       "children": [
         {
@@ -598,7 +598,7 @@
         },
         {
           "name": "Acquirers and payment methods",
-          "state": "ok"
+          "state": "degraded"
         }
       ]
     }
@@ -763,19 +763,19 @@
     "items": [
       {
         "vendor": "meta",
+        "title": "Meta launches Muse in the EU",
+        "date": "8 Dec",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VMGpDbFNqUWJPZlVwR1huYXVmU2Nsbno4b2dKYjZqSHAwR25xNV8xNGc2RkJlY1RJSUdhcWgtOUd0aklIc3FBRWRuRjhOMDBhQkpKQXhLak1pTllOeTFvWFNTM1lwMXdVNjRvQ1NHeGJOU3BYbll0QU0zeWZCenc?oc=5",
+        "what": "Meta launches Muse in the EU Social Media Today | News",
+        "sort": "2026-12-08T05:13:51+00:00"
+      },
+      {
+        "vendor": "meta",
         "title": "Meta Launches Muse and Local Connectors in EU",
         "date": "8 Dec",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOakFWSEtzQ21RRmdNS3NfRzRma3RCNjJ1czFfazBTWHVaVEZzb2Nlc2hibUQyaFpWSUJ6X3JZTDBPTWlSZVBGeWlRU25ScDJVWmNqWEJvbGZCd1V0cnZmcXZHUVVvTl9PbHFUc2UwTmRja1FyM24tUHpzWk1xZlNsZ0l2RlpKdTkwSWhsVHBLaUpBSmdzeDJZRkxXTTFyS2pkT1lkQUhn?oc=5",
         "what": "Meta Launches Muse and Local Connectors in EU PYMNTS.com",
         "sort": "2026-12-08T00:02:33+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Meta's Muse launches in EU",
-        "date": "7 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BTEJCRjhnRUxPMDZ0NkxEQW5WbmZSZm9qbXY5SHVybzVDMm9hRnNQdGtyOGVBZFY1bTJNc2lWdi1GZzhLcFFLbmRXMkxjZC1JRUFIRnhCMTF6Unl1ckstdmVvYw?oc=5",
-        "what": "Meta's Muse launches in EU Tech Xplore",
-        "sort": "2026-12-07T20:00:02+00:00"
       },
       {
         "vendor": "openweights",
@@ -852,5 +852,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "3cd5071ea4c50246"
+  "content_hash": "4e079bd490207b2b"
 }
