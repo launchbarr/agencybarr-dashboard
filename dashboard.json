@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:59:38.153336+00:00",
+  "generated_at": "2026-12-08T15:59:33.571422+00:00",
   "date_label": "Tue 8 Dec",
   "greeting": "Morning",
   "status": {
@@ -763,19 +763,19 @@
     "items": [
       {
         "vendor": "meta",
+        "title": "Meta launches Muse in Apple CarPlay \u2013 you can talk to it, but it can't control your car",
+        "date": "8 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4eWY4SkdzX2c2eUpZdmRzQUhoMmpWeE1XdkN5SXNKR09sSTRwX1RoOXhvMzhLTWkzNnZFYTMtTVdfWlgzaWpXa1dIYXl6V1JDa2FMc0ZKMERKZm9nU2hkeXRRb2JzbU3SAWxBVV95cUxQcENucjNfdWJuS2o1U2JzY0FHRkJkUmEycGtUaFF1LUNvZDYwaFR6by1wVng4aW1SdGxNcF84MExpSGx5LTlCR1JYMEstQnFibVV4a0pub09FdDdqQkhVWG1rcHhUWDljdFNmS3E?oc=5",
+        "what": "Meta launches Muse in Apple CarPlay \u2013 you can talk to it, but it can't control your car Mezha",
+        "sort": "2026-12-08T13:37:00+00:00"
+      },
+      {
+        "vendor": "meta",
         "title": "Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed?",
         "date": "8 Dec",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xREdXajRJcG01VmcwX1BnTks1RUVacmtmZEg0VDI2eU1fMFNfU1ppQlVvY2tmRnlXQndSVFo3UWJpVXVqUXJvZDhHM3RBSW5iNGlqdFNNZmhDNV9TREd6T3R3aTFzQQ?oc=5",
         "what": "Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed? Mashable",
         "sort": "2026-12-08T12:36:51+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Idealista Announces Muse Integration With Meta",
-        "date": "8 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM3hWT08yQkhUZUI3NW41cVJBdExSNWFOWTZaaDRqZFI0OGNfc1l0YUIwdnBEWWJ1RHQwUUdZZ0lXcldJcy1sRVVnZU90R2tzWWQyS3NpYzlBbVVrX3RyV1gydzJNV1dFV2JWM05NU2RTeHNUX2pNVkY0dE9FaWpza2tUM1VlRWtfT0xsUzVFQTcyR3o3N2c?oc=5",
-        "what": "Idealista Announces Muse Integration With Meta Property Portal Watch",
-        "sort": "2026-12-08T10:59:10+00:00"
       },
       {
         "vendor": "openweights",
@@ -852,5 +852,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "8165292bf1d7f12b"
+  "content_hash": "04d428ff3c260414"
 }
