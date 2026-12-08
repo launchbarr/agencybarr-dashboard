@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:06:32.696948+00:00",
+  "generated_at": "2026-12-08T17:57:10.806651+00:00",
   "date_label": "Tue 8 Dec",
   "greeting": "Morning",
   "status": {
@@ -771,19 +771,19 @@
       },
       {
         "vendor": "meta",
+        "title": "Meta releases Muse Ember 1.1, highly efficient model that bucks tokenmaxxing trend (META:NASDAQ)",
+        "date": "8 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ0RMUGtNc3BZdlEyOXRTYkN5XzlFOHhOcXBPdl9YZU9FckRMVDh3NkxJckZQT2NCaVB6ZkdlTmpBVGd2LU1VblVoTmpSUlgySFVJNEQ5QUgyT2xrQTBESVRCUXFYMGlSRFVzcVlwQ1c2czRRUWkwSWM2NGpfZHlyaGo3LThxMnhmSVplSU9Ec0FIdHZxVTdPeVdnM09ZcUZBakZrLXF2NTg0MnNvc25xakY2emhyR1RyMWc?oc=5",
+        "what": "Meta releases Muse Ember 1.1, highly efficient model that bucks tokenmaxxing trend (META:NASDAQ) Seeking Alpha",
+        "sort": "2026-12-08T16:54:48+00:00"
+      },
+      {
+        "vendor": "meta",
         "title": "Meta Releases Muse Ember 1.1 With Lower Prices and Higher Agent Scores",
         "date": "8 Dec",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPanV0Ny04NEhXUVpKMUoxcWpGakRKcFdMejZCQ09XVTVhbjlMVUlqSmh2RUhTT1dOVVlNTWF6WnpqLWFZcUJIZl9NNEtkRTZlVjJDTE1UV3NTNm9HajBlUFdGU3RldlFVOFFkSHdUdkF4b0J5dUZ5eF9rbE12cXZxM2h5OFAxdWJKTERRaFFYZXVvMnhjTHNv?oc=5",
         "what": "Meta Releases Muse Ember 1.1 With Lower Prices and Higher Agent Scores Unite.AI",
         "sort": "2026-12-08T16:46:06+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Meta launches Muse Charm, a Tamagotchi-style device for its Muse AI agent",
-        "date": "8 Dec",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOTlrSGpfRDUyd1B1T1VPcDhaYmRCNzl0ZVdWdl9DUG9UWHpKRXA4MU5sa0hqQ1IwLW9ZaUpDUVVhZW9HdUtBQTA3M2JpbnZHWTZYNUpXblFOeXU0YUUwUU43cGtBeVRjM3hHN1BZcTBubkp2VHV6a2RqZ3oyMEJZZFZrNmtaenBza3RMT0pBcWswZGZuRXB1ZmFENXQ?oc=5",
-        "what": "Meta launches Muse Charm, a Tamagotchi-style device for its Muse AI agent ForkLog",
-        "sort": "2026-12-08T16:07:26+00:00"
       },
       {
         "vendor": "openweights",
@@ -860,5 +860,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "aafdcd751ce9df05"
+  "content_hash": "1f652128390c490c"
 }
