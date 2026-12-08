@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T22:55:56.784988+00:00",
+  "generated_at": "2026-12-08T23:56:40.069136+00:00",
   "date_label": "Tue 8 Dec",
-  "greeting": "Afternoon",
+  "greeting": "Evening",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -762,12 +762,28 @@
     ],
     "items": [
       {
+        "vendor": "meta",
+        "title": "Meta launches updated small proprietary model Muse Ember 1.1, cutting per-task costs in half",
+        "date": "8 Dec",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNelR5dlZIOFJDV3VUSFZGRE9FbFZhc1ViQzhxTXBtSmVCeS12ZkRsMEcxeWZ5UDlnZXhVc3VOZ2IwR0ZHU3ZwT2NPNEoxWWFVZUVNU055SzNQMWdXTEE5bGVualF0NWNFVldtRHo0ajZxdHBDQUxVUkVVNkpnTHlxUkw4MUtoYS03cWNEbTYzNUY4ZlJQdHplRERfcFBka2o1Z2xBa1kyUFdHRy1NRk5Qd1pVUkhKWjQxX09jZHlpbGd2RURQ?oc=5",
+        "what": "Meta launches updated small proprietary model Muse Ember 1.1, cutting per",
+        "sort": "2026-12-08T18:51:10+00:00"
+      },
+      {
         "vendor": "google",
         "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
         "date": "8 Dec",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
         "what": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
         "sort": "2026-12-08T17:00:00+00:00"
+      },
+      {
+        "vendor": "meta",
+        "title": "Tech Tuesday: Meta Launches \u2018Muse Charm'",
+        "date": "8 Dec",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMzNqcnR2M01mQ2MwcVk3ZHFLSEF0TV9mODZUX0NXWmhFQk5rWUlXMmdqUzEwZE1RZlQ1a2o4cU5hY3d6Vlh2NTFoaVV6YlRNVUZoUWplVi1ZWWlUT1dFejU3aHVIXzB5MnRHVVQ0RFBuLUJhT2RteDFucjhHa0wyOXhOWFJJMldadHYzcWU0dkxSZ9IBmgFBVV95cUxPUHVUckpmNEdQTjlOR1ZhZ1BjQWFhWnRfN3dUSDV2dGs2bG43ZFlwSnVzZy1IZ3RHclNobHBGM2hFMHp3dmFDaDlleWhmb2RJZW5yTFNudjR0X2k2WnpkVlcyMjJrZng0cm9vVDlhZEVPUlE5cHlWN3RmRVVGc21ianpaTWIzb3NuRG9ua0Ezb2wxbnRmbFFMc1N3?oc=5",
+        "what": "Tech Tuesday: Meta Launches \u2018Muse Charm' NBC Boston",
+        "sort": "2026-12-08T16:31:10+00:00"
       },
       {
         "vendor": "openweights",
@@ -844,5 +860,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "2bf35e9c93e00a98"
+  "content_hash": "8b6528b6088874f6"
 }
