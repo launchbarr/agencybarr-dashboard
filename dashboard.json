@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:54:52.627228+00:00",
+  "generated_at": "2026-12-08T22:55:56.784988+00:00",
   "date_label": "Tue 8 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -762,28 +762,12 @@
     ],
     "items": [
       {
-        "vendor": "meta",
-        "title": "Meta launches updated small proprietary model Muse Ember 1.1, cutting per-task costs in half",
-        "date": "8 Dec",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNelR5dlZIOFJDV3VUSFZGRE9FbFZhc1ViQzhxTXBtSmVCeS12ZkRsMEcxeWZ5UDlnZXhVc3VOZ2IwR0ZHU3ZwT2NPNEoxWWFVZUVNU055SzNQMWdXTEE5bGVualF0NWNFVldtRHo0ajZxdHBDQUxVUkVVNkpnTHlxUkw4MUtoYS03cWNEbTYzNUY4ZlJQdHplRERfcFBka2o1Z2xBa1kyUFdHRy1NRk5Qd1pVUkhKWjQxX09jZHlpbGd2RURQ?oc=5",
-        "what": "Meta launches updated small proprietary model Muse Ember 1.1, cutting per",
-        "sort": "2026-12-08T18:51:10+00:00"
-      },
-      {
         "vendor": "google",
         "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
         "date": "8 Dec",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
         "what": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
         "sort": "2026-12-08T17:00:00+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Meta launches Muse Charm, a Tamagotchi-style device for its Muse AI agent",
-        "date": "8 Dec",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOTlrSGpfRDUyd1B1T1VPcDhaYmRCNzl0ZVdWdl9DUG9UWHpKRXA4MU5sa0hqQ1IwLW9ZaUpDUVVhZW9HdUtBQTA3M2JpbnZHWTZYNUpXblFOeXU0YUUwUU43cGtBeVRjM3hHN1BZcTBubkp2VHV6a2RqZ3oyMEJZZFZrNmtaenBza3RMT0pBcWswZGZuRXB1ZmFENXQ?oc=5",
-        "what": "Meta launches Muse Charm, a Tamagotchi-style device for its Muse AI agent ForkLog",
-        "sort": "2026-12-08T16:07:26+00:00"
       },
       {
         "vendor": "openweights",
@@ -860,5 +844,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "9371e98d104e6810"
+  "content_hash": "2bf35e9c93e00a98"
 }
