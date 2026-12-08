@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:59:29.347462+00:00",
+  "generated_at": "2026-12-08T05:03:34.981638+00:00",
   "date_label": "Mon 7 Dec",
   "greeting": "Evening",
   "status": {
@@ -631,8 +631,8 @@
         "kind": "mixed",
         "items": [
           {
-            "title": "We are running down delays in contacts and tasks updates",
-            "what": "Our team is actively investigating the issue and working to restore normal update speeds as quickly as possible. We apologize for the inconvenience and appreciate your patience while we work to resolve this.",
+            "title": "Delays in Bulk Email delivery We\u2019re aware that some bulk email actions are taking longer than usual to send",
+            "what": "",
             "source": "https://status.gohighlevel.com"
           },
           {
@@ -763,19 +763,19 @@
     "items": [
       {
         "vendor": "meta",
+        "title": "Meta Launches Muse and Local Connectors in EU",
+        "date": "8 Dec",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOakFWSEtzQ21RRmdNS3NfRzRma3RCNjJ1czFfazBTWHVaVEZzb2Nlc2hibUQyaFpWSUJ6X3JZTDBPTWlSZVBGeWlRU25ScDJVWmNqWEJvbGZCd1V0cnZmcXZHUVVvTl9PbHFUc2UwTmRja1FyM24tUHpzWk1xZlNsZ0l2RlpKdTkwSWhsVHBLaUpBSmdzeDJZRkxXTTFyS2pkT1lkQUhn?oc=5",
+        "what": "Meta Launches Muse and Local Connectors in EU PYMNTS.com",
+        "sort": "2026-12-08T00:02:33+00:00"
+      },
+      {
+        "vendor": "meta",
         "title": "Meta's Muse launches in EU",
         "date": "7 Dec",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BTEJCRjhnRUxPMDZ0NkxEQW5WbmZSZm9qbXY5SHVybzVDMm9hRnNQdGtyOGVBZFY1bTJNc2lWdi1GZzhLcFFLbmRXMkxjZC1JRUFIRnhCMTF6Unl1ckstdmVvYw?oc=5",
         "what": "Meta's Muse launches in EU Tech Xplore",
         "sort": "2026-12-07T20:00:02+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Meta\u2019s New Muse AI Agent is Now Available in the EU",
-        "date": "7 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWlFxWjZFczg1ZEtyUTRGcmFORUhnOEkwcWo5dnRVWnpoTFd1a29WOU9yZm9OZjBuME1VTHVJX0lOS1oyWkR5WEJ5TU10c2V0X1dDQVRGa2lUSUpzcEpiS2h5dHhsRDZpZFZzd0RDa0p3d3Q5T3RXc2JlcHdGNXI5bXFndDYtZkNIbHJBTHgyZw?oc=5",
-        "what": "Meta\u2019s New Muse AI Agent is Now Available in the EU Thurrott.com",
-        "sort": "2026-12-07T18:39:09+00:00"
       },
       {
         "vendor": "openweights",
@@ -852,5 +852,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "7c0b704981cf2341"
+  "content_hash": "3cd5071ea4c50246"
 }
