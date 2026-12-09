@@ -22,8 +22,9 @@
     try {
       var t = new Date(iso);
       if (isNaN(t.getTime())) return '';
-      return t.toLocaleString('en-US', { weekday: 'short', month: 'short', day: 'numeric',
-                                         hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+      var day = t.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+      var clock = t.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+      return day + ' at ' + clock;
     } catch (e) { return ''; }
   }
 

@@ -71,7 +71,8 @@ def parse_statuspage_incidents(page):
         if cut > 0:
             body = body[:cut]
         # headline first, then whatever the status page says about it
-        parts = re.split(r"\s+(?=From about|From \d|We[\u2019']re|We are|You may see|This is|Our team|What this means)",
+        parts = re.split(r"\s+(?=From about|From \d|We[\u2019']re|We are|You may see|This is|Our team"
+                         r"|What this means|The issue|This incident|The incident)",
                          body, maxsplit=1)
         title = parts[0].strip()
         detail = parts[1].strip() if len(parts) > 1 else ""
@@ -167,14 +168,17 @@ VENDORS = [{"key": k, "label": l, "lab": lab} for k, l, lab in CARDS]
 AI_FEEDS = [
     ("openai", "https://openai.com/news/rss.xml"),
     ("google", "https://blog.google/products/gemini/rss/"),
+    # Meta's own newsroom: real summaries, unlike the search feed that only
+    # returns the headline plus the outlet name
+    ("meta", "https://about.fb.com/news/feed/"),
     # AWS's page announces everyone's models on Bedrock, so it belongs in the aggregate
     ("openweights", "https://aws.amazon.com/about-aws/whats-new/recent/feed/"),
 ]
 
 NEWS_SEARCH = [
-    ("meta", '"Meta AI" OR Muse OR Llama', ["Meta"]),
+    # OpenAI, Anthropic, Google, Meta and Amazon all publish feeds above.
+    # xAI and the open-weight labs do not, so they stay on search.
     ("xai", '"xAI" OR Grok', ["xAI"]),
-    ("openai", '"OpenAI" GPT', ["OpenAI"]),
     ("openweights", 'DeepSeek model OR "DeepSeek V"', ["DeepSeek"]),
     ("openweights", 'Qwen Alibaba model', ["Qwen", "Alibaba"]),
     ("openweights", 'Kimi Moonshot model', ["Kimi", "Moonshot"]),
@@ -187,7 +191,8 @@ MODEL_WORDS = ("gpt", "claude", "gemini", "ergo", "nova", "llama", "mistral", "q
                "grok", "deepseek", "gemma", "opus", "sonnet", "haiku", "glm", "muse", "qwen",
                "o1", "o3", "o4", "kimi", "moonshot", "minimax", "astra", "sol")
 RELEASE_WORDS = ("introducing", "announc", "launch", "release", "now available",
-                 "generally available", "in preview", " goes ga", "unveil", "ships", "debut")
+                 "generally available", "in preview", " goes ga", "unveil", "ships", "debut",
+                 "meet ", "now in")
 NOISE_WORDS = ("crypto", "policy", "funding", "careers", "hiring", "tutorial", "webinar",
                "podcast", "customer story", "how to", "pricing update", "partnership",
                "stock", "shares", "lawsuit", "review", "chatgpt for", "for sales",
