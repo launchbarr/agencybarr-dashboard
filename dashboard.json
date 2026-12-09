@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:07:34.471205+00:00",
+  "generated_at": "2026-12-09T22:10:35.763764+00:00",
   "date_label": "Wed 9 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -617,8 +617,8 @@
         "items": [
           {
             "date": "9 Dec",
-            "title": "AI studio issue The issue is resolved now",
-            "what": "",
+            "title": "AI studio issue",
+            "what": "The issue is resolved now. Ai-studio is working fine now.",
             "source": "https://status.gohighlevel.com"
           }
         ],
@@ -627,21 +627,8 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [
-          {
-            "date": "9 Dec",
-            "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
-            "what": "Reported by TechCrunch",
-            "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOS1BQ0pBbFFJb04zckdMMk9TeWxjbkJpUUhGbkFCQlhsYUFUVUk1R3hLY2gySGhJSkdKR2FiczRTQjBnTE0xaFM2NUlkSDNMQ3NOZWNVWkdXVGtZY0wzWHBPNXEtTnVnM2ljam9YYWtYYnBUNTJ2Z0pTaURoRWcyd0NtbGtiMkdQaGpObWhnYkhXUVExN3RZd3NuLThNam9OcGkwdw?oc=5"
-          },
-          {
-            "date": "9 Dec",
-            "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
-            "what": "Reported by MarkTechPost",
-            "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbEJUWnVzMm1RRjRxdXdkUDFXVjdmZlhYQjVsMGFUU29xcEloLVhWaVE4U2l2YXluN2RSTHhNb1VmMzNvVHl0cmJUT0FiYlUxWkJmSEIzTTl4MXk2WmVydWo3N1haRFhlTzRHOGlYSGtKa2dVS2xr0gF3QVVfeXFMTWpsQlRadXMybVFGNHF1d2RQMVdWN2ZmWFhCNWwwYVRTb3FwSWgtWFZpUThTaXZheW43ZFJMeE1vVWYzM29UeXRyYlRPQWJiVTFaQmZIQjNNOXgxeTZaZXJ1ajc3WFpEWGVPNEc4aVhIa0prZ1VLbGs?oc=5"
-          }
-        ],
-        "count": 2
+        "items": [],
+        "count": 0
       }
     ]
   },
@@ -654,8 +641,8 @@
         "kind": "incident",
         "items": [
           {
-            "title": "AI studio issue The issue is resolved now",
-            "what": "",
+            "title": "AI studio issue",
+            "what": "The issue is resolved now. Ai-studio is working fine now.",
             "source": "https://status.gohighlevel.com"
           }
         ]
@@ -796,22 +783,6 @@
     ],
     "items": [
       {
-        "vendor": "meta",
-        "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
-        "date": "9 Dec",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOS1BQ0pBbFFJb04zckdMMk9TeWxjbkJpUUhGbkFCQlhsYUFUVUk1R3hLY2gySGhJSkdKR2FiczRTQjBnTE0xaFM2NUlkSDNMQ3NOZWNVWkdXVGtZY0wzWHBPNXEtTnVnM2ljam9YYWtYYnBUNTJ2Z0pTaURoRWcyd0NtbGtiMkdQaGpObWhnYkhXUVExN3RZd3NuLThNam9OcGkwdw?oc=5",
-        "what": "Reported by TechCrunch",
-        "sort": "2026-12-09T17:50:19+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
-        "date": "9 Dec",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbEJUWnVzMm1RRjRxdXdkUDFXVjdmZlhYQjVsMGFUU29xcEloLVhWaVE4U2l2YXluN2RSTHhNb1VmMzNvVHl0cmJUT0FiYlUxWkJmSEIzTTl4MXk2WmVydWo3N1haRFhlTzRHOGlYSGtKa2dVS2xr0gF3QVVfeXFMTWpsQlRadXMybVFGNHF1d2RQMVdWN2ZmWFhCNWwwYVRTb3FwSWgtWFZpUThTaXZheW43ZFJMeE1vVWYzM29UeXRyYlRPQWJiVTFaQmZIQjNNOXgxeTZaZXJ1ajc3WFpEWGVPNEc4aVhIa0prZ1VLbGs?oc=5",
-        "what": "Reported by MarkTechPost",
-        "sort": "2026-12-09T12:11:22+00:00"
-      },
-      {
         "vendor": "google",
         "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
         "date": "8 Dec",
@@ -826,6 +797,14 @@
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
         "what": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search\u2026",
         "sort": "2026-12-07T15:11:00+00:00"
+      },
+      {
+        "vendor": "meta",
+        "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+        "date": "7 Dec",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+        "what": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin\u2019s Christmas\u2026",
+        "sort": "2026-12-07T14:00:55+00:00"
       },
       {
         "vendor": "openweights",
@@ -878,5 +857,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "b49ae8eb81a7c4a6"
+  "content_hash": "aebfa9d13e5097f7"
 }
