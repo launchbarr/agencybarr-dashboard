@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:14:40.635865+00:00",
+  "generated_at": "2026-12-09T21:46:39.322346+00:00",
   "date_label": "Wed 9 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -607,18 +607,34 @@
     "cards": [
       {
         "key": "agency",
-        "label": "Agency",
+        "label": "Platform",
+        "items": [],
         "count": 0
       },
       {
         "key": "client",
-        "label": "Client",
+        "label": "Incidents",
+        "items": [],
         "count": 0
       },
       {
         "key": "new",
-        "label": "New",
-        "count": 0
+        "label": "Releases",
+        "items": [
+          {
+            "date": "9 Dec",
+            "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOS1BQ0pBbFFJb04zckdMMk9TeWxjbkJpUUhGbkFCQlhsYUFUVUk1R3hLY2gySGhJSkdKR2FiczRTQjBnTE0xaFM2NUlkSDNMQ3NOZWNVWkdXVGtZY0wzWHBPNXEtTnVnM2ljam9YYWtYYnBUNTJ2Z0pTaURoRWcyd0NtbGtiMkdQaGpObWhnYkhXUVExN3RZd3NuLThNam9OcGkwdw?oc=5"
+          },
+          {
+            "date": "9 Dec",
+            "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbEJUWnVzMm1RRjRxdXdkUDFXVjdmZlhYQjVsMGFUU29xcEloLVhWaVE4U2l2YXluN2RSTHhNb1VmMzNvVHl0cmJUT0FiYlUxWkJmSEIzTTl4MXk2WmVydWo3N1haRFhlTzRHOGlYSGtKa2dVS2xr0gF3QVVfeXFMTWpsQlRadXMybVFGNHF1d2RQMVdWN2ZmWFhCNWwwYVRTb3FwSWgtWFZpUThTaXZheW43ZFJMeE1vVWYzM29UeXRyYlRPQWJiVTFaQmZIQjNNOXgxeTZaZXJ1ajc3WFpEWGVPNEc4aVhIa0prZ1VLbGs?oc=5"
+          }
+        ],
+        "count": 2
       }
     ]
   },
@@ -771,11 +787,11 @@
       },
       {
         "vendor": "meta",
-        "title": "UK opens Meta probe over WhatsApp AI curbs weeks after Muse launch",
+        "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
         "date": "9 Dec",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQzB0WG0xWGphRFlhU3NZT0dJWlAyN2VFZldGZWtDSzJkUTd0QnNrRWdxMU5sdm9meVh0d0pKT0NIbjFHdzNXMnRpcnlHVHFnYWlnRnNrWnFxaXlVeU5KdVplTWt3a3ZiNVFCcHNONGx4VFI3dlZqbFZ5RmlJMWJnaGJYalZyQQ?oc=5",
-        "what": "UK opens Meta probe over WhatsApp AI curbs weeks after Muse launch The Next Web",
-        "sort": "2026-12-09T17:47:13+00:00"
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbEJUWnVzMm1RRjRxdXdkUDFXVjdmZlhYQjVsMGFUU29xcEloLVhWaVE4U2l2YXluN2RSTHhNb1VmMzNvVHl0cmJUT0FiYlUxWkJmSEIzTTl4MXk2WmVydWo3N1haRFhlTzRHOGlYSGtKa2dVS2xr0gF3QVVfeXFMTWpsQlRadXMybVFGNHF1d2RQMVdWN2ZmWFhCNWwwYVRTb3FwSWgtWFZpUThTaXZheW43ZFJMeE1vVWYzM29UeXRyYlRPQWJiVTFaQmZIQjNNOXgxeTZaZXJ1ajc3WFpEWGVPNEc4aVhIa0prZ1VLbGs?oc=5",
+        "what": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks MarkTechPost",
+        "sort": "2026-12-09T12:11:22+00:00"
       },
       {
         "vendor": "google",
@@ -844,5 +860,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "8e2191d265031984"
+  "content_hash": "37873c8ed36c96eb"
 }
