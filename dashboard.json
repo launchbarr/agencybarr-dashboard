@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:04:11.007370+00:00",
+  "generated_at": "2026-12-09T10:48:44.586918+00:00",
   "date_label": "Wed 9 Dec",
   "greeting": "Morning",
   "status": {
@@ -763,19 +763,19 @@
     "items": [
       {
         "vendor": "meta",
+        "title": "Meta launches Muse Ember 1.1 at half the cost per task",
+        "date": "9 Dec",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeWpXMUxPc25FNWtCSkI4X3VnaUtKbkJRVDZweXhNVnBYU18xRlN5QjBEWHMzbnVtamRCNUtsdHM3LTZmeFdTeGxnM1U5MTRkdVNTZjBpLWR4dzVvamVESEdkWkZPWTZLdVY1NnZId3VhZEpJSHlid2k3TFZyeTNJeXBaUC16WHFoTEdWRFphNA?oc=5",
+        "what": "Meta launches Muse Ember 1.1 at half the cost per task TestingCatalog AI News",
+        "sort": "2026-12-09T10:16:00+00:00"
+      },
+      {
+        "vendor": "meta",
         "title": "Meta launches its Muse AI agent across the EU while regulators are still talking",
         "date": "9 Dec",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnN5YjhveE95UElELUh5TlFNckpBa2Utd1lGMkNaMUFVdlhaMVQyamlWZDlBcDNSdjBnZmE5VzU2ZXRsTEpQQk5mLURBWnNpTDNqYVdWeVJWTVVTYnJsaFhJZDlxMUdsanhHc2tpVmRVaW9JVWtWdVZscXpwSG1GR1VmMURIaGtsUTlIS1lGdnlobmlDc3dScDJ2bk9wQ1czZFFuRzNYSXFJemF2?oc=5",
         "what": "Meta launches its Muse AI agent across the EU while regulators are still talking Startup Fortune",
         "sort": "2026-12-09T07:54:20+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Meta launches Muse Ember 1.1 with major efficiency improvements",
-        "date": "8 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMHU0NU82eDd3UUxFS04wUjhIa0VSTlBmTk9RcmNXbF83Wm5NRGFNenhreThEaXhDMFB3aGY3clpCVWJPQXBjN2hudHFfNldIZjBtbUxMb2djdUI3VG9MUTFOTHFNbWtrVWlPcjNJUktKaGFTNm96TzBLY20yTjdJUVNGUl90WG5hTHl1S3hfMFp5Yjh1WlVSTG5qS01lSlFGTkE?oc=5",
-        "what": "Meta launches Muse Ember 1.1 with major efficiency improvements SiliconANGLE",
-        "sort": "2026-12-08T23:54:00+00:00"
       },
       {
         "vendor": "google",
@@ -860,5 +860,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "4f920f52dc29ab7d"
+  "content_hash": "7ecd584805a7354d"
 }
