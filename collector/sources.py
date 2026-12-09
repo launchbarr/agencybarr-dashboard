@@ -191,7 +191,8 @@ NOISE_WORDS = ("crypto", "policy", "funding", "careers", "hiring", "tutorial", "
                "release dates", "what is", "explained", "guide", "weighs", "safety",
                "risk", "revenue", "reportedly", "rumour", "rumor", "vs ", "comparison",
                "benchmark", "cheaper than", "limits", "ollama", "every ", "list of", "withhold", "surges", "firm",
-               "market", "valuation", "raises $")
+               "market", "valuation", "raises $", "probe", "regulator", "antitrust",
+               "investigation", "curbs", "scrutiny")
 
 
 # things a lab publishes on its own site that matter even without a model in the title

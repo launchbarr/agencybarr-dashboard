@@ -127,6 +127,67 @@ def greeting_for(now):
 
 
 
+def preview_text(title, what):
+    """The feed blurb, unless it is only the headline with the outlet appended."""
+    if not what:
+        return ""
+    def norm(s):
+        return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
+    t, w = norm(title), norm(what)
+    if not t or not w:
+        return what
+    if w.startswith(t[:60]) or t.startswith(w[:60]):
+        return ""
+    return what
+
+
+def today_block(changes, news_items, incidents, now):
+    """What is actually new today, in the three groups the page shows.
+
+    platform  - HighLevel changes published today (the stack the agency runs on)
+    incidents - status events open now, or opened today (what a client can feel)
+    releases  - AI releases published today (new capability worth knowing about)
+
+    Every card carries its own items, because the page renders the counts and the
+    panels from the same list. A count is therefore never able to disagree with
+    what the panel says.
+    """
+    label = local_now(now).strftime("%-d %b")
+
+    def change_rows():
+        return [{"date": c["date"], "title": c["title"], "what": c.get("what", ""),
+                 "source": c["source"]}
+                for c in changes if c.get("date") == label]
+
+    def incident_rows():
+        rows = []
+        for i in incidents:
+            dated = str(i.get("date", ""))
+            opened_today = dated.split(" ")[:2] == label.split(" ")
+            if not i.get("open") and not opened_today:
+                continue
+            rows.append({"date": label,
+                         "title": i.get("title", ""),
+                         "what": i.get("what", ""),
+                         "source": "https://status.gohighlevel.com"})
+        return rows
+
+    def release_rows():
+        return [{"date": n["date"], "title": n["title"],
+                 "what": preview_text(n["title"], n.get("what", "")),
+                 "source": n["url"]}
+                for n in news_items if n.get("date") == label]
+
+    cards = [
+        {"key": "agency", "label": "Platform", "items": change_rows()},
+        {"key": "client", "label": "Incidents", "items": incident_rows()},
+        {"key": "new", "label": "Releases", "items": release_rows()},
+    ]
+    for c in cards:
+        c["count"] = len(c["items"])
+    return {"cards": cards}
+
+
 def content_hash(payload):
     """Fingerprint of everything a reader would notice, ignoring timestamps."""
     import hashlib
@@ -200,6 +261,15 @@ def build():
     open_incidents = [i for i in hl.get("incidents", []) if i.get("open")]
     open_incidents += oa.get("incidents_relevant", [])
 
+    # collected first: Today and the AI section render from the same lists, so the
+    # payload cannot claim a count the page has no items for
+    try:
+        with open("dashboard.json") as f:
+            previous = json.load(f)
+    except Exception:
+        previous = {}
+    news, seen = ai_releases(days=7, previous=previous)
+
     state = worst(*[s["state"] for s in sources])
     payload = {
         "generated_at": now.isoformat(),
@@ -211,18 +281,10 @@ def build():
             "open_incidents": len(open_incidents),
         },
         "sources": sources,
-        "today": {"cards": [{"key": "agency", "label": "Agency", "count": 0},
-                             {"key": "client", "label": "Client", "count": 0},
-                             {"key": "new", "label": "New", "count": 0}]},
+        "today": today_block(changes, news, hl.get("incidents", []), now),
         "history": history_block(changes, hl.get("incidents", [])),
+        "news": {"window": "Last 7 days", "vendors": VENDORS, "items": news, "seen": seen},
     }
-    try:
-        with open("dashboard.json") as f:
-            previous = json.load(f)
-    except Exception:
-        previous = {}
-    news, seen = ai_releases(days=7, previous=previous)
-    payload["news"] = {"window": "Last 7 days", "vendors": VENDORS, "items": news, "seen": seen}
 
     payload["content_hash"] = content_hash(payload)
     return payload

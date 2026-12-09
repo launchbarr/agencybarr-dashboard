@@ -541,6 +541,11 @@
               vertical-align:-2px; color:var(--dim); }
   .hkpis .cardicon { width:11px; height:11px; margin-right:4px; }
   .hcat .cardicon { margin-bottom:0; }
+  .stalebar{margin:0 0 14px;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,145,71,.45);background:rgba(255,145,71,.12);color:#ffd0ad;font-size:13px;line-height:1.45}
+  .stalebar[hidden]{display:none}
+  html[data-theme="light"] .stalebar{color:#7a3b00;background:rgba(255,145,71,.14);border-color:rgba(200,110,20,.45)}
+  .upd{font-size:11.5px;color:var(--dim,#99a0ba);white-space:nowrap}
+  @media (max-width:560px){.upd{display:none}}
 </style>
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
 <meta name="googlebot" content="noindex, nofollow">
@@ -556,7 +561,7 @@
       <span class="nm">Dashboard</span>
     </div>
     <div class="r">
-      <span class="date" id="today">Sun Dec 6</span>
+      <span class="date" id="today"></span><span class="upd" id="updated"></span>
       <button class="switch" id="themeBtn" role="switch" aria-checked="false" aria-label="Light or dark">
         <span class="track">
           <svg class="ic sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -567,10 +572,12 @@
     </div>
   </div>
 
-  <!-- GREETING + STACK -->
-  <p class="briefline centre" id="briefline">Morning. Nothing new since Thursday, and one thing needs you.</p>
+  <div class="stalebar" id="stalebar" hidden></div>
 
-  <div class="statushead"><span class="seclabel">Status</span><span class="statusval">Online</span></div>
+  <!-- GREETING + STACK -->
+  <p class="briefline centre" id="briefline">Loading today’s snapshot…</p>
+
+  <div class="statushead"><span class="seclabel">Status</span><span class="statusval">Checking</span></div>
   <section class="pulseband">
     <div class="srcgrid">
       <div class="src"><button class="srcmain" data-src="hl"><span class="lamp"></span><span class="snm">HighLevel</span></button><a class="srclink" href="https://status.gohighlevel.com" target="_blank" rel="noopener" aria-label="Open HighLevel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a></div>
@@ -592,7 +599,7 @@
   <div class="grid2">
   <div class="col-main">
       <span class="seclabel">Today</span>
-      <div class="kpis" role="tablist"><button class="cat" data-cat="agency" role="tab"><span class="ct">Agency</span><b>0</b></button><button class="cat" data-cat="client" role="tab"><span class="ct">Client</span><b>0</b></button><button class="cat" data-cat="new" role="tab"><span class="ct">New</span><b>0</b></button></div>
+      <div class="kpis" role="tablist"><button class="cat" data-cat="agency" role="tab"><span class="ct">Platform</span><b>&mdash;</b></button><button class="cat" data-cat="client" role="tab"><span class="ct">Incidents</span><b>&mdash;</b></button><button class="cat" data-cat="new" role="tab"><span class="ct">Releases</span><b>&mdash;</b></button></div>
       <div class="catpanel" data-cat="agency" hidden><p class="empty">Nothing new today.</p></div>
       <div class="catpanel" data-cat="client" hidden><p class="empty">Nothing new today.</p></div>
       <div class="catpanel" data-cat="new" hidden><p class="empty">Nothing new today.</p></div>
@@ -641,10 +648,8 @@
   (function () {
     var el = document.getElementById('today');
     if (!el) return;
-    var d = new Date(2026, 11, 6);
-    var day = d.toLocaleDateString('en-US', { weekday: 'short' });
-    var mon = d.toLocaleDateString('en-US', { month: 'short' });
-    el.textContent = day + ' ' + mon + ' ' + d.getDate();
+    var d = new Date();
+    el.textContent = d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
   })();
 
   (function () {
@@ -676,7 +681,8 @@
     function href(el) { var a = el.querySelector('.extlink, .srclink'); return a ? a.href : ''; }
 
     push('# Agencybarr Dashboard', '');
-    push('Snapshot: ' + txt(document.querySelector('.date')), '');
+    push('Snapshot: ' + [txt(document.querySelector('.date')), txt(document.getElementById('updated'))]
+      .filter(Boolean).join(' \u00b7 '), '');
     push(txt(document.getElementById('briefline')), '');
     push('');
 
@@ -747,42 +753,6 @@
 
 
 
-  function composeBrief() {
-    var el = document.getElementById('briefline');
-    if (!el) return;
-
-    var today = new Date(2026, 11, 6);
-    var dow = today.getDay();
-    var hour = new Date().getHours();
-    var greet = (dow === 0 || dow === 6)
-      ? 'Happy ' + today.toLocaleDateString('en-US', { weekday: 'long' })
-      : (hour < 12 ? 'Morning' : hour < 17 ? 'Afternoon' : 'Evening');
-
-    // only what is true today. everything else is on the page already.
-    var state = 'Nothing new today';
-    var bs = document.querySelector('.batchwrap .bs');
-    if (bs) {
-      var m = bs.textContent.match(/(\d+)\s+changes?,\s*\w+\s+(\d+)\s+(\w+)/i);
-      if (m) {
-        var count = parseInt(m[1], 10);
-        var sameDay = parseInt(m[2], 10) === today.getDate() &&
-                      m[3] === today.toLocaleDateString('en-US', { month: 'short' });
-        if (sameDay && count > 0) {
-          var words = {1:'One',2:'Two',3:'Three',4:'Four',5:'Five',6:'Six',7:'Seven',8:'Eight',9:'Nine',10:'Ten'};
-          state = (words[count] || count) + (count === 1 ? ' change' : ' changes') + ' so far today';
-        }
-      }
-    }
-
-    var mark = document.querySelector('.statusval.bad');
-    var lead = '';
-    if (mark) {
-      var what = mark.getAttribute('data-incident') || '';
-      lead = what ? what + ' is having trouble.' : 'Something is having trouble.';
-    }
-    el.innerHTML = '<b>' + greet + '.</b> ' + (lead || state + '.');
-  }
-  composeBrief();
 
 
   document.querySelectorAll('.extlink').forEach(function (a) {
@@ -867,24 +837,6 @@
     });
   });
 
-  var cb = document.getElementById('copyBrief');
-  if (cb) cb.addEventListener('click', function () {
-    var t = ['Agencybarr daily brief, Fri 5 Dec',
-             '',
-             'Needs you: Claim your WhatsApp handles. Handles are unique and first come, first served.',
-             '',
-             'Status: good. 55 of 55 up, 25 days clean, 99.86% over 90 days.',
-             '',
-             '8 changes on 4 Dec: Phone 5, WhatsApp 1, AI Studio 1, Agency 1.',
-             '',
-             'Tell clients: WhatsApp business handles are rolling out, we can reserve yours.',
-             'Watch: Twilio carrier partial on EU SMS and US East, US voice fine.'].join('\n');
-    navigator.clipboard.writeText(t).then(function () {
-      cb.textContent = 'Copied';
-      setTimeout(function () { cb.textContent = 'Copy brief'; }, 1600);
-    });
-  });
-
   var tip = document.getElementById('tip');
   document.querySelectorAll('.strip .s[data-date]').forEach(function (el) {
     el.addEventListener('mouseenter', function () {
@@ -916,6 +868,25 @@
   function lamp(state) { return state && state !== 'ok' ? ' bad' : ''; }
   function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]; }); }
 
+  var LS_KEY = 'ab-snapshot';
+
+  /* When something was collected, in the reader's own timezone. */
+  function localTime(iso) {
+    try {
+      var t = new Date(iso);
+      if (isNaN(t.getTime())) return '';
+      return t.toLocaleString('en-US', { weekday: 'short', month: 'short', day: 'numeric',
+                                         hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+    } catch (e) { return ''; }
+  }
+
+  function showBar(msg) {
+    var b = document.getElementById('stalebar');
+    if (!b) return;
+    b.hidden = !msg;
+    b.textContent = msg || '';
+  }
+
   function row(item, cls) {
     var link = item.status_url
       ? '<a class="extlink" href="' + esc(item.status_url) + '" target="_blank" rel="noopener" aria-label="Open ' + esc(item.name) + '">' + ARROW + '</a>'
@@ -936,13 +907,18 @@
 
   function render(d) {
     document.getElementById('today').textContent = d.date_label || '';
+    var upd = document.getElementById('updated');
+    if (upd) upd.textContent = d.generated_at ? 'Updated ' + localTime(d.generated_at) : '';
+    try { localStorage.setItem(LS_KEY, JSON.stringify(d)); } catch (e) {}
 
     var st = d.status || {};
     var val = document.querySelector('.statusval');
     if (val) { val.textContent = st.label || ''; val.className = 'statusval' + (st.state && st.state !== 'ok' ? ' bad' : ''); }
 
     var brief = document.getElementById('briefline');
-    if (brief && st.open_incidents) brief.innerHTML = '<b>' + (d.greeting || '') + '</b> ' + st.open_incidents + ' open incident.';
+    var newToday = ((d.today && d.today.cards) || []).reduce(function (n, c) { return n + (c.count || 0); }, 0);
+    if (brief && st.open_incidents) brief.innerHTML = '<b>' + (d.greeting || '') + '</b> ' + st.open_incidents + ' open incident' + (st.open_incidents === 1 ? '' : 's') + '.';
+    else if (brief && newToday > 0) brief.innerHTML = '<b>' + (d.greeting || '') + '</b> ' + newToday + ' new today.';
     else if (brief) brief.innerHTML = '<b>' + (d.greeting || '') + '</b> Nothing new today.';
 
     /* stack */
@@ -1103,9 +1079,53 @@
   }
 
   fetch('dashboard.json?t=' + Date.now(), { cache: 'no-store' })
-    .then(function (r) { return r.json(); })
-    .then(render)
-    .catch(function (e) { console.warn('dashboard.json not loaded:', e); });
+    .then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .then(function (d) {
+      render(d);
+      showBar('');
+      /* generated_at only moves when the content changes, so an old timestamp on
+         a quiet day is normal. What matters is whether this is today's snapshot. */
+      var nowD = new Date();
+      var todayLabel = nowD.toLocaleDateString('en-US', { weekday: 'short' })
+        + ' ' + nowD.getDate() + ' ' + nowD.toLocaleDateString('en-US', { month: 'short' });
+      var age = (Date.now() - new Date(d.generated_at).getTime()) / 36e5;
+      if (d.date_label && d.date_label !== todayLabel) {
+        showBar('This is the snapshot from ' + d.date_label + '. Today has not been collected yet.');
+      } else if (isFinite(age) && age > 26) {
+        showBar('This snapshot is more than a day old. Last updated ' + localTime(d.generated_at) + '.');
+      }
+    })
+    .catch(function (e) {
+      console.warn('dashboard.json not loaded:', e);
+      var cached = null;
+      try { cached = JSON.parse(localStorage.getItem(LS_KEY) || 'null'); } catch (err) {}
+      if (cached && cached.generated_at) {
+        render(cached);
+        showBar('Live data is unavailable right now. This is the last snapshot, from '
+                + localTime(cached.generated_at) + '.');
+        return;
+      }
+      var sv = document.querySelector('.statusval');
+      if (sv) { sv.textContent = 'Unavailable'; sv.className = 'statusval bad'; }
+      var brief = document.getElementById('briefline');
+      if (brief) brief.innerHTML = '<b>Heads up.</b> Live status cannot be loaded right now.';
+      ['.col-main', '.pulseband', '#histband', '#newsband'].forEach(function (sel) {
+        var el = document.querySelector(sel);
+        if (el) el.hidden = true;
+      });
+      /* their headings carry a summary line that would otherwise look current */
+      ['histwin', 'newswin'].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el && el.parentElement) {
+          el.parentElement.hidden = true;
+          el.parentElement.style.display = 'none'; /* [hidden] loses to display:flex */
+        }
+      });
+      showBar('Dashboard data could not be loaded, so nothing here is current.');
+    });
 })();
 
 </script>
