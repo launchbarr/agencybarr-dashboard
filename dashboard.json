@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:58:40.303338+00:00",
+  "generated_at": "2026-12-09T22:07:34.471205+00:00",
   "date_label": "Wed 9 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -614,8 +614,15 @@
       {
         "key": "client",
         "label": "Incidents",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "9 Dec",
+            "title": "AI studio issue The issue is resolved now",
+            "what": "",
+            "source": "https://status.gohighlevel.com"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "new",
@@ -640,8 +647,19 @@
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "2 incident, 10 changes",
+    "summary": "3 incident, 10 changes",
     "days": [
+      {
+        "date": "9 Dec",
+        "kind": "incident",
+        "items": [
+          {
+            "title": "AI studio issue The issue is resolved now",
+            "what": "",
+            "source": "https://status.gohighlevel.com"
+          }
+        ]
+      },
       {
         "date": "7 Dec",
         "kind": "mixed",
@@ -860,5 +878,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "cea3b1e5be21c760"
+  "content_hash": "b49ae8eb81a7c4a6"
 }
