@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:17:19.746544+00:00",
+  "generated_at": "2026-12-09T20:14:40.635865+00:00",
   "date_label": "Wed 9 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -771,11 +771,11 @@
       },
       {
         "vendor": "meta",
-        "title": "Meta releases Muse Ember 1.1 with improved coding and agent performance",
+        "title": "UK opens Meta probe over WhatsApp AI curbs weeks after Muse launch",
         "date": "9 Dec",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlhkZ0hReVB4TVFQeTB2TWdVQ0psYUpyOHpVaTRQTHBvaGxlajdNUHFkRnRwVmd1OUdQdXFlQndxcmZSWFd4aDZRemxoVG9acnJMbS1iN0FrOXpKXzRrSFRqSzR0bTk1Y1BoeTU0SjI0d242eXNYWFd6bGlWY3Z4X3BfOG8?oc=5",
-        "what": "Meta releases Muse Ember 1.1 with improved coding and agent performance Online Tech Tips",
-        "sort": "2026-12-09T13:55:06+00:00"
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQzB0WG0xWGphRFlhU3NZT0dJWlAyN2VFZldGZWtDSzJkUTd0QnNrRWdxMU5sdm9meVh0d0pKT0NIbjFHdzNXMnRpcnlHVHFnYWlnRnNrWnFxaXlVeU5KdVplTWt3a3ZiNVFCcHNONGx4VFI3dlZqbFZ5RmlJMWJnaGJYalZyQQ?oc=5",
+        "what": "UK opens Meta probe over WhatsApp AI curbs weeks after Muse launch The Next Web",
+        "sort": "2026-12-09T17:47:13+00:00"
       },
       {
         "vendor": "google",
@@ -840,17 +840,9 @@
         "url": "https://openai.com/index/how-we-measure-alignment",
         "what": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can\u2026",
         "sort": "2026-12-03T12:00:00+00:00"
-      },
-      {
-        "vendor": "openai",
-        "title": "The demand for frontier intelligence",
-        "date": "2 Dec",
-        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-        "what": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-        "sort": "2026-12-02T20:00:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "95a75c90eb01bf4e"
+  "content_hash": "8e2191d265031984"
 }
