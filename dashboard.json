@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T14:54:26.484288+00:00",
+  "generated_at": "2026-12-09T18:17:19.746544+00:00",
   "date_label": "Wed 9 Dec",
-  "greeting": "Morning",
+  "greeting": "Afternoon",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -763,19 +763,19 @@
     "items": [
       {
         "vendor": "meta",
-        "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
+        "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
         "date": "9 Dec",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbEJUWnVzMm1RRjRxdXdkUDFXVjdmZlhYQjVsMGFUU29xcEloLVhWaVE4U2l2YXluN2RSTHhNb1VmMzNvVHl0cmJUT0FiYlUxWkJmSEIzTTl4MXk2WmVydWo3N1haRFhlTzRHOGlYSGtKa2dVS2xr0gF3QVVfeXFMTWpsQlRadXMybVFGNHF1d2RQMVdWN2ZmWFhCNWwwYVRTb3FwSWgtWFZpUThTaXZheW43ZFJMeE1vVWYzM29UeXRyYlRPQWJiVTFaQmZIQjNNOXgxeTZaZXJ1ajc3WFpEWGVPNEc4aVhIa0prZ1VLbGs?oc=5",
-        "what": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks MarkTechPost",
-        "sort": "2026-12-09T12:11:22+00:00"
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOS1BQ0pBbFFJb04zckdMMk9TeWxjbkJpUUhGbkFCQlhsYUFUVUk1R3hLY2gySGhJSkdKR2FiczRTQjBnTE0xaFM2NUlkSDNMQ3NOZWNVWkdXVGtZY0wzWHBPNXEtTnVnM2ljam9YYWtYYnBUNTJ2Z0pTaURoRWcyd0NtbGtiMkdQaGpObWhnYkhXUVExN3RZd3NuLThNam9OcGkwdw?oc=5",
+        "what": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger TechCrunch",
+        "sort": "2026-12-09T17:50:19+00:00"
       },
       {
         "vendor": "meta",
-        "title": "Meta launches Muse Ember 1.1 at half the cost per task",
+        "title": "Meta releases Muse Ember 1.1 with improved coding and agent performance",
         "date": "9 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeWpXMUxPc25FNWtCSkI4X3VnaUtKbkJRVDZweXhNVnBYU18xRlN5QjBEWHMzbnVtamRCNUtsdHM3LTZmeFdTeGxnM1U5MTRkdVNTZjBpLWR4dzVvamVESEdkWkZPWTZLdVY1NnZId3VhZEpJSHlid2k3TFZyeTNJeXBaUC16WHFoTEdWRFphNA?oc=5",
-        "what": "Meta launches Muse Ember 1.1 at half the cost per task TestingCatalog AI News",
-        "sort": "2026-12-09T10:53:57+00:00"
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlhkZ0hReVB4TVFQeTB2TWdVQ0psYUpyOHpVaTRQTHBvaGxlajdNUHFkRnRwVmd1OUdQdXFlQndxcmZSWFd4aDZRemxoVG9acnJMbS1iN0FrOXpKXzRrSFRqSzR0bTk1Y1BoeTU0SjI0d242eXNYWFd6bGlWY3Z4X3BfOG8?oc=5",
+        "what": "Meta releases Muse Ember 1.1 with improved coding and agent performance Online Tech Tips",
+        "sort": "2026-12-09T13:55:06+00:00"
       },
       {
         "vendor": "google",
@@ -848,17 +848,9 @@
         "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
         "what": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
         "sort": "2026-12-02T20:00:00+00:00"
-      },
-      {
-        "vendor": "google",
-        "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-        "date": "2 Dec",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-        "what": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
-        "sort": "2026-12-02T17:00:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "ea3cc10c25b80248"
+  "content_hash": "95a75c90eb01bf4e"
 }
