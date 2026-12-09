@@ -59,11 +59,16 @@ def summarise(item, limit=230):
     # release date, when there is one
     text = re.sub(r'^\d{1,2}(?:st|nd|rd|th)?(?:\s+of)?\s+\w+(?:\s+to\s+\d{1,2}(?:st|nd|rd|th)?(?:\s+of)?\s+\w+)?,?\s+\d{4}\s*', '', text)
 
+    # a leading "Summary" heading introduces the body; stopping at it would
+    # leave the description empty, which is what happened to CVE-style posts
+    text = re.sub(r"^(?:Summary|What[\u2019']?s new)\s+", "", text, flags=re.I)
+
     # the availability line ends at a known phrase, not at a full stop
     text = re.sub(r'^.*?(?:No setup needed|Admins turn it on|No configuration needed|No action needed)\s+', '', text, count=1)
 
     # stop before the structured sections
-    text = re.split(r"What'?s new|What’s new|\s##\s|Key changes|Summary|📌|🚀", text)[0].strip()
+    text = re.split(r"What'?s new|What’s new|\s##\s|Key changes|Summary|📌|🚀|❓|Why\?|What[’']s improved",
+                    text)[0].strip()
 
     out = ""
     for part in re.split(r'(?<=[.!?])\s+', text):
@@ -127,20 +132,6 @@ def greeting_for(now):
 
 
 
-def preview_text(title, what):
-    """The feed blurb, unless it is only the headline with the outlet appended."""
-    if not what:
-        return ""
-    def norm(s):
-        return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
-    t, w = norm(title), norm(what)
-    if not t or not w:
-        return what
-    if w.startswith(t[:60]) or t.startswith(w[:60]):
-        return ""
-    return what
-
-
 def today_block(changes, news_items, incidents, now):
     """What is actually new today, in the three groups the page shows.
 
@@ -173,8 +164,7 @@ def today_block(changes, news_items, incidents, now):
         return rows
 
     def release_rows():
-        return [{"date": n["date"], "title": n["title"],
-                 "what": preview_text(n["title"], n.get("what", "")),
+        return [{"date": n["date"], "title": n["title"], "what": n.get("what", ""),
                  "source": n["url"]}
                 for n in news_items if n.get("date") == label]
 

@@ -71,10 +71,13 @@ def parse_statuspage_incidents(page):
         if cut > 0:
             body = body[:cut]
         # headline first, then whatever the status page says about it
-        parts = re.split(r'\s+(?=From about|From \d|We are|We\'re|You may see|This is|Our team)', body, maxsplit=1)
+        parts = re.split(r"\s+(?=From about|From \d|We[\u2019']re|We are|You may see|This is|Our team|What this means)",
+                         body, maxsplit=1)
         title = parts[0].strip()
         detail = parts[1].strip() if len(parts) > 1 else ""
         title = re.split(r'(?<=[a-z])\.\s', title)[0][:110].strip()
+        # the status page closes every incident with advice; the summary is before it
+        detail = re.split(r"\s*What this means", detail)[0].strip()
         detail = re.sub(r'\s+', ' ', detail)
         if len(detail) > 240:
             detail = detail[:240].rsplit(' ', 1)[0] + "."
@@ -288,7 +291,8 @@ def _from_feed(vendor, url, cutoff, out):
         if not _looks_like_release(title, vendor_authored=True):
             continue
         out.append({"vendor": vendor, "title": title, "date": when.strftime("%-d %b"),
-                    "url": l.group(1).strip(), "what": _blurb(it), "sort": when.isoformat()})
+                    "url": l.group(1).strip(), "what": preview_text(title, _blurb(it)),
+                    "sort": when.isoformat()})
 
 
 def _from_search(vendor, query, names, cutoff, out):
@@ -318,7 +322,32 @@ def _from_search(vendor, query, names, cutoff, out):
             continue
         clean = re.sub(r'\s*[-\u2013]\s*[^-\u2013]{1,40}$', '', title).strip()
         out.append({"vendor": vendor, "title": clean, "date": when.strftime("%-d %b"),
-                    "url": l.group(1).strip(), "what": _blurb(it), "sort": when.isoformat()})
+                    "url": l.group(1).strip(), "what": preview_text(clean, _blurb(it)),
+                    "sort": when.isoformat()})
+
+
+def preview_text(title, what):
+    """A blurb worth showing, or a source credit when the feed only repeats the title.
+
+    Google News hands back "<headline> <outlet>" as the description, which adds
+    nothing under a heading that already says the headline. Rather than leave the
+    item bare, credit the outlet; that is true, and it is not invented copy.
+    """
+    if not what:
+        return ""
+    def norm(s):
+        return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
+    t, w = norm(title), norm(what)
+    if not t or not w:
+        return what
+    if w.startswith(t[:60]) or t.startswith(w[:60]):
+        words = what.strip().split()
+        if len(words) > 1:
+            outlet = words[-1].strip(" -\u2013\u2014")
+            if outlet and norm(" ".join(words[:-1])).startswith(t[:60]):
+                return "Reported by " + outlet
+        return ""
+    return what
 
 
 def ai_releases(days=21, previous=None):
@@ -361,7 +390,8 @@ def ai_releases(days=21, previous=None):
                 continue
             out.append({"vendor": "anthropic", "title": title,
                         "date": when.strftime("%-d %b"), "url": url,
-                        "what": _article_blurb(url), "sort": when.isoformat()})
+                        "what": preview_text(title, _article_blurb(url)),
+                        "sort": when.isoformat()})
     except Exception:
         pass
 
