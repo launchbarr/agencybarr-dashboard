@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T22:10:35.763764+00:00",
+  "generated_at": "2026-12-09T23:59:18.843813+00:00",
   "date_label": "Wed 9 Dec",
-  "greeting": "Afternoon",
+  "greeting": "Evening",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -617,8 +617,8 @@
         "items": [
           {
             "date": "9 Dec",
-            "title": "AI studio issue",
-            "what": "The issue is resolved now. Ai-studio is working fine now.",
+            "title": "Contacts sync delay issue",
+            "what": "We are experiencing an issue with contact syncing. Contacts that are created or updated via bulk actions / workflows may take longer than usual to appear or update in SmartLists. No data is lost. Updates are queued and will be applied once.",
             "source": "https://status.gohighlevel.com"
           }
         ],
@@ -641,8 +641,8 @@
         "kind": "incident",
         "items": [
           {
-            "title": "AI studio issue",
-            "what": "The issue is resolved now. Ai-studio is working fine now.",
+            "title": "Contacts sync delay issue",
+            "what": "We are experiencing an issue with contact syncing. Contacts that are created or updated via bulk actions / workflows may take longer than usual to appear or update in SmartLists. No data is lost. Updates are queued and will be applied once.",
             "source": "https://status.gohighlevel.com"
           }
         ]
@@ -857,5 +857,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "aebfa9d13e5097f7"
+  "content_hash": "71d819e1940858b6"
 }
