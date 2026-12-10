@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:41:47.025345+00:00",
+  "generated_at": "2026-12-10T15:42:05.187725+00:00",
   "date_label": "Thu 10 Dec",
   "greeting": "Morning",
   "status": {
@@ -611,6 +611,12 @@
         "items": [
           {
             "date": "10 Dec",
+            "title": "\ud83d\udd10 Introducing Staff Permissions for Restaurants [Founder&apos;s Plan Exclusive]",
+            "what": "Give every team member the right access, from the host stand to the kitchen! \ud83d\udd10 Restaurants now has its own place in Roles & permissions.",
+            "source": "https://ideas.gohighlevel.com/changelog/introducing-staff-permissions-for-restaurants-founders-plan-exclusive"
+          },
+          {
+            "date": "10 Dec",
             "title": "See Look-Alike Records Before You Add a New Custom Object Record",
             "what": "Duplicate detection now works for Custom Objects. When you add a record or edit an existing one, HighLevel checks the primary field as you type, such as Property Name, and shows records that may already exist.",
             "source": "https://ideas.gohighlevel.com/changelog/see-look-alike-records-before-you-add-a-new-custom-object-record"
@@ -628,7 +634,7 @@
             "source": "https://ideas.gohighlevel.com/changelog/project-management-smarter-access-stronger-privacy"
           }
         ],
-        "count": 3
+        "count": 4
       },
       {
         "key": "client",
@@ -676,6 +682,13 @@
             "title": "QR Codes Not Working",
             "what": "We are aware of an issue where QR code scanning is failing and returning an error. Our team is actively investigating the issue and working to identify the cause. We will provide further updates as more information becomes available.",
             "source": "https://status.gohighlevel.com"
+          },
+          {
+            "date": "10 Dec",
+            "published": "2026-12-10T14:11:59+00:00",
+            "title": "\ud83d\udd10 Introducing Staff Permissions for Restaurants [Founder&apos;s Plan Exclusive]",
+            "what": "Give every team member the right access, from the host stand to the kitchen! \ud83d\udd10 Restaurants now has its own place in Roles & permissions.",
+            "source": "https://ideas.gohighlevel.com/changelog/introducing-staff-permissions-for-restaurants-founders-plan-exclusive"
           },
           {
             "date": "10 Dec",
@@ -778,13 +791,6 @@
             "title": "Know when your dialer is ready for calls",
             "what": "The phone icon in the top bar now shows if your dialer can take calls. If the dialer drops, it reconnects on its own and tells you when it is back.",
             "source": "https://ideas.gohighlevel.com/changelog/know-when-your-dialer-is-ready-for-calls"
-          },
-          {
-            "date": "4 Dec",
-            "published": "2026-12-04T13:59:50+00:00",
-            "title": "WhatsApp business usernames, now in HighLevel",
-            "what": "Give each of your WhatsApp numbers a business username (an @handle) and manage it right from the number's Profile tab. A contact who hasn't saved your number sees only digits today.",
-            "source": "https://ideas.gohighlevel.com/changelog/whatsapp-business-usernames-now-in-highlevel"
           }
         ]
       }
@@ -892,5 +898,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "61eb02596761daf0"
+  "content_hash": "a9e823a73c5eacb8"
 }
