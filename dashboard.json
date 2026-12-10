@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:40:53.862627+00:00",
+  "generated_at": "2026-12-10T13:41:47.025345+00:00",
   "date_label": "Thu 10 Dec",
   "greeting": "Morning",
   "status": {
@@ -611,18 +611,37 @@
         "items": [
           {
             "date": "10 Dec",
+            "title": "See Look-Alike Records Before You Add a New Custom Object Record",
+            "what": "Duplicate detection now works for Custom Objects. When you add a record or edit an existing one, HighLevel checks the primary field as you type, such as Property Name, and shows records that may already exist.",
+            "source": "https://ideas.gohighlevel.com/changelog/see-look-alike-records-before-you-add-a-new-custom-object-record"
+          },
+          {
+            "date": "10 Dec",
+            "title": "Multiple WhatsApp accounts in one sub-account",
+            "what": "Bring your whole sales team, your support desk and your campaigns onto WhatsApp in a single sub-account.",
+            "source": "https://ideas.gohighlevel.com/changelog/multiple-whatsapp-accounts-in-one-sub-account"
+          },
+          {
+            "date": "10 Dec",
             "title": "Project Management: Smarter access, stronger privacy",
             "what": "Overview Privacy in Project Management just got stronger. Previously, account admins could access private Spaces, Folders, and Lists even when they hadn't been explicitly added.",
             "source": "https://ideas.gohighlevel.com/changelog/project-management-smarter-access-stronger-privacy"
           }
         ],
-        "count": 1
+        "count": 3
       },
       {
         "key": "client",
         "label": "Incidents",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "10 Dec",
+            "title": "QR Codes Not Working",
+            "what": "We are aware of an issue where QR code scanning is failing and returning an error. Our team is actively investigating the issue and working to identify the cause. We will provide further updates as more information becomes available.",
+            "source": "https://status.gohighlevel.com"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "new",
@@ -630,23 +649,48 @@
         "items": [
           {
             "date": "10 Dec",
+            "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
+            "what": "Reported by Finance",
+            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5"
+          },
+          {
+            "date": "10 Dec",
             "title": "China's Moonshot AI to launch first Kimi Flash model, with inference running on Chinese-made chips",
             "what": "Reported by Chinese",
             "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HRndRSG1UdjJkbklQSktLdHZ4d1JKd2hfTE5ocVhoUHNFVUxRdGxVem5SdzBfZmpOX25NaTlXVTRoTjNLcVU1NC1WMlNaYlJDaTg4UmJIbWxpLTdvUkUwdllOenRRRy1nUGdMSVlCOUlXcXlBTmc?oc=5"
           }
         ],
-        "count": 1
+        "count": 2
       }
     ]
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "3 incident, 10 changes",
+    "summary": "4 incident, 10 changes",
     "days": [
       {
         "date": "10 Dec",
-        "kind": "changes",
+        "kind": "mixed",
         "items": [
+          {
+            "title": "QR Codes Not Working",
+            "what": "We are aware of an issue where QR code scanning is failing and returning an error. Our team is actively investigating the issue and working to identify the cause. We will provide further updates as more information becomes available.",
+            "source": "https://status.gohighlevel.com"
+          },
+          {
+            "date": "10 Dec",
+            "published": "2026-12-10T13:30:00+00:00",
+            "title": "See Look-Alike Records Before You Add a New Custom Object Record",
+            "what": "Duplicate detection now works for Custom Objects. When you add a record or edit an existing one, HighLevel checks the primary field as you type, such as Property Name, and shows records that may already exist.",
+            "source": "https://ideas.gohighlevel.com/changelog/see-look-alike-records-before-you-add-a-new-custom-object-record"
+          },
+          {
+            "date": "10 Dec",
+            "published": "2026-12-10T11:57:47+00:00",
+            "title": "Multiple WhatsApp accounts in one sub-account",
+            "what": "Bring your whole sales team, your support desk and your campaigns onto WhatsApp in a single sub-account.",
+            "source": "https://ideas.gohighlevel.com/changelog/multiple-whatsapp-accounts-in-one-sub-account"
+          },
           {
             "date": "10 Dec",
             "published": "2026-12-10T09:48:41+00:00",
@@ -741,20 +785,6 @@
             "title": "WhatsApp business usernames, now in HighLevel",
             "what": "Give each of your WhatsApp numbers a business username (an @handle) and manage it right from the number's Profile tab. A contact who hasn't saved your number sees only digits today.",
             "source": "https://ideas.gohighlevel.com/changelog/whatsapp-business-usernames-now-in-highlevel"
-          },
-          {
-            "date": "4 Dec",
-            "published": "2026-12-04T13:54:30+00:00",
-            "title": "Ask AI now answers your agency dashboard revenue questions",
-            "what": "Your Agency Dashboard is not just charts and tables anymore \u2014 now you can also just ask.",
-            "source": "https://ideas.gohighlevel.com/changelog/ask-ai-now-answers-your-agency-dashboard-revenue-questions"
-          },
-          {
-            "date": "4 Dec",
-            "published": "2026-12-04T07:39:29+00:00",
-            "title": "Can\u2019t Find the Phone Number You Need? Submit a Request",
-            "what": "You can now tell us which phone numbers you need directly from the purchase screen when your search returns no results.",
-            "source": "https://ideas.gohighlevel.com/changelog/cant-find-the-phone-number-you-need-submit-a-request"
           }
         ]
       }
@@ -797,11 +827,27 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
+        "date": "10 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5",
+        "what": "Reported by Finance",
+        "sort": "2026-12-10T11:56:00+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "China's Moonshot AI to launch first Kimi Flash model, with inference running on Chinese-made chips",
         "date": "10 Dec",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HRndRSG1UdjJkbklQSktLdHZ4d1JKd2hfTE5ocVhoUHNFVUxRdGxVem5SdzBfZmpOX25NaTlXVTRoTjNLcVU1NC1WMlNaYlJDaTg4UmJIbWxpLTdvUkUwdllOenRRRy1nUGdMSVlCOUlXcXlBTmc?oc=5",
         "what": "Reported by Chinese",
         "sort": "2026-12-10T10:35:00+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Qwen4 Air appears in a Qwen GitHub pull request, with no announcement",
+        "date": "9 Dec",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYS15SllYU2hDcFh6MEdZelQ5Sm1RLUlWUTllVlZrMW1uNDBhRVdLWWZBR3RjSWo0Mi1kanYxdjNzTjI3TE42bDlPSnlTMkdtdUJFenpqYldUamVUakV2UEE5d1hqOFUzQzJmZ2ZwLVJ1eHlFcnVCUDZReGcwd3h1S3FCQlNscGY0cXNsTA?oc=5",
+        "what": "Reported by Pillitteri",
+        "sort": "2026-12-09T19:38:01+00:00"
       },
       {
         "vendor": "google",
@@ -828,14 +874,6 @@
         "sort": "2026-12-07T14:00:55+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
-        "date": "7 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
-        "what": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia\u2026",
-        "sort": "2026-12-07T08:00:00+00:00"
-      },
-      {
         "vendor": "anthropic",
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "date": "5 Dec",
@@ -844,31 +882,15 @@
         "sort": "2026-12-05T19:47:04.749000+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
-        "date": "4 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-        "what": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games,\u2026",
-        "sort": "2026-12-04T21:43:00+00:00"
-      },
-      {
         "vendor": "anthropic",
         "title": "Claude Science, an AI workbench for scientists, is now available",
         "date": "4 Dec",
         "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
         "what": "Claude Science integrates the tools researchers use most, produces auditable artifacts, and provides flexible access to computing resources.",
         "sort": "2026-12-04T19:59:32.280000+00:00"
-      },
-      {
-        "vendor": "openai",
-        "title": "How we measure alignment",
-        "date": "3 Dec",
-        "url": "https://openai.com/index/how-we-measure-alignment",
-        "what": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can\u2026",
-        "sort": "2026-12-03T12:00:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "262b15e960a357f7"
+  "content_hash": "61eb02596761daf0"
 }
