@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:42:05.187725+00:00",
+  "generated_at": "2026-12-10T17:29:45.875889+00:00",
   "date_label": "Thu 10 Dec",
   "greeting": "Morning",
   "status": {
@@ -611,6 +611,12 @@
         "items": [
           {
             "date": "10 Dec",
+            "title": "\ud83c\udf0d Restaurants Now Speaks Your Platform Language [Founder&apos;s Plan Exclusive]",
+            "what": "Run your restaurant in your own language! \ud83c\udf0d Restaurants now follows your Platform Language. Change the language in Business Profile, and Restaurants switches with the rest of HighLevel.",
+            "source": "https://ideas.gohighlevel.com/changelog/restaurants-now-speaks-your-platform-language-founders-plan-exclusive"
+          },
+          {
+            "date": "10 Dec",
             "title": "\ud83d\udd10 Introducing Staff Permissions for Restaurants [Founder&apos;s Plan Exclusive]",
             "what": "Give every team member the right access, from the host stand to the kitchen! \ud83d\udd10 Restaurants now has its own place in Roles & permissions.",
             "source": "https://ideas.gohighlevel.com/changelog/introducing-staff-permissions-for-restaurants-founders-plan-exclusive"
@@ -634,7 +640,7 @@
             "source": "https://ideas.gohighlevel.com/changelog/project-management-smarter-access-stronger-privacy"
           }
         ],
-        "count": 4
+        "count": 5
       },
       {
         "key": "client",
@@ -655,18 +661,24 @@
         "items": [
           {
             "date": "10 Dec",
-            "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
-            "what": "Reported by Finance",
-            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5"
+            "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+            "what": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The\u2026",
+            "source": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/"
           },
           {
             "date": "10 Dec",
-            "title": "China's Moonshot AI to launch first Kimi Flash model, with inference running on Chinese-made chips",
-            "what": "Reported by Chinese",
-            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HRndRSG1UdjJkbklQSktLdHZ4d1JKd2hfTE5ocVhoUHNFVUxRdGxVem5SdzBfZmpOX25NaTlXVTRoTjNLcVU1NC1WMlNaYlJDaTg4UmJIbWxpLTdvUkUwdllOenRRRy1nUGdMSVlCOUlXcXlBTmc?oc=5"
+            "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60%",
+            "what": "Reported by CyberSecurityNews",
+            "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd09STmFDYkFnc1k3ZXJCYUU3SmF5Z2w3ekxHMzhXQmhRQ0laaDUxTEs0QlR6S0R4Z1JhRlJfRzNmMkx0amVYdWJST0N1Uk42VE4yMG1KWWtMVDJNbkFrMGJQTVI0aTR2XzNkbm80bmJOZVRWaVItWElVMzRKb1ljUVhDZUU5Y3c?oc=5"
+          },
+          {
+            "date": "10 Dec",
+            "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
+            "what": "Reported by Finance",
+            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5"
           }
         ],
-        "count": 2
+        "count": 3
       }
     ]
   },
@@ -682,6 +694,13 @@
             "title": "QR Codes Not Working",
             "what": "We are aware of an issue where QR code scanning is failing and returning an error. Our team is actively investigating the issue and working to identify the cause. We will provide further updates as more information becomes available.",
             "source": "https://status.gohighlevel.com"
+          },
+          {
+            "date": "10 Dec",
+            "published": "2026-12-10T16:04:40+00:00",
+            "title": "\ud83c\udf0d Restaurants Now Speaks Your Platform Language [Founder&apos;s Plan Exclusive]",
+            "what": "Run your restaurant in your own language! \ud83c\udf0d Restaurants now follows your Platform Language. Change the language in Business Profile, and Restaurants switches with the rest of HighLevel.",
+            "source": "https://ideas.gohighlevel.com/changelog/restaurants-now-speaks-your-platform-language-founders-plan-exclusive"
           },
           {
             "date": "10 Dec",
@@ -784,13 +803,6 @@
             "title": "Know when your internet or mic is hurting a call",
             "what": "When a call sounds bad, it is hard to know why. The dialer now tells you during the call when your internet or your mic is the cause.",
             "source": "https://ideas.gohighlevel.com/changelog/know-when-your-internet-or-mic-is-hurting-a-call"
-          },
-          {
-            "date": "4 Dec",
-            "published": "2026-12-04T14:01:17+00:00",
-            "title": "Know when your dialer is ready for calls",
-            "what": "The phone icon in the top bar now shows if your dialer can take calls. If the dialer drops, it reconnects on its own and tells you when it is back.",
-            "source": "https://ideas.gohighlevel.com/changelog/know-when-your-dialer-is-ready-for-calls"
           }
         ]
       }
@@ -832,28 +844,28 @@
     ],
     "items": [
       {
+        "vendor": "meta",
+        "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+        "date": "10 Dec",
+        "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+        "what": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The\u2026",
+        "sort": "2026-12-10T16:00:49+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60%",
+        "date": "10 Dec",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd09STmFDYkFnc1k3ZXJCYUU3SmF5Z2w3ekxHMzhXQmhRQ0laaDUxTEs0QlR6S0R4Z1JhRlJfRzNmMkx0amVYdWJST0N1Uk42VE4yMG1KWWtMVDJNbkFrMGJQTVI0aTR2XzNkbm80bmJOZVRWaVItWElVMzRKb1ljUVhDZUU5Y3c?oc=5",
+        "what": "Reported by CyberSecurityNews",
+        "sort": "2026-12-10T15:16:25+00:00"
+      },
+      {
         "vendor": "openweights",
         "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
         "date": "10 Dec",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5",
         "what": "Reported by Finance",
         "sort": "2026-12-10T11:56:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "China's Moonshot AI to launch first Kimi Flash model, with inference running on Chinese-made chips",
-        "date": "10 Dec",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HRndRSG1UdjJkbklQSktLdHZ4d1JKd2hfTE5ocVhoUHNFVUxRdGxVem5SdzBfZmpOX25NaTlXVTRoTjNLcVU1NC1WMlNaYlJDaTg4UmJIbWxpLTdvUkUwdllOenRRRy1nUGdMSVlCOUlXcXlBTmc?oc=5",
-        "what": "Reported by Chinese",
-        "sort": "2026-12-10T10:35:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Qwen4 Air appears in a Qwen GitHub pull request, with no announcement",
-        "date": "9 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYS15SllYU2hDcFh6MEdZelQ5Sm1RLUlWUTllVlZrMW1uNDBhRVdLWWZBR3RjSWo0Mi1kanYxdjNzTjI3TE42bDlPSnlTMkdtdUJFenpqYldUamVUakV2UEE5d1hqOFUzQzJmZ2ZwLVJ1eHlFcnVCUDZReGcwd3h1S3FCQlNscGY0cXNsTA?oc=5",
-        "what": "Reported by Pillitteri",
-        "sort": "2026-12-09T19:38:01+00:00"
       },
       {
         "vendor": "google",
@@ -880,6 +892,14 @@
         "sort": "2026-12-07T14:00:55+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+        "date": "7 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+        "what": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia\u2026",
+        "sort": "2026-12-07T08:00:00+00:00"
+      },
+      {
         "vendor": "anthropic",
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "date": "5 Dec",
@@ -898,5 +918,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "a9e823a73c5eacb8"
+  "content_hash": "22adf527faac53b0"
 }
