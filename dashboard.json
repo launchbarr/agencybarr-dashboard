@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:18:21.570200+00:00",
+  "generated_at": "2026-12-10T21:10:08.170175+00:00",
   "date_label": "Thu 10 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -611,12 +611,6 @@
         "items": [
           {
             "date": "10 Dec",
-            "title": "Internal Notifications: Now notify Users dynamically",
-            "what": "You can now send internal notifications to the team member stored in a User custom field, such as Account Manager. Select the field once, and the workflow finds the right recipient when the action runs.",
-            "source": "https://ideas.gohighlevel.com/changelog/internal-notifications-now-notify-users-dynamically"
-          },
-          {
-            "date": "10 Dec",
             "title": "\ud83c\udf0d Restaurants Now Speaks Your Platform Language [Founder&apos;s Plan Exclusive]",
             "what": "Run your restaurant in your own language! \ud83c\udf0d Restaurants now follows your Platform Language. Change the language in Business Profile, and Restaurants switches with the rest of HighLevel.",
             "source": "https://ideas.gohighlevel.com/changelog/restaurants-now-speaks-your-platform-language-founders-plan-exclusive"
@@ -646,7 +640,7 @@
             "source": "https://ideas.gohighlevel.com/changelog/project-management-smarter-access-stronger-privacy"
           }
         ],
-        "count": 6
+        "count": 5
       },
       {
         "key": "client",
@@ -694,13 +688,6 @@
             "title": "QR Codes Not Working",
             "what": "We are aware of an issue where QR code scanning is failing and returning an error. Our team is actively investigating the issue and working to identify the cause. We will provide further updates as more information becomes available.",
             "source": "https://status.gohighlevel.com"
-          },
-          {
-            "date": "10 Dec",
-            "published": "2026-12-10T19:14:53+00:00",
-            "title": "Internal Notifications: Now notify Users dynamically",
-            "what": "You can now send internal notifications to the team member stored in a User custom field, such as Account Manager. Select the field once, and the workflow finds the right recipient when the action runs.",
-            "source": "https://ideas.gohighlevel.com/changelog/internal-notifications-now-notify-users-dynamically"
           },
           {
             "date": "10 Dec",
@@ -803,6 +790,13 @@
             "title": "Keep your numbers out of spam with Best choice (Labs)",
             "what": "When one number makes too many calls, carriers are more likely to flag it as spam. Flagged numbers get declined before they ring, so fewer people answer.",
             "source": "https://ideas.gohighlevel.com/changelog/keep-your-numbers-out-of-spam-with-best-choice-labs"
+          },
+          {
+            "date": "4 Dec",
+            "published": "2026-12-04T14:01:40+00:00",
+            "title": "Know when your internet or mic is hurting a call",
+            "what": "When a call sounds bad, it is hard to know why. The dialer now tells you during the call when your internet or your mic is the cause.",
+            "source": "https://ideas.gohighlevel.com/changelog/know-when-your-internet-or-mic-is-hurting-a-call"
           }
         ]
       }
@@ -918,5 +912,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "1dea00dffb7bd52d"
+  "content_hash": "568eae9bf8ccf964"
 }
