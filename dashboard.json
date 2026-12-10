@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T01:30:52.855974+00:00",
-  "date_label": "Wed 9 Dec",
-  "greeting": "Evening",
+  "generated_at": "2026-12-10T07:52:14.275816+00:00",
+  "date_label": "Thu 10 Dec",
+  "greeting": "Morning",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -614,15 +614,8 @@
       {
         "key": "client",
         "label": "Incidents",
-        "items": [
-          {
-            "date": "9 Dec",
-            "title": "Contacts sync delay issue",
-            "what": "We are experiencing an issue with contact syncing. Contacts that are created or updated via bulk actions / workflows may take longer than usual to appear or update in SmartLists. No data is lost. Updates are queued and will be applied once.",
-            "source": "https://status.gohighlevel.com"
-          }
-        ],
-        "count": 1
+        "items": [],
+        "count": 0
       },
       {
         "key": "new",
@@ -857,5 +850,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "4b2c3be8fd092c86"
+  "content_hash": "49d71757aab8447f"
 }
