@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:00:35.346054+00:00",
+  "generated_at": "2026-12-10T11:40:53.862627+00:00",
   "date_label": "Thu 10 Dec",
   "greeting": "Morning",
   "status": {
@@ -627,8 +627,15 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "10 Dec",
+            "title": "China's Moonshot AI to launch first Kimi Flash model, with inference running on Chinese-made chips",
+            "what": "Reported by Chinese",
+            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HRndRSG1UdjJkbklQSktLdHZ4d1JKd2hfTE5ocVhoUHNFVUxRdGxVem5SdzBfZmpOX25NaTlXVTRoTjNLcVU1NC1WMlNaYlJDaTg4UmJIbWxpLTdvUkUwdllOenRRRy1nUGdMSVlCOUlXcXlBTmc?oc=5"
+          }
+        ],
+        "count": 1
       }
     ]
   },
@@ -789,6 +796,14 @@
     ],
     "items": [
       {
+        "vendor": "openweights",
+        "title": "China's Moonshot AI to launch first Kimi Flash model, with inference running on Chinese-made chips",
+        "date": "10 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HRndRSG1UdjJkbklQSktLdHZ4d1JKd2hfTE5ocVhoUHNFVUxRdGxVem5SdzBfZmpOX25NaTlXVTRoTjNLcVU1NC1WMlNaYlJDaTg4UmJIbWxpLTdvUkUwdllOenRRRy1nUGdMSVlCOUlXcXlBTmc?oc=5",
+        "what": "Reported by Chinese",
+        "sort": "2026-12-10T10:35:00+00:00"
+      },
+      {
         "vendor": "google",
         "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
         "date": "8 Dec",
@@ -837,14 +852,6 @@
         "sort": "2026-12-04T21:43:00+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "MiniMax launches 2.74-trillion-parameter M4 by API, holds back weights",
-        "date": "4 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NVHFvVXNQdmVwanU4QVpRQktZYUlxQTB4SmUxLXJEbDlKblhncFFZckNsSWxNZ3RIY05tSkQ5b0FIOTZ1RnJRZFE2OWQ1N0k2NGhISTd1LThORXJ3OEhNMDdXQmFsZzAz?oc=5",
-        "what": "Reported by BetaNews",
-        "sort": "2026-12-04T20:06:35+00:00"
-      },
-      {
         "vendor": "anthropic",
         "title": "Claude Science, an AI workbench for scientists, is now available",
         "date": "4 Dec",
@@ -863,5 +870,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "2ff3cd7d13a90a9b"
+  "content_hash": "262b15e960a357f7"
 }
