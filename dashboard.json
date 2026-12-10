@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T17:29:45.875889+00:00",
+  "generated_at": "2026-12-10T19:18:21.570200+00:00",
   "date_label": "Thu 10 Dec",
-  "greeting": "Morning",
+  "greeting": "Afternoon",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -611,6 +611,12 @@
         "items": [
           {
             "date": "10 Dec",
+            "title": "Internal Notifications: Now notify Users dynamically",
+            "what": "You can now send internal notifications to the team member stored in a User custom field, such as Account Manager. Select the field once, and the workflow finds the right recipient when the action runs.",
+            "source": "https://ideas.gohighlevel.com/changelog/internal-notifications-now-notify-users-dynamically"
+          },
+          {
+            "date": "10 Dec",
             "title": "\ud83c\udf0d Restaurants Now Speaks Your Platform Language [Founder&apos;s Plan Exclusive]",
             "what": "Run your restaurant in your own language! \ud83c\udf0d Restaurants now follows your Platform Language. Change the language in Business Profile, and Restaurants switches with the rest of HighLevel.",
             "source": "https://ideas.gohighlevel.com/changelog/restaurants-now-speaks-your-platform-language-founders-plan-exclusive"
@@ -640,7 +646,7 @@
             "source": "https://ideas.gohighlevel.com/changelog/project-management-smarter-access-stronger-privacy"
           }
         ],
-        "count": 5
+        "count": 6
       },
       {
         "key": "client",
@@ -667,18 +673,12 @@
           },
           {
             "date": "10 Dec",
-            "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60%",
-            "what": "Reported by CyberSecurityNews",
-            "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd09STmFDYkFnc1k3ZXJCYUU3SmF5Z2w3ekxHMzhXQmhRQ0laaDUxTEs0QlR6S0R4Z1JhRlJfRzNmMkx0amVYdWJST0N1Uk42VE4yMG1KWWtMVDJNbkFrMGJQTVI0aTR2XzNkbm80bmJOZVRWaVItWElVMzRKb1ljUVhDZUU5Y3c?oc=5"
-          },
-          {
-            "date": "10 Dec",
             "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
             "what": "Reported by Finance",
             "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5"
           }
         ],
-        "count": 3
+        "count": 2
       }
     ]
   },
@@ -694,6 +694,13 @@
             "title": "QR Codes Not Working",
             "what": "We are aware of an issue where QR code scanning is failing and returning an error. Our team is actively investigating the issue and working to identify the cause. We will provide further updates as more information becomes available.",
             "source": "https://status.gohighlevel.com"
+          },
+          {
+            "date": "10 Dec",
+            "published": "2026-12-10T19:14:53+00:00",
+            "title": "Internal Notifications: Now notify Users dynamically",
+            "what": "You can now send internal notifications to the team member stored in a User custom field, such as Account Manager. Select the field once, and the workflow finds the right recipient when the action runs.",
+            "source": "https://ideas.gohighlevel.com/changelog/internal-notifications-now-notify-users-dynamically"
           },
           {
             "date": "10 Dec",
@@ -796,13 +803,6 @@
             "title": "Keep your numbers out of spam with Best choice (Labs)",
             "what": "When one number makes too many calls, carriers are more likely to flag it as spam. Flagged numbers get declined before they ring, so fewer people answer.",
             "source": "https://ideas.gohighlevel.com/changelog/keep-your-numbers-out-of-spam-with-best-choice-labs"
-          },
-          {
-            "date": "4 Dec",
-            "published": "2026-12-04T14:01:40+00:00",
-            "title": "Know when your internet or mic is hurting a call",
-            "what": "When a call sounds bad, it is hard to know why. The dialer now tells you during the call when your internet or your mic is the cause.",
-            "source": "https://ideas.gohighlevel.com/changelog/know-when-your-internet-or-mic-is-hurting-a-call"
           }
         ]
       }
@@ -853,14 +853,6 @@
       },
       {
         "vendor": "openweights",
-        "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60%",
-        "date": "10 Dec",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd09STmFDYkFnc1k3ZXJCYUU3SmF5Z2w3ekxHMzhXQmhRQ0laaDUxTEs0QlR6S0R4Z1JhRlJfRzNmMkx0amVYdWJST0N1Uk42VE4yMG1KWWtMVDJNbkFrMGJQTVI0aTR2XzNkbm80bmJOZVRWaVItWElVMzRKb1ljUVhDZUU5Y3c?oc=5",
-        "what": "Reported by CyberSecurityNews",
-        "sort": "2026-12-10T15:16:25+00:00"
-      },
-      {
-        "vendor": "openweights",
         "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
         "date": "10 Dec",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5",
@@ -908,6 +900,14 @@
         "sort": "2026-12-05T19:47:04.749000+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+        "date": "4 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+        "what": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games,\u2026",
+        "sort": "2026-12-04T21:43:00+00:00"
+      },
+      {
         "vendor": "anthropic",
         "title": "Claude Science, an AI workbench for scientists, is now available",
         "date": "4 Dec",
@@ -918,5 +918,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "22adf527faac53b0"
+  "content_hash": "1dea00dffb7bd52d"
 }
