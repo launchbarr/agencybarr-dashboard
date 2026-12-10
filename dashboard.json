@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:52:14.275816+00:00",
+  "generated_at": "2026-12-10T10:00:35.346054+00:00",
   "date_label": "Thu 10 Dec",
   "greeting": "Morning",
   "status": {
@@ -608,8 +608,15 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "10 Dec",
+            "title": "Project Management: Smarter access, stronger privacy",
+            "what": "Overview Privacy in Project Management just got stronger. Previously, account admins could access private Spaces, Folders, and Lists even when they hadn't been explicitly added.",
+            "source": "https://ideas.gohighlevel.com/changelog/project-management-smarter-access-stronger-privacy"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "client",
@@ -629,6 +636,19 @@
     "window": "Last 7 days",
     "summary": "3 incident, 10 changes",
     "days": [
+      {
+        "date": "10 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "10 Dec",
+            "published": "2026-12-10T09:48:41+00:00",
+            "title": "Project Management: Smarter access, stronger privacy",
+            "what": "Overview Privacy in Project Management just got stronger. Previously, account admins could access private Spaces, Folders, and Lists even when they hadn't been explicitly added.",
+            "source": "https://ideas.gohighlevel.com/changelog/project-management-smarter-access-stronger-privacy"
+          }
+        ]
+      },
       {
         "date": "9 Dec",
         "kind": "incident",
@@ -728,13 +748,6 @@
             "title": "Can\u2019t Find the Phone Number You Need? Submit a Request",
             "what": "You can now tell us which phone numbers you need directly from the purchase screen when your search returns no results.",
             "source": "https://ideas.gohighlevel.com/changelog/cant-find-the-phone-number-you-need-submit-a-request"
-          },
-          {
-            "date": "4 Dec",
-            "published": "2026-12-04T04:34:20+00:00",
-            "title": "AI Studio Apps Security Updates & CVE Patches",
-            "what": "New TanStack projects now start on TanStack Start 1.0 with the latest runtimes. Existing projects get security fixes automatically, with no steps on your side.",
-            "source": "https://ideas.gohighlevel.com/changelog/ai-studio-apps-security-updates-cve-patches"
           }
         ]
       }
@@ -850,5 +863,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "49d71757aab8447f"
+  "content_hash": "2ff3cd7d13a90a9b"
 }
