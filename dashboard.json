@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:30:51.454038+00:00",
+  "generated_at": "2026-12-11T13:29:05.128418+00:00",
   "date_label": "Fri 11 Dec",
   "greeting": "Morning",
   "status": {
@@ -608,8 +608,15 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "11 Dec",
+            "title": "IVR Trigger: Now route number pool calls to an IVR",
+            "what": "You can now connect number pools to your IVR workflows. Inbound calls to any number in a selected pool start the same IVR, so you can give callers a consistent phone menu across your call-tracking numbers.",
+            "source": "https://ideas.gohighlevel.com/changelog/ivr-trigger-now-route-number-pool-calls-to-an-ivr"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "client",
@@ -623,12 +630,18 @@
         "items": [
           {
             "date": "11 Dec",
+            "title": "MiniMax Says M4 Frontier Capabilities Exceeded Expectations; Public Release Restricted, Internal Model Opened for Limited Testing",
+            "what": "Reported by Finance",
+            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNXdDSzhCN2FFR2hOVFBoLTByeEpmbTlGVE1pbkE3ZUJqUFdfRkNXX3VzbHU3ZHJoQ2twc2dWZlJiOXhBTGVOeHczcE04RDV1Qnc5WWMxcTRaUVAwREdURTdwRFZOeUF0cy1WTU1YSzM0bDNJb2c?oc=5"
+          },
+          {
+            "date": "11 Dec",
             "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
             "what": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
             "source": "https://www.anthropic.com/news/risk-report-updates"
           }
         ],
-        "count": 1
+        "count": 2
       }
     ]
   },
@@ -636,6 +649,19 @@
     "window": "Last 7 days",
     "summary": "4 incident, 10 changes",
     "days": [
+      {
+        "date": "11 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "11 Dec",
+            "published": "2026-12-11T12:50:23+00:00",
+            "title": "IVR Trigger: Now route number pool calls to an IVR",
+            "what": "You can now connect number pools to your IVR workflows. Inbound calls to any number in a selected pool start the same IVR, so you can give callers a consistent phone menu across your call-tracking numbers.",
+            "source": "https://ideas.gohighlevel.com/changelog/ivr-trigger-now-route-number-pool-calls-to-an-ivr"
+          }
+        ]
+      },
       {
         "date": "10 Dec",
         "kind": "mixed",
@@ -746,13 +772,6 @@
             "title": "Keep your numbers out of spam with Best choice (Labs)",
             "what": "When one number makes too many calls, carriers are more likely to flag it as spam. Flagged numbers get declined before they ring, so fewer people answer.",
             "source": "https://ideas.gohighlevel.com/changelog/keep-your-numbers-out-of-spam-with-best-choice-labs"
-          },
-          {
-            "date": "4 Dec",
-            "published": "2026-12-04T14:01:40+00:00",
-            "title": "Know when your internet or mic is hurting a call",
-            "what": "When a call sounds bad, it is hard to know why. The dialer now tells you during the call when your internet or your mic is the cause.",
-            "source": "https://ideas.gohighlevel.com/changelog/know-when-your-internet-or-mic-is-hurting-a-call"
           }
         ]
       }
@@ -794,6 +813,14 @@
     ],
     "items": [
       {
+        "vendor": "openweights",
+        "title": "MiniMax Says M4 Frontier Capabilities Exceeded Expectations; Public Release Restricted, Internal Model Opened for Limited Testing",
+        "date": "11 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNXdDSzhCN2FFR2hOVFBoLTByeEpmbTlGVE1pbkE3ZUJqUFdfRkNXX3VzbHU3ZHJoQ2twc2dWZlJiOXhBTGVOeHczcE04RDV1Qnc5WWMxcTRaUVAwREdURTdwRFZOeUF0cy1WTU1YSzM0bDNJb2c?oc=5",
+        "what": "Reported by Finance",
+        "sort": "2026-12-11T06:55:00+00:00"
+      },
+      {
         "vendor": "anthropic",
         "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
         "date": "11 Dec",
@@ -816,6 +843,14 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5",
         "what": "Reported by Finance",
         "sort": "2026-12-10T12:00:52+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Qwen 4 Launch: Alibaba Open-Source Promise in Doubt",
+        "date": "9 Dec",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQampWbG5WUTgzWGd1Sld6UHBNTmN4dEVMMUVSZXdoc2JpeTl3MHplX09MWTdzRk9HeDVoaFVnaGV0Uk11Z0xDSWgyMVI4RVFUNzA3VkZ5U2phaXNyb1RKLVJ1VjJfOS15TXQzYWZIX05VSEhqbG5kWlplZjJZcWxXWG90dGNrRjJTa0lUNQ?oc=5",
+        "what": "",
+        "sort": "2026-12-09T12:03:30+00:00"
       },
       {
         "vendor": "google",
@@ -842,31 +877,15 @@
         "sort": "2026-12-07T14:00:55+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
-        "date": "7 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
-        "what": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia\u2026",
-        "sort": "2026-12-07T08:00:00+00:00"
-      },
-      {
         "vendor": "anthropic",
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "date": "5 Dec",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
         "what": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that\u2026",
         "sort": "2026-12-05T19:47:04.749000+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
-        "date": "4 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-        "what": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games,\u2026",
-        "sort": "2026-12-04T21:43:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "2bcdddf223c8a2f1"
+  "content_hash": "02d43b09d1f78d62"
 }
