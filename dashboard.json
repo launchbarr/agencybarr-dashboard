@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T17:22:57.125652+00:00",
+  "generated_at": "2026-12-11T19:14:50.360044+00:00",
   "date_label": "Fri 11 Dec",
-  "greeting": "Morning",
+  "greeting": "Afternoon",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -642,6 +642,12 @@
         "items": [
           {
             "date": "11 Dec",
+            "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+            "what": "Reported by Decoder",
+            "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5"
+          },
+          {
+            "date": "11 Dec",
             "title": "MiniMax Says M4 Frontier Capabilities Exceeded Expectations; Public Release Restricted, Internal Model Opened for Limited Testing",
             "what": "Reported by Finance",
             "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNXdDSzhCN2FFR2hOVFBoLTByeEpmbTlGVE1pbkE3ZUJqUFdfRkNXX3VzbHU3ZHJoQ2twc2dWZlJiOXhBTGVOeHczcE04RDV1Qnc5WWMxcTRaUVAwREdURTdwRFZOeUF0cy1WTU1YSzM0bDNJb2c?oc=5"
@@ -653,7 +659,7 @@
             "source": "https://www.anthropic.com/news/risk-report-updates"
           }
         ],
-        "count": 2
+        "count": 3
       }
     ]
   },
@@ -820,6 +826,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+        "date": "11 Dec",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5",
+        "what": "Reported by Decoder",
+        "sort": "2026-12-11T17:47:29+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "MiniMax Says M4 Frontier Capabilities Exceeded Expectations; Public Release Restricted, Internal Model Opened for Limited Testing",
         "date": "11 Dec",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNXdDSzhCN2FFR2hOVFBoLTByeEpmbTlGVE1pbkE3ZUJqUFdfRkNXX3VzbHU3ZHJoQ2twc2dWZlJiOXhBTGVOeHczcE04RDV1Qnc5WWMxcTRaUVAwREdURTdwRFZOeUF0cy1WTU1YSzM0bDNJb2c?oc=5",
@@ -859,14 +873,6 @@
         "sort": "2026-12-10T12:00:52+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Qwen4 Air appears in a Qwen GitHub pull request, with no announcement",
-        "date": "9 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYS15SllYU2hDcFh6MEdZelQ5Sm1RLUlWUTllVlZrMW1uNDBhRVdLWWZBR3RjSWo0Mi1kanYxdjNzTjI3TE42bDlPSnlTMkdtdUJFenpqYldUamVUakV2UEE5d1hqOFUzQzJmZ2ZwLVJ1eHlFcnVCUDZReGcwd3h1S3FCQlNscGY0cXNsTA?oc=5",
-        "what": "Reported by Pillitteri",
-        "sort": "2026-12-09T19:38:01+00:00"
-      },
-      {
         "vendor": "google",
         "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
         "date": "8 Dec",
@@ -893,5 +899,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "eb6f388cfbde335f"
+  "content_hash": "c6a9459433c38c1d"
 }
