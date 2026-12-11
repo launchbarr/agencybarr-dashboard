@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:32:11.909482+00:00",
+  "generated_at": "2026-12-11T17:22:57.125652+00:00",
   "date_label": "Fri 11 Dec",
   "greeting": "Morning",
   "status": {
@@ -843,20 +843,36 @@
         "sort": "2026-12-10T16:00:49+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60%",
+        "date": "10 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbUJTOWRvakNzQnpmSUFjYnVNamF2czM2RzgwQWFnVm9LRWhXOGZwTlFnQlZsN2Jibkh3RUZ0U1B0bTFTdFNkVXBQek5UbzdzRFBSQzRGdEVjMDNuMEQ2WUVzTWkxWE9qaURxZEktS3R5R2RncVpjdGQwNU9iTk5FRThR?oc=5",
+        "what": "Reported by CyberSecurityNews",
+        "sort": "2026-12-10T15:16:09+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
+        "date": "10 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5",
+        "what": "Reported by Finance",
+        "sort": "2026-12-10T12:00:52+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Qwen4 Air appears in a Qwen GitHub pull request, with no announcement",
+        "date": "9 Dec",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYS15SllYU2hDcFh6MEdZelQ5Sm1RLUlWUTllVlZrMW1uNDBhRVdLWWZBR3RjSWo0Mi1kanYxdjNzTjI3TE42bDlPSnlTMkdtdUJFenpqYldUamVUakV2UEE5d1hqOFUzQzJmZ2ZwLVJ1eHlFcnVCUDZReGcwd3h1S3FCQlNscGY0cXNsTA?oc=5",
+        "what": "Reported by Pillitteri",
+        "sort": "2026-12-09T19:38:01+00:00"
+      },
+      {
         "vendor": "google",
         "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
         "date": "8 Dec",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
         "what": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
         "sort": "2026-12-08T17:00:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
-        "date": "7 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
-        "what": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search\u2026",
-        "sort": "2026-12-07T15:11:00+00:00"
       },
       {
         "vendor": "meta",
@@ -867,31 +883,15 @@
         "sort": "2026-12-07T14:00:55+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
-        "date": "7 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
-        "what": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia\u2026",
-        "sort": "2026-12-07T08:00:00+00:00"
-      },
-      {
         "vendor": "anthropic",
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "date": "5 Dec",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
         "what": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that\u2026",
         "sort": "2026-12-05T19:47:04.749000+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
-        "date": "4 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-        "what": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games,\u2026",
-        "sort": "2026-12-04T21:43:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "52d23538cd214f64"
+  "content_hash": "eb6f388cfbde335f"
 }
