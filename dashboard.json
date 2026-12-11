@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:27:07.456663+00:00",
+  "generated_at": "2026-12-11T05:34:43.675986+00:00",
   "date_label": "Thu 10 Dec",
   "greeting": "Evening",
   "status": {
@@ -667,12 +667,18 @@
           },
           {
             "date": "10 Dec",
+            "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60%",
+            "what": "Reported by CyberSecurityNews",
+            "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd09STmFDYkFnc1k3ZXJCYUU3SmF5Z2w3ekxHMzhXQmhRQ0laaDUxTEs0QlR6S0R4Z1JhRlJfRzNmMkx0amVYdWJST0N1Uk42VE4yMG1KWWtMVDJNbkFrMGJQTVI0aTR2XzNkbm80bmJOZVRWaVItWElVMzRKb1ljUVhDZUU5Y3c?oc=5"
+          },
+          {
+            "date": "10 Dec",
             "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
             "what": "Reported by Finance",
             "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5"
           }
         ],
-        "count": 2
+        "count": 3
       }
     ]
   },
@@ -855,6 +861,14 @@
       },
       {
         "vendor": "openweights",
+        "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60%",
+        "date": "10 Dec",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd09STmFDYkFnc1k3ZXJCYUU3SmF5Z2w3ekxHMzhXQmhRQ0laaDUxTEs0QlR6S0R4Z1JhRlJfRzNmMkx0amVYdWJST0N1Uk42VE4yMG1KWWtMVDJNbkFrMGJQTVI0aTR2XzNkbm80bmJOZVRWaVItWElVMzRKb1ljUVhDZUU5Y3c?oc=5",
+        "what": "Reported by CyberSecurityNews",
+        "sort": "2026-12-10T15:16:25+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
         "date": "10 Dec",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5",
@@ -900,17 +914,9 @@
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
         "what": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that\u2026",
         "sort": "2026-12-05T19:47:04.749000+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
-        "date": "4 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-        "what": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games,\u2026",
-        "sort": "2026-12-04T21:43:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "9a949118409d52fc"
+  "content_hash": "70ee2aa084ecacff"
 }
