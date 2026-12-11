@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:43:00.723429+00:00",
+  "generated_at": "2026-12-11T11:30:51.454038+00:00",
   "date_label": "Fri 11 Dec",
   "greeting": "Morning",
   "status": {
@@ -623,18 +623,12 @@
         "items": [
           {
             "date": "11 Dec",
-            "title": "MiniMax Says M4 Frontier Capabilities Exceeded Expectations; Public Release Restricted, Internal Model Opened for Limited Testing",
-            "what": "Reported by Finance",
-            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNXdDSzhCN2FFR2hOVFBoLTByeEpmbTlGVE1pbkE3ZUJqUFdfRkNXX3VzbHU3ZHJoQ2twc2dWZlJiOXhBTGVOeHczcE04RDV1Qnc5WWMxcTRaUVAwREdURTdwRFZOeUF0cy1WTU1YSzM0bDNJb2c?oc=5"
-          },
-          {
-            "date": "11 Dec",
             "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
             "what": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
             "source": "https://www.anthropic.com/news/risk-report-updates"
           }
         ],
-        "count": 2
+        "count": 1
       }
     ]
   },
@@ -800,14 +794,6 @@
     ],
     "items": [
       {
-        "vendor": "openweights",
-        "title": "MiniMax Says M4 Frontier Capabilities Exceeded Expectations; Public Release Restricted, Internal Model Opened for Limited Testing",
-        "date": "11 Dec",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNXdDSzhCN2FFR2hOVFBoLTByeEpmbTlGVE1pbkE3ZUJqUFdfRkNXX3VzbHU3ZHJoQ2twc2dWZlJiOXhBTGVOeHczcE04RDV1Qnc5WWMxcTRaUVAwREdURTdwRFZOeUF0cy1WTU1YSzM0bDNJb2c?oc=5",
-        "what": "Reported by Finance",
-        "sort": "2026-12-11T07:01:45+00:00"
-      },
-      {
         "vendor": "anthropic",
         "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
         "date": "11 Dec",
@@ -870,9 +856,17 @@
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
         "what": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that\u2026",
         "sort": "2026-12-05T19:47:04.749000+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+        "date": "4 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+        "what": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games,\u2026",
+        "sort": "2026-12-04T21:43:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "73393ef110243da9"
+  "content_hash": "2bcdddf223c8a2f1"
 }
