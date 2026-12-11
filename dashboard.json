@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T05:34:43.675986+00:00",
-  "date_label": "Thu 10 Dec",
-  "greeting": "Evening",
+  "generated_at": "2026-12-11T07:43:00.723429+00:00",
+  "date_label": "Fri 11 Dec",
+  "greeting": "Morning",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -608,77 +608,33 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [
-          {
-            "date": "10 Dec",
-            "title": "\ud83c\udf0d Restaurants Now Speaks Your Platform Language [Founder&apos;s Plan Exclusive]",
-            "what": "Run your restaurant in your own language! \ud83c\udf0d Restaurants now follows your Platform Language. Change the language in Business Profile, and Restaurants switches with the rest of HighLevel.",
-            "source": "https://ideas.gohighlevel.com/changelog/restaurants-now-speaks-your-platform-language-founders-plan-exclusive"
-          },
-          {
-            "date": "10 Dec",
-            "title": "\ud83d\udd10 Introducing Staff Permissions for Restaurants [Founder&apos;s Plan Exclusive]",
-            "what": "Give every team member the right access, from the host stand to the kitchen! \ud83d\udd10 Restaurants now has its own place in Roles & permissions.",
-            "source": "https://ideas.gohighlevel.com/changelog/introducing-staff-permissions-for-restaurants-founders-plan-exclusive"
-          },
-          {
-            "date": "10 Dec",
-            "title": "See Look-Alike Records Before You Add a New Custom Object Record",
-            "what": "Duplicate detection now works for Custom Objects. When you add a record or edit an existing one, HighLevel checks the primary field as you type, such as Property Name, and shows records that may already exist.",
-            "source": "https://ideas.gohighlevel.com/changelog/see-look-alike-records-before-you-add-a-new-custom-object-record"
-          },
-          {
-            "date": "10 Dec",
-            "title": "Multiple WhatsApp accounts in one sub-account",
-            "what": "Bring your whole sales team, your support desk and your campaigns onto WhatsApp in a single sub-account.",
-            "source": "https://ideas.gohighlevel.com/changelog/multiple-whatsapp-accounts-in-one-sub-account"
-          },
-          {
-            "date": "10 Dec",
-            "title": "Project Management: Smarter access, stronger privacy",
-            "what": "Overview Privacy in Project Management just got stronger. Previously, account admins could access private Spaces, Folders, and Lists even when they hadn't been explicitly added.",
-            "source": "https://ideas.gohighlevel.com/changelog/project-management-smarter-access-stronger-privacy"
-          }
-        ],
-        "count": 5
+        "items": [],
+        "count": 0
       },
       {
         "key": "client",
         "label": "Incidents",
-        "items": [
-          {
-            "date": "10 Dec",
-            "title": "QR Codes Not Working",
-            "what": "We are aware of an issue where QR code scanning is failing and returning an error. Our team is actively investigating the issue and working to identify the cause. We will provide further updates as more information becomes available.",
-            "source": "https://status.gohighlevel.com"
-          }
-        ],
-        "count": 1
+        "items": [],
+        "count": 0
       },
       {
         "key": "new",
         "label": "Releases",
         "items": [
           {
-            "date": "10 Dec",
-            "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
-            "what": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The\u2026",
-            "source": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/"
-          },
-          {
-            "date": "10 Dec",
-            "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60%",
-            "what": "Reported by CyberSecurityNews",
-            "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd09STmFDYkFnc1k3ZXJCYUU3SmF5Z2w3ekxHMzhXQmhRQ0laaDUxTEs0QlR6S0R4Z1JhRlJfRzNmMkx0amVYdWJST0N1Uk42VE4yMG1KWWtMVDJNbkFrMGJQTVI0aTR2XzNkbm80bmJOZVRWaVItWElVMzRKb1ljUVhDZUU5Y3c?oc=5"
-          },
-          {
-            "date": "10 Dec",
-            "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
+            "date": "11 Dec",
+            "title": "MiniMax Says M4 Frontier Capabilities Exceeded Expectations; Public Release Restricted, Internal Model Opened for Limited Testing",
             "what": "Reported by Finance",
-            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5"
+            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNXdDSzhCN2FFR2hOVFBoLTByeEpmbTlGVE1pbkE3ZUJqUFdfRkNXX3VzbHU3ZHJoQ2twc2dWZlJiOXhBTGVOeHczcE04RDV1Qnc5WWMxcTRaUVAwREdURTdwRFZOeUF0cy1WTU1YSzM0bDNJb2c?oc=5"
+          },
+          {
+            "date": "11 Dec",
+            "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+            "what": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+            "source": "https://www.anthropic.com/news/risk-report-updates"
           }
         ],
-        "count": 3
+        "count": 2
       }
     ]
   },
@@ -844,6 +800,14 @@
     ],
     "items": [
       {
+        "vendor": "openweights",
+        "title": "MiniMax Says M4 Frontier Capabilities Exceeded Expectations; Public Release Restricted, Internal Model Opened for Limited Testing",
+        "date": "11 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNXdDSzhCN2FFR2hOVFBoLTByeEpmbTlGVE1pbkE3ZUJqUFdfRkNXX3VzbHU3ZHJoQ2twc2dWZlJiOXhBTGVOeHczcE04RDV1Qnc5WWMxcTRaUVAwREdURTdwRFZOeUF0cy1WTU1YSzM0bDNJb2c?oc=5",
+        "what": "Reported by Finance",
+        "sort": "2026-12-11T07:01:45+00:00"
+      },
+      {
         "vendor": "anthropic",
         "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
         "date": "11 Dec",
@@ -858,14 +822,6 @@
         "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
         "what": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The\u2026",
         "sort": "2026-12-10T16:00:49+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60%",
-        "date": "10 Dec",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd09STmFDYkFnc1k3ZXJCYUU3SmF5Z2w3ekxHMzhXQmhRQ0laaDUxTEs0QlR6S0R4Z1JhRlJfRzNmMkx0amVYdWJST0N1Uk42VE4yMG1KWWtMVDJNbkFrMGJQTVI0aTR2XzNkbm80bmJOZVRWaVItWElVMzRKb1ljUVhDZUU5Y3c?oc=5",
-        "what": "Reported by CyberSecurityNews",
-        "sort": "2026-12-10T15:16:25+00:00"
       },
       {
         "vendor": "openweights",
@@ -918,5 +874,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "70ee2aa084ecacff"
+  "content_hash": "73393ef110243da9"
 }
