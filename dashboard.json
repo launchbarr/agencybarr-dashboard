@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T21:03:04.781572+00:00",
+  "generated_at": "2026-12-11T23:11:30.848862+00:00",
   "date_label": "Fri 11 Dec",
-  "greeting": "Afternoon",
+  "greeting": "Evening",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -648,6 +648,12 @@
           },
           {
             "date": "11 Dec",
+            "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+            "what": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional\u2026",
+            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/"
+          },
+          {
+            "date": "11 Dec",
             "title": "Alibaba unveils Qwen-SVG for coding media creation",
             "what": "",
             "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWwwX0JOYjRkR0NWMDFXMkZETGJfWFd3d1NVRnhnMXBXMENURHQzdUdwVmtOX2JwbWVlVmdydl9vLS1rWHBmWU5YQldzT3JhWHVFQ19zOE90R09ZU0ZqdEVZcW55YXQtYTN5YW1XMDB2Q3lJYjhPY3MzcG1SN1g3S0JLcUFhaWJEZkEyT290UTlhMnc?oc=5"
@@ -671,7 +677,7 @@
             "source": "https://www.anthropic.com/news/risk-report-updates"
           }
         ],
-        "count": 5
+        "count": 6
       }
     ]
   },
@@ -846,6 +852,14 @@
       },
       {
         "vendor": "openweights",
+        "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+        "date": "11 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+        "what": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional\u2026",
+        "sort": "2026-12-11T18:54:00+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Alibaba unveils Qwen-SVG for coding media creation",
         "date": "11 Dec",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWwwX0JOYjRkR0NWMDFXMkZETGJfWFd3d1NVRnhnMXBXMENURHQzdUdwVmtOX2JwbWVlVmdydl9vLS1rWHBmWU5YQldzT3JhWHVFQ19zOE90R09ZU0ZqdEVZcW55YXQtYTN5YW1XMDB2Q3lJYjhPY3MzcG1SN1g3S0JLcUFhaWJEZkEyT290UTlhMnc?oc=5",
@@ -885,14 +899,6 @@
         "sort": "2026-12-10T16:00:49+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
-        "date": "10 Dec",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5",
-        "what": "Reported by Finance",
-        "sort": "2026-12-10T12:00:52+00:00"
-      },
-      {
         "vendor": "google",
         "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
         "date": "8 Dec",
@@ -919,5 +925,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "0fe240f55d4c52a0"
+  "content_hash": "7961081b9984b29a"
 }
