@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:14:50.360044+00:00",
+  "generated_at": "2026-12-11T21:03:04.781572+00:00",
   "date_label": "Fri 11 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -642,6 +642,18 @@
         "items": [
           {
             "date": "11 Dec",
+            "title": "Introducing GPT\u20116.3 Astra",
+            "what": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
+            "source": "https://openai.com/index/introducing-gpt-6-3-astra"
+          },
+          {
+            "date": "11 Dec",
+            "title": "Alibaba unveils Qwen-SVG for coding media creation",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWwwX0JOYjRkR0NWMDFXMkZETGJfWFd3d1NVRnhnMXBXMENURHQzdUdwVmtOX2JwbWVlVmdydl9vLS1rWHBmWU5YQldzT3JhWHVFQ19zOE90R09ZU0ZqdEVZcW55YXQtYTN5YW1XMDB2Q3lJYjhPY3MzcG1SN1g3S0JLcUFhaWJEZkEyT290UTlhMnc?oc=5"
+          },
+          {
+            "date": "11 Dec",
             "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
             "what": "Reported by Decoder",
             "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5"
@@ -659,7 +671,7 @@
             "source": "https://www.anthropic.com/news/risk-report-updates"
           }
         ],
-        "count": 3
+        "count": 5
       }
     ]
   },
@@ -825,6 +837,22 @@
     ],
     "items": [
       {
+        "vendor": "openai",
+        "title": "Introducing GPT\u20116.3 Astra",
+        "date": "11 Dec",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "what": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
+        "sort": "2026-12-11T19:00:00+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Alibaba unveils Qwen-SVG for coding media creation",
+        "date": "11 Dec",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWwwX0JOYjRkR0NWMDFXMkZETGJfWFd3d1NVRnhnMXBXMENURHQzdUdwVmtOX2JwbWVlVmdydl9vLS1rWHBmWU5YQldzT3JhWHVFQ19zOE90R09ZU0ZqdEVZcW55YXQtYTN5YW1XMDB2Q3lJYjhPY3MzcG1SN1g3S0JLcUFhaWJEZkEyT290UTlhMnc?oc=5",
+        "what": "",
+        "sort": "2026-12-11T18:27:05+00:00"
+      },
+      {
         "vendor": "openweights",
         "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
         "date": "11 Dec",
@@ -855,14 +883,6 @@
         "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
         "what": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The\u2026",
         "sort": "2026-12-10T16:00:49+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60%",
-        "date": "10 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbUJTOWRvakNzQnpmSUFjYnVNamF2czM2RzgwQWFnVm9LRWhXOGZwTlFnQlZsN2Jibkh3RUZ0U1B0bTFTdFNkVXBQek5UbzdzRFBSQzRGdEVjMDNuMEQ2WUVzTWkxWE9qaURxZEktS3R5R2RncVpjdGQwNU9iTk5FRThR?oc=5",
-        "what": "Reported by CyberSecurityNews",
-        "sort": "2026-12-10T15:16:09+00:00"
       },
       {
         "vendor": "openweights",
@@ -899,5 +919,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "c6a9459433c38c1d"
+  "content_hash": "0fe240f55d4c52a0"
 }
