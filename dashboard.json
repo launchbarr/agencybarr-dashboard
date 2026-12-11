@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T21:10:08.170175+00:00",
+  "generated_at": "2026-12-11T01:27:07.456663+00:00",
   "date_label": "Thu 10 Dec",
-  "greeting": "Afternoon",
+  "greeting": "Evening",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -838,6 +838,14 @@
     ],
     "items": [
       {
+        "vendor": "anthropic",
+        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "date": "11 Dec",
+        "url": "https://www.anthropic.com/news/risk-report-updates",
+        "what": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+        "sort": "2026-12-11T00:24:09.783000+00:00"
+      },
+      {
         "vendor": "meta",
         "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
         "date": "10 Dec",
@@ -851,7 +859,7 @@
         "date": "10 Dec",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5",
         "what": "Reported by Finance",
-        "sort": "2026-12-10T11:56:00+00:00"
+        "sort": "2026-12-10T12:00:52+00:00"
       },
       {
         "vendor": "google",
@@ -900,17 +908,9 @@
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
         "what": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games,\u2026",
         "sort": "2026-12-04T21:43:00+00:00"
-      },
-      {
-        "vendor": "anthropic",
-        "title": "Claude Science, an AI workbench for scientists, is now available",
-        "date": "4 Dec",
-        "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
-        "what": "Claude Science integrates the tools researchers use most, produces auditable artifacts, and provides flexible access to computing resources.",
-        "sort": "2026-12-04T19:59:32.280000+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "568eae9bf8ccf964"
+  "content_hash": "9a949118409d52fc"
 }
