@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:26:43.968145+00:00",
+  "generated_at": "2026-12-12T09:20:38.365841+00:00",
   "date_label": "Sat 12 Dec",
   "greeting": "Happy Saturday",
   "status": {
@@ -808,14 +808,6 @@
         "sort": "2026-12-11T17:47:29+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "MiniMax Says M4 Frontier Capabilities Exceeded Expectations; Public Release Restricted, Internal Model Opened for Limited Testing",
-        "date": "11 Dec",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNXdDSzhCN2FFR2hOVFBoLTByeEpmbTlGVE1pbkE3ZUJqUFdfRkNXX3VzbHU3ZHJoQ2twc2dWZlJiOXhBTGVOeHczcE04RDV1Qnc5WWMxcTRaUVAwREdURTdwRFZOeUF0cy1WTU1YSzM0bDNJb2c?oc=5",
-        "what": "Reported by Finance",
-        "sort": "2026-12-11T06:55:00+00:00"
-      },
-      {
         "vendor": "anthropic",
         "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
         "date": "11 Dec",
@@ -830,6 +822,14 @@
         "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
         "what": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The\u2026",
         "sort": "2026-12-10T16:00:49+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
+        "date": "10 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5",
+        "what": "Reported by Finance",
+        "sort": "2026-12-10T12:00:52+00:00"
       },
       {
         "vendor": "google",
@@ -858,5 +858,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "0120095ea2c36a67"
+  "content_hash": "fde1efebd5126def"
 }
