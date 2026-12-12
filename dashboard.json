@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T23:11:30.848862+00:00",
-  "date_label": "Fri 11 Dec",
-  "greeting": "Evening",
+  "generated_at": "2026-12-12T07:26:43.968145+00:00",
+  "date_label": "Sat 12 Dec",
+  "greeting": "Happy Saturday",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -608,27 +608,8 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [
-          {
-            "date": "11 Dec",
-            "title": "A faster, clearer way to pick and send WhatsApp templates",
-            "what": "Choosing a WhatsApp template now works the same way everywhere you send one: Conversations, Bulk WhatsApp and Workflows.",
-            "source": "https://ideas.gohighlevel.com/changelog/a-faster-clearer-way-to-pick-and-send-whatsapp-templates"
-          },
-          {
-            "date": "11 Dec",
-            "title": "Workflow Maps: Sub-account and user access controls with easier labs enablement",
-            "what": "You can now enable Workflow Maps from Workflow settings and manage its rollout in the same place. Turn it on, choose which sub-accounts get access, and decide what each user type can do.",
-            "source": "https://ideas.gohighlevel.com/changelog/workflow-maps-sub-account-and-user-access-controls-with-easier-labs-enablement"
-          },
-          {
-            "date": "11 Dec",
-            "title": "IVR Trigger: Now route number pool calls to an IVR",
-            "what": "You can now connect number pools to your IVR workflows. Inbound calls to any number in a selected pool start the same IVR, so you can give callers a consistent phone menu across your call-tracking numbers.",
-            "source": "https://ideas.gohighlevel.com/changelog/ivr-trigger-now-route-number-pool-calls-to-an-ivr"
-          }
-        ],
-        "count": 3
+        "items": [],
+        "count": 0
       },
       {
         "key": "client",
@@ -639,51 +620,14 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [
-          {
-            "date": "11 Dec",
-            "title": "Introducing GPT\u20116.3 Astra",
-            "what": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
-            "source": "https://openai.com/index/introducing-gpt-6-3-astra"
-          },
-          {
-            "date": "11 Dec",
-            "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-            "what": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional\u2026",
-            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/"
-          },
-          {
-            "date": "11 Dec",
-            "title": "Alibaba unveils Qwen-SVG for coding media creation",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWwwX0JOYjRkR0NWMDFXMkZETGJfWFd3d1NVRnhnMXBXMENURHQzdUdwVmtOX2JwbWVlVmdydl9vLS1rWHBmWU5YQldzT3JhWHVFQ19zOE90R09ZU0ZqdEVZcW55YXQtYTN5YW1XMDB2Q3lJYjhPY3MzcG1SN1g3S0JLcUFhaWJEZkEyT290UTlhMnc?oc=5"
-          },
-          {
-            "date": "11 Dec",
-            "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-            "what": "Reported by Decoder",
-            "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5"
-          },
-          {
-            "date": "11 Dec",
-            "title": "MiniMax Says M4 Frontier Capabilities Exceeded Expectations; Public Release Restricted, Internal Model Opened for Limited Testing",
-            "what": "Reported by Finance",
-            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNXdDSzhCN2FFR2hOVFBoLTByeEpmbTlGVE1pbkE3ZUJqUFdfRkNXX3VzbHU3ZHJoQ2twc2dWZlJiOXhBTGVOeHczcE04RDV1Qnc5WWMxcTRaUVAwREdURTdwRFZOeUF0cy1WTU1YSzM0bDNJb2c?oc=5"
-          },
-          {
-            "date": "11 Dec",
-            "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-            "what": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-            "source": "https://www.anthropic.com/news/risk-report-updates"
-          }
-        ],
-        "count": 6
+        "items": [],
+        "count": 0
       }
     ]
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "4 incident, 10 changes",
+    "summary": "3 incident, 10 changes",
     "days": [
       {
         "date": "11 Dec",
@@ -791,17 +735,6 @@
             "title": "Campaign Sync in Ad Manager now supports Google Ads",
             "what": "Ad Manager now syncs automatically in both directions with Google Ads. Connect your Google Ads account and your campaigns up to past 30 days can sync in HighLevel as per your selection.",
             "source": "https://ideas.gohighlevel.com/changelog/campaign-sync-in-ad-manager-now-supports-google-ads"
-          }
-        ]
-      },
-      {
-        "date": "5 Dec",
-        "kind": "incident",
-        "items": [
-          {
-            "title": "Degraded Performance on Billing products AI features running slower than usual",
-            "what": "From about 10:50 UTC today, some AI features have been slower than normal. You may see:Conversation AI: replies arriving late. Managed Agents: tasks taking longer to start or finish. Voice AI: calls taking a few extra seconds to be picked.",
-            "source": "https://status.gohighlevel.com"
           }
         ]
       }
@@ -925,5 +858,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "7961081b9984b29a"
+  "content_hash": "0120095ea2c36a67"
 }
