@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:20:38.365841+00:00",
+  "generated_at": "2026-12-12T10:59:46.616834+00:00",
   "date_label": "Sat 12 Dec",
   "greeting": "Happy Saturday",
   "status": {
@@ -795,7 +795,7 @@
         "vendor": "openweights",
         "title": "Alibaba unveils Qwen-SVG for coding media creation",
         "date": "11 Dec",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWwwX0JOYjRkR0NWMDFXMkZETGJfWFd3d1NVRnhnMXBXMENURHQzdUdwVmtOX2JwbWVlVmdydl9vLS1rWHBmWU5YQldzT3JhWHVFQ19zOE90R09ZU0ZqdEVZcW55YXQtYTN5YW1XMDB2Q3lJYjhPY3MzcG1SN1g3S0JLcUFhaWJEZkEyT290UTlhMnc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2lnNWsxblhRRF9oUUp4YmZqY29CdWZIbVg3SF9LX1NuWjVqSGtWT3FCMF90VmNUdkRHYWtXOWtSTkRFNUtKTmZpcU96OU8yQS1sbXRuNGZNaGpjaXZaQ2pYMmpqV1Zzb1BLWXA1SkJmeTA0QVJKLUx2NE5nX2dxNmlyMG9md2RJbmc1Ng?oc=5",
         "what": "",
         "sort": "2026-12-11T18:27:05+00:00"
       },
@@ -806,6 +806,14 @@
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5",
         "what": "Reported by Decoder",
         "sort": "2026-12-11T17:47:29+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "MiniMax Says M4 Frontier Capabilities Exceeded Expectations; Public Release Restricted, Internal Model Opened for Limited Testing",
+        "date": "11 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNXdDSzhCN2FFR2hOVFBoLTByeEpmbTlGVE1pbkE3ZUJqUFdfRkNXX3VzbHU3ZHJoQ2twc2dWZlJiOXhBTGVOeHczcE04RDV1Qnc5WWMxcTRaUVAwREdURTdwRFZOeUF0cy1WTU1YSzM0bDNJb2c?oc=5",
+        "what": "Reported by Finance",
+        "sort": "2026-12-11T06:55:00+00:00"
       },
       {
         "vendor": "anthropic",
@@ -822,14 +830,6 @@
         "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
         "what": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The\u2026",
         "sort": "2026-12-10T16:00:49+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
-        "date": "10 Dec",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5",
-        "what": "Reported by Finance",
-        "sort": "2026-12-10T12:00:52+00:00"
       },
       {
         "vendor": "google",
@@ -858,5 +858,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "fde1efebd5126def"
+  "content_hash": "25cdca1ad91d4ad2"
 }
