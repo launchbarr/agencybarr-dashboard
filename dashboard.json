@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:00:09.046497+00:00",
+  "generated_at": "2026-12-12T17:59:45.157325+00:00",
   "date_label": "Sat 12 Dec",
   "greeting": "Happy Saturday",
   "status": {
@@ -793,14 +793,6 @@
       },
       {
         "vendor": "openweights",
-        "title": "Alibaba unveils Qwen-SVG for coding media creation",
-        "date": "11 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2lnNWsxblhRRF9oUUp4YmZqY29CdWZIbVg3SF9LX1NuWjVqSGtWT3FCMF90VmNUdkRHYWtXOWtSTkRFNUtKTmZpcU96OU8yQS1sbXRuNGZNaGpjaXZaQ2pYMmpqV1Zzb1BLWXA1SkJmeTA0QVJKLUx2NE5nX2dxNmlyMG9md2RJbmc1Ng?oc=5",
-        "what": "",
-        "sort": "2026-12-11T18:27:05+00:00"
-      },
-      {
-        "vendor": "openweights",
         "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
         "date": "11 Dec",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5",
@@ -832,6 +824,14 @@
         "sort": "2026-12-10T16:00:49+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
+        "date": "10 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5",
+        "what": "Reported by Finance",
+        "sort": "2026-12-10T12:00:52+00:00"
+      },
+      {
         "vendor": "google",
         "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
         "date": "8 Dec",
@@ -858,5 +858,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "25cdca1ad91d4ad2"
+  "content_hash": "60ccac322658835a"
 }
