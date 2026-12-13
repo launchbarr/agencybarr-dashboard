@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:16:06.958677+00:00",
+  "generated_at": "2026-12-13T13:12:42.284382+00:00",
   "date_label": "Sun 13 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -792,6 +792,22 @@
         "sort": "2026-12-11T18:54:00+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+        "date": "11 Dec",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5",
+        "what": "Reported by Decoder",
+        "sort": "2026-12-11T17:47:29+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "MiniMax Says M4 Frontier Capabilities Exceeded Expectations; Public Release Restricted, Internal Model Opened for Limited Testing",
+        "date": "11 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNXdDSzhCN2FFR2hOVFBoLTByeEpmbTlGVE1pbkE3ZUJqUFdfRkNXX3VzbHU3ZHJoQ2twc2dWZlJiOXhBTGVOeHczcE04RDV1Qnc5WWMxcTRaUVAwREdURTdwRFZOeUF0cy1WTU1YSzM0bDNJb2c?oc=5",
+        "what": "Reported by Finance",
+        "sort": "2026-12-11T06:55:00+00:00"
+      },
+      {
         "vendor": "anthropic",
         "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
         "date": "11 Dec",
@@ -808,6 +824,14 @@
         "sort": "2026-12-10T16:00:49+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
+        "date": "10 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5",
+        "what": "Reported by Finance",
+        "sort": "2026-12-10T11:56:00+00:00"
+      },
+      {
         "vendor": "google",
         "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
         "date": "8 Dec",
@@ -816,31 +840,15 @@
         "sort": "2026-12-08T17:00:00+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
-        "date": "7 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
-        "what": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search\u2026",
-        "sort": "2026-12-07T15:11:00+00:00"
-      },
-      {
         "vendor": "meta",
         "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
         "date": "7 Dec",
         "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
         "what": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin\u2019s Christmas\u2026",
         "sort": "2026-12-07T14:00:55+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
-        "date": "7 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
-        "what": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia\u2026",
-        "sort": "2026-12-07T08:00:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "8f496fca4a026739"
+  "content_hash": "92934bf59d4e1d6c"
 }
