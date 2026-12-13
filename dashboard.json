@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:12:42.284382+00:00",
+  "generated_at": "2026-12-13T15:02:05.672105+00:00",
   "date_label": "Sun 13 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -620,8 +620,15 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "13 Dec",
+            "title": "Mistral and Morocco Release Open-Source AI Model That Transcribes Darija in Real Time",
+            "what": "Reported by iAfrica.com",
+            "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUJpel8yT1V1RVBfV0N5RTJ3U2JjdUQyUGN1MnZVSVMzWUtpbnJmVnJiVkNTdVRaR2k4LVBzZXlfYV9uYXBwNGIxQUNod1E4dFpMeGxUMUpaVnM1cGZKR0dtYUtORjRvQ1Z0dmxLRUtTcFVUcXd2NkpSdEJ3WWlIRV91MVFrWGhDMDNUNi02bjNiVnBsU3NjYWdTQ2lETFkySWlhYkhBdVZOUQ?oc=5"
+          }
+        ],
+        "count": 1
       }
     ]
   },
@@ -776,6 +783,14 @@
     ],
     "items": [
       {
+        "vendor": "openweights",
+        "title": "Mistral and Morocco Release Open-Source AI Model That Transcribes Darija in Real Time",
+        "date": "13 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUJpel8yT1V1RVBfV0N5RTJ3U2JjdUQyUGN1MnZVSVMzWUtpbnJmVnJiVkNTdVRaR2k4LVBzZXlfYV9uYXBwNGIxQUNod1E4dFpMeGxUMUpaVnM1cGZKR0dtYUtORjRvQ1Z0dmxLRUtTcFVUcXd2NkpSdEJ3WWlIRV91MVFrWGhDMDNUNi02bjNiVnBsU3NjYWdTQ2lETFkySWlhYkhBdVZOUQ?oc=5",
+        "what": "Reported by iAfrica.com",
+        "sort": "2026-12-13T14:51:51+00:00"
+      },
+      {
         "vendor": "openai",
         "title": "Introducing GPT\u20116.3 Astra",
         "date": "11 Dec",
@@ -824,14 +839,6 @@
         "sort": "2026-12-10T16:00:49+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code",
-        "date": "10 Dec",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5",
-        "what": "Reported by Finance",
-        "sort": "2026-12-10T11:56:00+00:00"
-      },
-      {
         "vendor": "google",
         "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
         "date": "8 Dec",
@@ -850,5 +857,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "92934bf59d4e1d6c"
+  "content_hash": "97fe08949568ed72"
 }
