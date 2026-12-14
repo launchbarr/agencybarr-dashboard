@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:12:54.270387+00:00",
+  "generated_at": "2026-12-14T10:50:47.831343+00:00",
   "date_label": "Mon 14 Dec",
   "greeting": "Morning",
   "status": {
@@ -347,6 +347,17 @@
               "state": "ok"
             }
           ]
+        },
+        {
+          "name": "Gokollab",
+          "state": "ok",
+          "kind": "part",
+          "children": [
+            {
+              "name": "gokollab.com",
+              "state": "ok"
+            }
+          ]
         }
       ]
     },
@@ -611,6 +622,12 @@
         "items": [
           {
             "date": "14 Dec",
+            "title": "Conversations: Now organize Trigger Links with Folders",
+            "what": "You can now organize Trigger Links into folders by campaign, client or purpose. Group related links, move them in bulk, and browse folders when adding a link to an SMS or email in Conversations.",
+            "source": "https://ideas.gohighlevel.com/changelog/conversations-now-organize-trigger-links-with-folders"
+          },
+          {
+            "date": "14 Dec",
             "title": "Meeting Room: Auto record, transcribe, & more!",
             "what": "Tired of hitting record at the start of every call, or changing the same settings for every booking? Meeting Room now has Settings, so you set your defaults once and every meeting follows them.",
             "source": "https://ideas.gohighlevel.com/changelog/meeting-room-auto-record-transcribe-more"
@@ -628,7 +645,7 @@
             "source": "https://ideas.gohighlevel.com/changelog/meeting-room-hosts-can-now-stop-any-screen-share"
           }
         ],
-        "count": 3
+        "count": 4
       },
       {
         "key": "client",
@@ -652,6 +669,13 @@
         "date": "14 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "14 Dec",
+            "published": "2026-12-14T10:41:53+00:00",
+            "title": "Conversations: Now organize Trigger Links with Folders",
+            "what": "You can now organize Trigger Links into folders by campaign, client or purpose. Group related links, move them in bulk, and browse folders when adding a link to an SMS or email in Conversations.",
+            "source": "https://ideas.gohighlevel.com/changelog/conversations-now-organize-trigger-links-with-folders"
+          },
           {
             "date": "14 Dec",
             "published": "2026-12-14T07:21:22+00:00",
@@ -742,13 +766,6 @@
             "title": "See Look-Alike Records Before You Add a New Custom Object Record",
             "what": "Duplicate detection now works for Custom Objects. When you add a record or edit an existing one, HighLevel checks the primary field as you type, such as Property Name, and shows records that may already exist.",
             "source": "https://ideas.gohighlevel.com/changelog/see-look-alike-records-before-you-add-a-new-custom-object-record"
-          },
-          {
-            "date": "10 Dec",
-            "published": "2026-12-10T11:57:47+00:00",
-            "title": "Multiple WhatsApp accounts in one sub-account",
-            "what": "Bring your whole sales team, your support desk and your campaigns onto WhatsApp in a single sub-account.",
-            "source": "https://ideas.gohighlevel.com/changelog/multiple-whatsapp-accounts-in-one-sub-account"
           }
         ]
       },
@@ -875,5 +892,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "bb2d75d1a7b01bb9"
+  "content_hash": "f4870851bf68c3aa"
 }
