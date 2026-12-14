@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T16:35:20.627105+00:00",
+  "generated_at": "2026-12-14T18:16:13.907207+00:00",
   "date_label": "Mon 14 Dec",
-  "greeting": "Morning",
+  "greeting": "Afternoon",
   "status": {
-    "state": "degraded",
-    "label": "Degraded",
+    "state": "ok",
+    "label": "Online",
     "open_incidents": 0
   },
   "sources": [
@@ -366,70 +366,70 @@
       "name": "CoPilot",
       "status_url": "https://realwave.com",
       "logo": "logos/realwave.png",
-      "state": "degraded",
+      "state": "ok",
       "self": "Real Wave",
       "children": [
         {
           "name": "OpenAI",
-          "state": "degraded",
+          "state": "ok",
           "external": true,
           "status_url": "https://status.openai.com",
           "children": [
             {
               "name": "Chat Completions",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Responses",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Agents",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Decisions",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Fine-tuning",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Embeddings",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Images",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Batch",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Audio",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Moderations",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Realtime",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Files",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Login",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Live",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Login",
@@ -474,70 +474,70 @@
       "name": "Directory",
       "status_url": "https://localdirectory.ai",
       "logo": "logos/directory.png",
-      "state": "degraded",
+      "state": "ok",
       "self": "Local Directory AI",
       "children": [
         {
           "name": "OpenAI",
-          "state": "degraded",
+          "state": "ok",
           "external": true,
           "status_url": "https://status.openai.com",
           "children": [
             {
               "name": "Chat Completions",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Responses",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Agents",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Decisions",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Fine-tuning",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Embeddings",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Images",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Batch",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Audio",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Moderations",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Realtime",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Files",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Login",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Live",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Login",
@@ -662,20 +662,19 @@
       {
         "key": "client",
         "label": "Incidents",
-        "items": [
-          {
-            "date": "14 Dec",
-            "title": "gohighlevel.com currently down",
-            "what": "We\u2019re investigating an issue affecting access to funnels and websites. We\u2019ll share updates here as we learn more.",
-            "source": "https://status.gohighlevel.com"
-          }
-        ],
-        "count": 1
+        "items": [],
+        "count": 0
       },
       {
         "key": "new",
         "label": "Releases",
         "items": [
+          {
+            "date": "14 Dec",
+            "title": "Meet the new Gemini agent, built to stay steps ahead",
+            "what": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
+            "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+          },
           {
             "date": "14 Dec",
             "title": "DeepSeek launches new AI model jointly trained on Nvidia, Huawei chips",
@@ -701,23 +700,18 @@
             "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5"
           }
         ],
-        "count": 4
+        "count": 5
       }
     ]
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "4 incident, 10 changes",
+    "summary": "3 incident, 10 changes",
     "days": [
       {
         "date": "14 Dec",
-        "kind": "mixed",
+        "kind": "changes",
         "items": [
-          {
-            "title": "gohighlevel.com currently down",
-            "what": "We\u2019re investigating an issue affecting access to funnels and websites. We\u2019ll share updates here as we learn more.",
-            "source": "https://status.gohighlevel.com"
-          },
           {
             "date": "14 Dec",
             "published": "2026-12-14T14:13:38+00:00",
@@ -867,6 +861,14 @@
     ],
     "items": [
       {
+        "vendor": "google",
+        "title": "Meet the new Gemini agent, built to stay steps ahead",
+        "date": "14 Dec",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+        "what": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
+        "sort": "2026-12-14T17:00:00+00:00"
+      },
+      {
         "vendor": "openweights",
         "title": "DeepSeek launches new AI model jointly trained on Nvidia, Huawei chips",
         "date": "14 Dec",
@@ -933,5 +935,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "95b5e47b76ac4053"
+  "content_hash": "d61d27254f56c9be"
 }
