@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T21:58:53.159520+00:00",
+  "generated_at": "2026-12-14T23:16:56.537730+00:00",
   "date_label": "Mon 14 Dec",
-  "greeting": "Afternoon",
+  "greeting": "Evening",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -678,12 +678,6 @@
         "items": [
           {
             "date": "14 Dec",
-            "title": "DeepSeek V4.1 Flash 1214 Released",
-            "what": "Reported by Finance",
-            "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSkdOQkhYcFBqM2FqRnJEQUx5SlB0MzZVSDlvNEN4RmNzcEtxRk9IY0RINzlhc2RST0dBT0FVODhubzhRTktaQ0NmVXNuU25iYzk3bWdQNklPNGl4QU84YkF2cTBoMDlCXzRzYm9QaVdrQUM3MldTU1A3TlRZbHRSZ0RRd0tUZGpYQ3h1SC12VVY?oc=5"
-          },
-          {
-            "date": "14 Dec",
             "title": "DeepSeek releases V4.1-Flash-1214 with better computer use",
             "what": "Reported by News",
             "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQk1OaHR1SmJ2NVhremtJV0F2NVRsTlE2Y2xZMC1ocHhVNDVyUTctZFJuRWlTSF85d081N1lzNTBaQ3licnVLNkw3TmFEUkdDR0dudlM1SVRMR3l5X3ZFc1RpMEs0ZnZuTUhPdUhUMDcyeFVjRFE3YmtMQzU5djFVaV9PWHZ1WWxyZ3h4c0VmOXZHYTR4?oc=5"
@@ -705,6 +699,12 @@
             "title": "DeepSeek releases V4.1 Flash, trained on both Nvidia and Huawei chips",
             "what": "Reported by Fortune",
             "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNempJNEdQUFQxTjZtaERUVWptdEl4cG9SX3lUcnVRaWlSbXVCQ0NQT08xQ1NTUDM3ZHJ2aHptbllhSEx0dVFocUNscFczNjZSQ21Odl9NUFMxRmZVdnpYaXZlcXR3WlBWMXJwWkszR0FhUlFrSE4zQjVwVUtSVjNuRUJZSGhURE9scXMwU2RRRlpWSXJnSHFoWlIxdw?oc=5"
+          },
+          {
+            "date": "14 Dec",
+            "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+            "what": "Reported by Bloomberg.com",
+            "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5"
           }
         ],
         "count": 5
@@ -874,14 +874,6 @@
     "items": [
       {
         "vendor": "openweights",
-        "title": "DeepSeek V4.1 Flash 1214 Released",
-        "date": "14 Dec",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSkdOQkhYcFBqM2FqRnJEQUx5SlB0MzZVSDlvNEN4RmNzcEtxRk9IY0RINzlhc2RST0dBT0FVODhubzhRTktaQ0NmVXNuU25iYzk3bWdQNklPNGl4QU84YkF2cTBoMDlCXzRzYm9QaVdrQUM3MldTU1A3TlRZbHRSZ0RRd0tUZGpYQ3h1SC12VVY?oc=5",
-        "what": "Reported by Finance",
-        "sort": "2026-12-14T21:37:00+00:00"
-      },
-      {
-        "vendor": "openweights",
         "title": "DeepSeek releases V4.1-Flash-1214 with better computer use",
         "date": "14 Dec",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQk1OaHR1SmJ2NVhremtJV0F2NVRsTlE2Y2xZMC1ocHhVNDVyUTctZFJuRWlTSF85d081N1lzNTBaQ3licnVLNkw3TmFEUkdDR0dudlM1SVRMR3l5X3ZFc1RpMEs0ZnZuTUhPdUhUMDcyeFVjRFE3YmtMQzU5djFVaV9PWHZ1WWxyZ3h4c0VmOXZHYTR4?oc=5",
@@ -911,6 +903,14 @@
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNempJNEdQUFQxTjZtaERUVWptdEl4cG9SX3lUcnVRaWlSbXVCQ0NQT08xQ1NTUDM3ZHJ2aHptbllhSEx0dVFocUNscFczNjZSQ21Odl9NUFMxRmZVdnpYaXZlcXR3WlBWMXJwWkszR0FhUlFrSE4zQjVwVUtSVjNuRUJZSGhURE9scXMwU2RRRlpWSXJnSHFoWlIxdw?oc=5",
         "what": "Reported by Fortune",
         "sort": "2026-12-14T14:13:55+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+        "date": "14 Dec",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
+        "what": "Reported by Bloomberg.com",
+        "sort": "2026-12-14T13:49:09+00:00"
       },
       {
         "vendor": "openai",
@@ -947,5 +947,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "3008b6505b6e99fd"
+  "content_hash": "5386e2bd7d4b4a8d"
 }
