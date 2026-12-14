@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:16:13.907207+00:00",
+  "generated_at": "2026-12-14T20:17:15.092094+00:00",
   "date_label": "Mon 14 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -662,8 +662,15 @@
       {
         "key": "client",
         "label": "Incidents",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "14 Dec",
+            "title": "Delays in Updating Contact Data",
+            "what": "We are investigating delays in processing contact updates. New or edited contacts, tag updates, and bulk actions may take longer than usual to reflect in Contact Search and Smart Lists. Related workflow actions may also be delayed. All.",
+            "source": "https://status.gohighlevel.com"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "new",
@@ -689,15 +696,15 @@
           },
           {
             "date": "14 Dec",
-            "title": "DeepSeek 4.1 Flash 1214 released with MIT weights, Terminal-Bench jumps from 39 to 61",
-            "what": "Reported by Pillitteri",
-            "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnZlOWhySWtCUDFQSFkwb1FUZ3JERE8xT3VzRVFJZ3c2cjBOTl9vQThOemtBRC1fc2I0QWxfZ1IyRHoySGVQM25UT2J0S3hfXzMwTGZnQWE0RmlyYUxyYkNnUUhHZTVyd0h2b0Jpd1NLdURXU3pPNUkwaDN4cXdxWl9pcUN0NFo1QmNMcW5HNzBJZDNyRktJYQ?oc=5"
-          },
-          {
-            "date": "14 Dec",
             "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
             "what": "Reported by Bloomberg",
             "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5"
+          },
+          {
+            "date": "14 Dec",
+            "title": "DeepSeek V4.1-Flash-1214 Launches: Jointly Trained on Nvidia and Ascend 950DT, Agent Capabilities Leap Forward",
+            "what": "Reported by Finance",
+            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUERCMUluSDM2ak5zU1V2LXFxbUdXOFVqSFVSUk4wdzhlakFEdUkycTAtVW1Oay0zUTIyWW1jeVM0NGdkT19HOWVHdXVJMGlNSllFT0QxNlVhX1Y3TXhwcVJIbUhEc2VRb3NHR1M2VVZiLXQ4OUE?oc=5"
           }
         ],
         "count": 5
@@ -706,12 +713,17 @@
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "3 incident, 10 changes",
+    "summary": "4 incident, 10 changes",
     "days": [
       {
         "date": "14 Dec",
-        "kind": "changes",
+        "kind": "mixed",
         "items": [
+          {
+            "title": "Delays in Updating Contact Data",
+            "what": "We are investigating delays in processing contact updates. New or edited contacts, tag updates, and bulk actions may take longer than usual to reflect in Contact Search and Smart Lists. Related workflow actions may also be delayed. All.",
+            "source": "https://status.gohighlevel.com"
+          },
           {
             "date": "14 Dec",
             "published": "2026-12-14T14:13:38+00:00",
@@ -886,19 +898,19 @@
       },
       {
         "vendor": "openweights",
-        "title": "DeepSeek 4.1 Flash 1214 released with MIT weights, Terminal-Bench jumps from 39 to 61",
-        "date": "14 Dec",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnZlOWhySWtCUDFQSFkwb1FUZ3JERE8xT3VzRVFJZ3c2cjBOTl9vQThOemtBRC1fc2I0QWxfZ1IyRHoySGVQM25UT2J0S3hfXzMwTGZnQWE0RmlyYUxyYkNnUUhHZTVyd0h2b0Jpd1NLdURXU3pPNUkwaDN4cXdxWl9pcUN0NFo1QmNMcW5HNzBJZDNyRktJYQ?oc=5",
-        "what": "Reported by Pillitteri",
-        "sort": "2026-12-14T13:58:56+00:00"
-      },
-      {
-        "vendor": "openweights",
         "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
         "date": "14 Dec",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
         "what": "Reported by Bloomberg",
         "sort": "2026-12-14T13:49:09+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "DeepSeek V4.1-Flash-1214 Launches: Jointly Trained on Nvidia and Ascend 950DT, Agent Capabilities Leap Forward",
+        "date": "14 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUERCMUluSDM2ak5zU1V2LXFxbUdXOFVqSFVSUk4wdzhlakFEdUkycTAtVW1Oay0zUTIyWW1jeVM0NGdkT19HOWVHdXVJMGlNSllFT0QxNlVhX1Y3TXhwcVJIbUhEc2VRb3NHR1M2VVZiLXQ4OUE?oc=5",
+        "what": "Reported by Finance",
+        "sort": "2026-12-14T13:25:00+00:00"
       },
       {
         "vendor": "openai",
@@ -935,5 +947,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "d61d27254f56c9be"
+  "content_hash": "dcc347b4ddf3958c"
 }
