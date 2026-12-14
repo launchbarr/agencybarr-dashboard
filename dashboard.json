@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T12:38:58.860665+00:00",
+  "generated_at": "2026-12-14T14:54:04.518193+00:00",
   "date_label": "Mon 14 Dec",
   "greeting": "Morning",
   "status": {
-    "state": "ok",
-    "label": "Online",
+    "state": "degraded",
+    "label": "Degraded",
     "open_incidents": 0
   },
   "sources": [
@@ -366,70 +366,70 @@
       "name": "CoPilot",
       "status_url": "https://realwave.com",
       "logo": "logos/realwave.png",
-      "state": "ok",
+      "state": "degraded",
       "self": "Real Wave",
       "children": [
         {
           "name": "OpenAI",
-          "state": "ok",
+          "state": "degraded",
           "external": true,
           "status_url": "https://status.openai.com",
           "children": [
             {
               "name": "Chat Completions",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Responses",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Agents",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Decisions",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Fine-tuning",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Embeddings",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Images",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Batch",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Audio",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Moderations",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Realtime",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Files",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Login",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Live",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Login",
@@ -474,70 +474,70 @@
       "name": "Directory",
       "status_url": "https://localdirectory.ai",
       "logo": "logos/directory.png",
-      "state": "ok",
+      "state": "degraded",
       "self": "Local Directory AI",
       "children": [
         {
           "name": "OpenAI",
-          "state": "ok",
+          "state": "degraded",
           "external": true,
           "status_url": "https://status.openai.com",
           "children": [
             {
               "name": "Chat Completions",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Responses",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Agents",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Decisions",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Fine-tuning",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Embeddings",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Images",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Batch",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Audio",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Moderations",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Realtime",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Files",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Login",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Live",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Login",
@@ -622,6 +622,18 @@
         "items": [
           {
             "date": "14 Dec",
+            "title": "\u2705 Introducing Guest Confirmation for Restaurant Reservations [Founder&apos;s Plan Exclusive]",
+            "what": "Know which guests are still coming before service starts! \u2705 Restaurants can now ask guests to confirm their reservation.",
+            "source": "https://ideas.gohighlevel.com/changelog/introducing-guest-confirmation-for-restaurant-reservations-founders-plan-exclusi"
+          },
+          {
+            "date": "14 Dec",
+            "title": "Link Every Contact to a Real Company with the New Company Field",
+            "what": "You could already link contacts to companies through the Companies associations on a contact. Now there is a faster way: a Company field right on the contact.",
+            "source": "https://ideas.gohighlevel.com/changelog/link-every-contact-to-a-real-company-with-the-new-company-field"
+          },
+          {
+            "date": "14 Dec",
             "title": "Conversations: Now organize Trigger Links with Folders",
             "what": "You can now organize Trigger Links into folders by campaign, client or purpose. Group related links, move them in bulk, and browse folders when adding a link to an SMS or email in Conversations.",
             "source": "https://ideas.gohighlevel.com/changelog/conversations-now-organize-trigger-links-with-folders"
@@ -645,7 +657,7 @@
             "source": "https://ideas.gohighlevel.com/changelog/meeting-room-hosts-can-now-stop-any-screen-share"
           }
         ],
-        "count": 4
+        "count": 6
       },
       {
         "key": "client",
@@ -653,8 +665,8 @@
         "items": [
           {
             "date": "14 Dec",
-            "title": "gohighlevel.com currently down The GoHighLevel website is currently unavailable.",
-            "what": "Our team is investigating the issue and working to restore application as quickly as possible. We\u2019ll share updates here as more information becomes available. Thank you for your patience, and we apologize for the disruption.",
+            "title": "gohighlevel.com currently down",
+            "what": "We\u2019re investigating an issue affecting access to funnels and websites. We\u2019ll share updates here as we learn more.",
             "source": "https://status.gohighlevel.com"
           }
         ],
@@ -663,8 +675,33 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "14 Dec",
+            "title": "DeepSeek releases V4.1 Flash, trained on both Nvidia and Huawei chips",
+            "what": "Reported by Fortune",
+            "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNempJNEdQUFQxTjZtaERUVWptdEl4cG9SX3lUcnVRaWlSbXVCQ0NQT08xQ1NTUDM3ZHJ2aHptbllhSEx0dVFocUNscFczNjZSQ21Odl9NUFMxRmZVdnpYaXZlcXR3WlBWMXJwWkszR0FhUlFrSE4zQjVwVUtSVjNuRUJZSGhURE9scXMwU2RRRlpWSXJnSHFoWlIxdw?oc=5"
+          },
+          {
+            "date": "14 Dec",
+            "title": "DeepSeek 4.1 Flash 1214 released with MIT weights, Terminal-Bench jumps from 39 to 61",
+            "what": "Reported by Pillitteri",
+            "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnZlOWhySWtCUDFQSFkwb1FUZ3JERE8xT3VzRVFJZ3c2cjBOTl9vQThOemtBRC1fc2I0QWxfZ1IyRHoySGVQM25UT2J0S3hfXzMwTGZnQWE0RmlyYUxyYkNnUUhHZTVyd0h2b0Jpd1NLdURXU3pPNUkwaDN4cXdxWl9pcUN0NFo1QmNMcW5HNzBJZDNyRktJYQ?oc=5"
+          },
+          {
+            "date": "14 Dec",
+            "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+            "what": "Reported by Bloomberg",
+            "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5"
+          },
+          {
+            "date": "14 Dec",
+            "title": "DeepSeek V4.1-Flash-1214 Launches: Jointly Trained on Nvidia and Ascend 950DT, Agent Capabilities Leap Forward",
+            "what": "Reported by Finance",
+            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUERCMUluSDM2ak5zU1V2LXFxbUdXOFVqSFVSUk4wdzhlakFEdUkycTAtVW1Oay0zUTIyWW1jeVM0NGdkT19HOWVHdXVJMGlNSllFT0QxNlVhX1Y3TXhwcVJIbUhEc2VRb3NHR1M2VVZiLXQ4OUE?oc=5"
+          }
+        ],
+        "count": 4
       }
     ]
   },
@@ -677,9 +714,23 @@
         "kind": "mixed",
         "items": [
           {
-            "title": "gohighlevel.com currently down The GoHighLevel website is currently unavailable.",
-            "what": "Our team is investigating the issue and working to restore application as quickly as possible. We\u2019ll share updates here as more information becomes available. Thank you for your patience, and we apologize for the disruption.",
+            "title": "gohighlevel.com currently down",
+            "what": "We\u2019re investigating an issue affecting access to funnels and websites. We\u2019ll share updates here as we learn more.",
             "source": "https://status.gohighlevel.com"
+          },
+          {
+            "date": "14 Dec",
+            "published": "2026-12-14T14:13:38+00:00",
+            "title": "\u2705 Introducing Guest Confirmation for Restaurant Reservations [Founder&apos;s Plan Exclusive]",
+            "what": "Know which guests are still coming before service starts! \u2705 Restaurants can now ask guests to confirm their reservation.",
+            "source": "https://ideas.gohighlevel.com/changelog/introducing-guest-confirmation-for-restaurant-reservations-founders-plan-exclusi"
+          },
+          {
+            "date": "14 Dec",
+            "published": "2026-12-14T13:30:00+00:00",
+            "title": "Link Every Contact to a Real Company with the New Company Field",
+            "what": "You could already link contacts to companies through the Companies associations on a contact. Now there is a faster way: a Company field right on the contact.",
+            "source": "https://ideas.gohighlevel.com/changelog/link-every-contact-to-a-real-company-with-the-new-company-field"
           },
           {
             "date": "14 Dec",
@@ -764,20 +815,6 @@
             "title": "\ud83c\udf0d Restaurants Now Speaks Your Platform Language [Founder&apos;s Plan Exclusive]",
             "what": "Run your restaurant in your own language! \ud83c\udf0d Restaurants now follows your Platform Language. Change the language in Business Profile, and Restaurants switches with the rest of HighLevel.",
             "source": "https://ideas.gohighlevel.com/changelog/restaurants-now-speaks-your-platform-language-founders-plan-exclusive"
-          },
-          {
-            "date": "10 Dec",
-            "published": "2026-12-10T14:11:59+00:00",
-            "title": "\ud83d\udd10 Introducing Staff Permissions for Restaurants [Founder&apos;s Plan Exclusive]",
-            "what": "Give every team member the right access, from the host stand to the kitchen! \ud83d\udd10 Restaurants now has its own place in Roles & permissions.",
-            "source": "https://ideas.gohighlevel.com/changelog/introducing-staff-permissions-for-restaurants-founders-plan-exclusive"
-          },
-          {
-            "date": "10 Dec",
-            "published": "2026-12-10T13:30:00+00:00",
-            "title": "See Look-Alike Records Before You Add a New Custom Object Record",
-            "what": "Duplicate detection now works for Custom Objects. When you add a record or edit an existing one, HighLevel checks the primary field as you type, such as Property Name, and shows records that may already exist.",
-            "source": "https://ideas.gohighlevel.com/changelog/see-look-alike-records-before-you-add-a-new-custom-object-record"
           }
         ]
       },
@@ -831,11 +868,35 @@
     "items": [
       {
         "vendor": "openweights",
-        "title": "Mistral and Morocco Release Open-Source AI Model That Transcribes Darija in Real Time",
-        "date": "13 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUJpel8yT1V1RVBfV0N5RTJ3U2JjdUQyUGN1MnZVSVMzWUtpbnJmVnJiVkNTdVRaR2k4LVBzZXlfYV9uYXBwNGIxQUNod1E4dFpMeGxUMUpaVnM1cGZKR0dtYUtORjRvQ1Z0dmxLRUtTcFVUcXd2NkpSdEJ3WWlIRV91MVFrWGhDMDNUNi02bjNiVnBsU3NjYWdTQ2lETFkySWlhYkhBdVZOUQ?oc=5",
-        "what": "Reported by iAfrica.com",
-        "sort": "2026-12-13T14:51:51+00:00"
+        "title": "DeepSeek releases V4.1 Flash, trained on both Nvidia and Huawei chips",
+        "date": "14 Dec",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNempJNEdQUFQxTjZtaERUVWptdEl4cG9SX3lUcnVRaWlSbXVCQ0NQT08xQ1NTUDM3ZHJ2aHptbllhSEx0dVFocUNscFczNjZSQ21Odl9NUFMxRmZVdnpYaXZlcXR3WlBWMXJwWkszR0FhUlFrSE4zQjVwVUtSVjNuRUJZSGhURE9scXMwU2RRRlpWSXJnSHFoWlIxdw?oc=5",
+        "what": "Reported by Fortune",
+        "sort": "2026-12-14T14:13:55+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "DeepSeek 4.1 Flash 1214 released with MIT weights, Terminal-Bench jumps from 39 to 61",
+        "date": "14 Dec",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnZlOWhySWtCUDFQSFkwb1FUZ3JERE8xT3VzRVFJZ3c2cjBOTl9vQThOemtBRC1fc2I0QWxfZ1IyRHoySGVQM25UT2J0S3hfXzMwTGZnQWE0RmlyYUxyYkNnUUhHZTVyd0h2b0Jpd1NLdURXU3pPNUkwaDN4cXdxWl9pcUN0NFo1QmNMcW5HNzBJZDNyRktJYQ?oc=5",
+        "what": "Reported by Pillitteri",
+        "sort": "2026-12-14T13:58:56+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+        "date": "14 Dec",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
+        "what": "Reported by Bloomberg",
+        "sort": "2026-12-14T13:49:09+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "DeepSeek V4.1-Flash-1214 Launches: Jointly Trained on Nvidia and Ascend 950DT, Agent Capabilities Leap Forward",
+        "date": "14 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUERCMUluSDM2ak5zU1V2LXFxbUdXOFVqSFVSUk4wdzhlakFEdUkycTAtVW1Oay0zUTIyWW1jeVM0NGdkT19HOWVHdXVJMGlNSllFT0QxNlVhX1Y3TXhwcVJIbUhEc2VRb3NHR1M2VVZiLXQ4OUE?oc=5",
+        "what": "Reported by Finance",
+        "sort": "2026-12-14T13:25:00+00:00"
       },
       {
         "vendor": "openai",
@@ -844,30 +905,6 @@
         "url": "https://openai.com/index/introducing-gpt-6-3-astra",
         "what": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
         "sort": "2026-12-11T19:00:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-        "date": "11 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
-        "what": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional\u2026",
-        "sort": "2026-12-11T18:54:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-        "date": "11 Dec",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5",
-        "what": "Reported by Decoder",
-        "sort": "2026-12-11T17:47:29+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "MiniMax Says M4 Frontier Capabilities Exceeded Expectations; Public Release Restricted, Internal Model Opened for Limited Testing",
-        "date": "11 Dec",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNXdDSzhCN2FFR2hOVFBoLTByeEpmbTlGVE1pbkE3ZUJqUFdfRkNXX3VzbHU3ZHJoQ2twc2dWZlJiOXhBTGVOeHczcE04RDV1Qnc5WWMxcTRaUVAwREdURTdwRFZOeUF0cy1WTU1YSzM0bDNJb2c?oc=5",
-        "what": "Reported by Finance",
-        "sort": "2026-12-11T06:55:00+00:00"
       },
       {
         "vendor": "anthropic",
@@ -892,17 +929,9 @@
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
         "what": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
         "sort": "2026-12-08T17:00:00+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-        "date": "7 Dec",
-        "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-        "what": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin\u2019s Christmas\u2026",
-        "sort": "2026-12-07T14:00:55+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "4bb4978cd059f921"
+  "content_hash": "57aa563b3371904f"
 }
