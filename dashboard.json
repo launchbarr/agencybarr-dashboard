@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:50:47.831343+00:00",
+  "generated_at": "2026-12-14T12:38:58.860665+00:00",
   "date_label": "Mon 14 Dec",
   "greeting": "Morning",
   "status": {
@@ -650,8 +650,15 @@
       {
         "key": "client",
         "label": "Incidents",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "14 Dec",
+            "title": "gohighlevel.com currently down The GoHighLevel website is currently unavailable.",
+            "what": "Our team is investigating the issue and working to restore application as quickly as possible. We\u2019ll share updates here as more information becomes available. Thank you for your patience, and we apologize for the disruption.",
+            "source": "https://status.gohighlevel.com"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "new",
@@ -663,12 +670,17 @@
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "3 incident, 10 changes",
+    "summary": "4 incident, 10 changes",
     "days": [
       {
         "date": "14 Dec",
-        "kind": "changes",
+        "kind": "mixed",
         "items": [
+          {
+            "title": "gohighlevel.com currently down The GoHighLevel website is currently unavailable.",
+            "what": "Our team is investigating the issue and working to restore application as quickly as possible. We\u2019ll share updates here as more information becomes available. Thank you for your patience, and we apologize for the disruption.",
+            "source": "https://status.gohighlevel.com"
+          },
           {
             "date": "14 Dec",
             "published": "2026-12-14T10:41:53+00:00",
@@ -892,5 +904,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "f4870851bf68c3aa"
+  "content_hash": "4bb4978cd059f921"
 }
