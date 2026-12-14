@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T05:45:33.696749+00:00",
-  "date_label": "Sun 13 Dec",
-  "greeting": "Happy Sunday",
+  "generated_at": "2026-12-14T08:12:54.270387+00:00",
+  "date_label": "Mon 14 Dec",
+  "greeting": "Morning",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -608,45 +608,57 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "14 Dec",
+            "title": "Meeting Room: Auto record, transcribe, & more!",
+            "what": "Tired of hitting record at the start of every call, or changing the same settings for every booking? Meeting Room now has Settings, so you set your defaults once and every meeting follows them.",
+            "source": "https://ideas.gohighlevel.com/changelog/meeting-room-auto-record-transcribe-more"
+          },
+          {
+            "date": "14 Dec",
+            "title": "Meeting Room: Original sound for musicians and drawing controls",
+            "what": "Teaching a music lesson, running a vocal coaching call, or presenting to a group that keeps drawing on your slides? Meeting Room now has Original sound for musicians, plus a switch that controls who can draw on shared screens.",
+            "source": "https://ideas.gohighlevel.com/changelog/meeting-room-original-sound-for-musicians-and-drawing-controls"
+          },
+          {
+            "date": "14 Dec",
+            "title": "Meeting Room: Hosts can now stop any screen share",
+            "what": "Someone shared the wrong tab, or left their screen up after they finished presenting? Hosts and co-hosts can now stop any participant's screen share in Meeting Room, on desktop and on phones.",
+            "source": "https://ideas.gohighlevel.com/changelog/meeting-room-hosts-can-now-stop-any-screen-share"
+          }
+        ],
+        "count": 3
       },
       {
         "key": "client",
         "label": "Incidents",
-        "items": [
-          {
-            "date": "13 Dec",
-            "title": "Error 21408: issue with sending SMS from the US to US recipients We have identified the issue affecting calls",
-            "what": "We are continuing to monitor the situation.",
-            "source": "https://status.gohighlevel.com"
-          }
-        ],
-        "count": 1
+        "items": [],
+        "count": 0
       },
       {
         "key": "new",
         "label": "Releases",
-        "items": [
-          {
-            "date": "13 Dec",
-            "title": "Mistral and Morocco Release Open-Source AI Model That Transcribes Darija in Real Time",
-            "what": "Reported by iAfrica.com",
-            "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUJpel8yT1V1RVBfV0N5RTJ3U2JjdUQyUGN1MnZVSVMzWUtpbnJmVnJiVkNTdVRaR2k4LVBzZXlfYV9uYXBwNGIxQUNod1E4dFpMeGxUMUpaVnM1cGZKR0dtYUtORjRvQ1Z0dmxLRUtTcFVUcXd2NkpSdEJ3WWlIRV91MVFrWGhDMDNUNi02bjNiVnBsU3NjYWdTQ2lETFkySWlhYkhBdVZOUQ?oc=5"
-          }
-        ],
-        "count": 1
+        "items": [],
+        "count": 0
       }
     ]
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "4 incident, 10 changes",
+    "summary": "3 incident, 10 changes",
     "days": [
       {
         "date": "14 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "14 Dec",
+            "published": "2026-12-14T07:21:22+00:00",
+            "title": "Meeting Room: Auto record, transcribe, & more!",
+            "what": "Tired of hitting record at the start of every call, or changing the same settings for every booking? Meeting Room now has Settings, so you set your defaults once and every meeting follows them.",
+            "source": "https://ideas.gohighlevel.com/changelog/meeting-room-auto-record-transcribe-more"
+          },
           {
             "date": "14 Dec",
             "published": "2026-12-14T05:16:01+00:00",
@@ -737,13 +749,6 @@
             "title": "Multiple WhatsApp accounts in one sub-account",
             "what": "Bring your whole sales team, your support desk and your campaigns onto WhatsApp in a single sub-account.",
             "source": "https://ideas.gohighlevel.com/changelog/multiple-whatsapp-accounts-in-one-sub-account"
-          },
-          {
-            "date": "10 Dec",
-            "published": "2026-12-10T09:48:41+00:00",
-            "title": "Project Management: Smarter access, stronger privacy",
-            "what": "Overview Privacy in Project Management just got stronger. Previously, account admins could access private Spaces, Folders, and Lists even when they hadn't been explicitly added.",
-            "source": "https://ideas.gohighlevel.com/changelog/project-management-smarter-access-stronger-privacy"
           }
         ]
       },
@@ -754,17 +759,6 @@
           {
             "title": "Contacts sync delay issue",
             "what": "We are experiencing an issue with contact syncing. Contacts that are created or updated via bulk actions / workflows may take longer than usual to appear or update in SmartLists. No data is lost. Updates are queued and will be applied once.",
-            "source": "https://status.gohighlevel.com"
-          }
-        ]
-      },
-      {
-        "date": "7 Dec",
-        "kind": "incident",
-        "items": [
-          {
-            "title": "Delays in Bulk Email delivery",
-            "what": "We\u2019re aware that some bulk email actions are taking longer than usual to send. emails sent through Bulk Actions may arrive later than expected.",
             "source": "https://status.gohighlevel.com"
           }
         ]
@@ -881,5 +875,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "e20fac3302d40903"
+  "content_hash": "bb2d75d1a7b01bb9"
 }
