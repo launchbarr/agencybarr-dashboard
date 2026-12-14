@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:05:10.002369+00:00",
+  "generated_at": "2026-12-14T05:45:33.696749+00:00",
   "date_label": "Sun 13 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -614,8 +614,15 @@
       {
         "key": "client",
         "label": "Incidents",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "13 Dec",
+            "title": "Error 21408: issue with sending SMS from the US to US recipients We have identified the issue affecting calls",
+            "what": "We are continuing to monitor the situation.",
+            "source": "https://status.gohighlevel.com"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "new",
@@ -634,8 +641,39 @@
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "3 incident, 10 changes",
+    "summary": "4 incident, 10 changes",
     "days": [
+      {
+        "date": "14 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "14 Dec",
+            "published": "2026-12-14T05:16:01+00:00",
+            "title": "Meeting Room: Original sound for musicians and drawing controls",
+            "what": "Teaching a music lesson, running a vocal coaching call, or presenting to a group that keeps drawing on your slides? Meeting Room now has Original sound for musicians, plus a switch that controls who can draw on shared screens.",
+            "source": "https://ideas.gohighlevel.com/changelog/meeting-room-original-sound-for-musicians-and-drawing-controls"
+          },
+          {
+            "date": "14 Dec",
+            "published": "2026-12-14T05:02:46+00:00",
+            "title": "Meeting Room: Hosts can now stop any screen share",
+            "what": "Someone shared the wrong tab, or left their screen up after they finished presenting? Hosts and co-hosts can now stop any participant's screen share in Meeting Room, on desktop and on phones.",
+            "source": "https://ideas.gohighlevel.com/changelog/meeting-room-hosts-can-now-stop-any-screen-share"
+          }
+        ]
+      },
+      {
+        "date": "13 Dec",
+        "kind": "incident",
+        "items": [
+          {
+            "title": "Error 21408: issue with sending SMS from the US to US recipients We have identified the issue affecting calls",
+            "what": "We are continuing to monitor the situation.",
+            "source": "https://status.gohighlevel.com"
+          }
+        ]
+      },
       {
         "date": "11 Dec",
         "kind": "changes",
@@ -722,26 +760,12 @@
       },
       {
         "date": "7 Dec",
-        "kind": "mixed",
+        "kind": "incident",
         "items": [
           {
             "title": "Delays in Bulk Email delivery",
             "what": "We\u2019re aware that some bulk email actions are taking longer than usual to send. emails sent through Bulk Actions may arrive later than expected.",
             "source": "https://status.gohighlevel.com"
-          },
-          {
-            "date": "7 Dec",
-            "published": "2026-12-07T07:35:45+00:00",
-            "title": "Multi-Part Replies with Human-Like Typos in Conversation AI",
-            "what": "A Conversation AI reply used to land as one long block of text. Now your agent can send a reply as a few short messages, with a natural pause between each one, just like a person texting.",
-            "source": "https://ideas.gohighlevel.com/changelog/multi-part-replies-with-human-like-typos-in-conversation-ai"
-          },
-          {
-            "date": "7 Dec",
-            "published": "2026-12-07T06:04:00+00:00",
-            "title": "Campaign Sync in Ad Manager now supports Google Ads",
-            "what": "Ad Manager now syncs automatically in both directions with Google Ads. Connect your Google Ads account and your campaigns up to past 30 days can sync in HighLevel as per your selection.",
-            "source": "https://ideas.gohighlevel.com/changelog/campaign-sync-in-ad-manager-now-supports-google-ads"
           }
         ]
       }
@@ -857,5 +881,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "97fe08949568ed72"
+  "content_hash": "e20fac3302d40903"
 }
