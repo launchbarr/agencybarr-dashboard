@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:29:04.904880+00:00",
+  "generated_at": "2026-12-15T03:35:51.214327+00:00",
   "date_label": "Mon 14 Dec",
   "greeting": "Evening",
   "status": {
@@ -433,7 +433,7 @@
             },
             {
               "name": "Login",
-              "state": "degraded"
+              "state": "ok"
             }
           ]
         },
@@ -541,7 +541,7 @@
             },
             {
               "name": "Login",
-              "state": "degraded"
+              "state": "ok"
             }
           ]
         },
@@ -693,15 +693,9 @@
             "title": "DeepSeek launches new AI model jointly trained on Nvidia, Huawei chips",
             "what": "Reported by TradingView",
             "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOclRmTlpUOS00aHNGam1tSkk3Qm5YYzFRcU9weW51TGtscXNXQ2dmWndiNXVUTU10dmhoYkNIZ3F1dzRGZk84eFIyQTJJajAwUUIwdVBzai1qR19vclRwSFhKb25aSWNSVFBmc2Vjb004RTV4UDBMWXYxTzVWUlZUa1MxX2ExYkFjVjdzTkw2TXZqVjg0VEc5bXpzSUdBOTFtNEZqS284cXphNno0eHFJSHRCdGZ6NDZVRm5nUnVXZ05tZERBMncxYXJ1M3M?oc=5"
-          },
-          {
-            "date": "14 Dec",
-            "title": "DeepSeek releases V4.1 Flash, trained on both Nvidia and Huawei chips",
-            "what": "Reported by Fortune",
-            "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNempJNEdQUFQxTjZtaERUVWptdEl4cG9SX3lUcnVRaWlSbXVCQ0NQT08xQ1NTUDM3ZHJ2aHptbllhSEx0dVFocUNscFczNjZSQ21Odl9NUFMxRmZVdnpYaXZlcXR3WlBWMXJwWkszR0FhUlFrSE4zQjVwVUtSVjNuRUJZSGhURE9scXMwU2RRRlpWSXJnSHFoWlIxdw?oc=5"
           }
         ],
-        "count": 4
+        "count": 3
       }
     ]
   },
@@ -868,6 +862,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Apple Intelligence launches in China with iOS 27.3, powered by Alibaba's Qwen model",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNHJCU1RLeEZza0hmN0ZmNEpRNmFMRDlUTUdSVldTU1JDTE43NzRUc2hIZTY5eDRhaUd5LWppc2lkbHdnYzlkUEdtVFI2c29rNnNvdllkVXBWSUR4ZWtoVktpdW9TVXlhYTY3MmxUNlJ3SUttbnJuRURUVnNwMkphT0s3bVpyN3ZOYjRvaG1CWUtLMlR3REk3WmJJOHV1SkV5dHAw?oc=5",
+        "what": "Reported by MLQ.ai",
+        "sort": "2026-12-15T01:10:50+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "DeepSeek Unveils Major Update: Huawei Ascend-Powered Training Drives Groundbreaking Evolution of Wish-Based Programming",
         "date": "15 Dec",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzNG5VZGw3VVM1R3FVMUt4UzF5MFRJNXQtRkh2bWZVNHg1S0dnWWZkQ3k5WjRFTmEtWkVzS216MUc5YlQ5UVFpNVNRVjBmZWNKUmlv?oc=5",
@@ -897,14 +899,6 @@
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOclRmTlpUOS00aHNGam1tSkk3Qm5YYzFRcU9weW51TGtscXNXQ2dmWndiNXVUTU10dmhoYkNIZ3F1dzRGZk84eFIyQTJJajAwUUIwdVBzai1qR19vclRwSFhKb25aSWNSVFBmc2Vjb004RTV4UDBMWXYxTzVWUlZUa1MxX2ExYkFjVjdzTkw2TXZqVjg0VEc5bXpzSUdBOTFtNEZqS284cXphNno0eHFJSHRCdGZ6NDZVRm5nUnVXZ05tZERBMncxYXJ1M3M?oc=5",
         "what": "Reported by TradingView",
         "sort": "2026-12-14T15:46:11+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "DeepSeek releases V4.1 Flash, trained on both Nvidia and Huawei chips",
-        "date": "14 Dec",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNempJNEdQUFQxTjZtaERUVWptdEl4cG9SX3lUcnVRaWlSbXVCQ0NQT08xQ1NTUDM3ZHJ2aHptbllhSEx0dVFocUNscFczNjZSQ21Odl9NUFMxRmZVdnpYaXZlcXR3WlBWMXJwWkszR0FhUlFrSE4zQjVwVUtSVjNuRUJZSGhURE9scXMwU2RRRlpWSXJnSHFoWlIxdw?oc=5",
-        "what": "Reported by Fortune",
-        "sort": "2026-12-14T14:13:55+00:00"
       },
       {
         "vendor": "openai",
@@ -941,5 +935,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "199686b69665a96f"
+  "content_hash": "0b0caebc117bb1e0"
 }
