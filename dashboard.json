@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:35:46.359819+00:00",
+  "generated_at": "2026-12-15T17:22:19.025797+00:00",
   "date_label": "Tue 15 Dec",
   "greeting": "Morning",
   "status": {
@@ -584,7 +584,7 @@
       "name": "Stripe",
       "status_url": "https://status.stripe.com",
       "logo": "logos/stripe.png",
-      "state": "ok",
+      "state": "degraded",
       "self": "Stripe",
       "children": [
         {
@@ -593,7 +593,7 @@
         },
         {
           "name": "Global payments",
-          "state": "ok"
+          "state": "degraded"
         },
         {
           "name": "Revenue and finance automation",
@@ -609,7 +609,7 @@
         },
         {
           "name": "Acquirers and payment methods",
-          "state": "ok"
+          "state": "degraded"
         }
       ]
     }
@@ -922,17 +922,9 @@
         "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
         "what": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The\u2026",
         "sort": "2026-12-10T16:00:49+00:00"
-      },
-      {
-        "vendor": "google",
-        "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-        "date": "8 Dec",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-        "what": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
-        "sort": "2026-12-08T17:00:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "497c8c24231a928e"
+  "content_hash": "24ada87746c0a865"
 }
