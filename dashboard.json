@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:17:53.031345+00:00",
+  "generated_at": "2026-12-15T21:04:49.276915+00:00",
   "date_label": "Tue 15 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -584,7 +584,7 @@
       "name": "Stripe",
       "status_url": "https://status.stripe.com",
       "logo": "logos/stripe.png",
-      "state": "degraded",
+      "state": "ok",
       "self": "Stripe",
       "children": [
         {
@@ -593,7 +593,7 @@
         },
         {
           "name": "Global payments",
-          "state": "degraded"
+          "state": "ok"
         },
         {
           "name": "Revenue and finance automation",
@@ -609,7 +609,7 @@
         },
         {
           "name": "Acquirers and payment methods",
-          "state": "degraded"
+          "state": "ok"
         }
       ]
     }
@@ -624,31 +624,31 @@
             "date": "15 Dec",
             "title": "Internal Notifications: Now notify Users dynamically",
             "what": "You can now send internal notifications dynamically using a User custom field or another field or value containing a valid user ID, including values from a webhook or previous workflow step.",
-            "source": "https://ideas.gohighlevel.com/changelog/internal-notifications-now-notify-users-dynamically"
+            "source": "https://ideas.gohighlevel.com/announcements/internal-notifications-now-notify-users-dynamically"
           },
           {
             "date": "15 Dec",
             "title": "Migrate a Website from Another Host",
             "what": "You can now bring a WordPress website from another host into your WordPress sites yourself. The website stays online while it migrates, and you connect the domain only when you\u2019re ready. Check first. Switch when you\u2019re ready.",
-            "source": "https://ideas.gohighlevel.com/changelog/migrate-a-website-from-another-host"
+            "source": "https://ideas.gohighlevel.com/announcements/migrate-a-website-from-another-host"
           },
           {
             "date": "15 Dec",
             "title": "\ud83d\ude80 Managed Agents: Smarter Document Understanding with Vector Search!",
             "what": "Managed Agents can now understand entire documents, provide page-level citations, and answer questions with up to 56% fewer tokens!",
-            "source": "https://ideas.gohighlevel.com/changelog/managed-agents-smarter-document-understanding-with-vector-search"
+            "source": "https://ideas.gohighlevel.com/announcements/managed-agents-smarter-document-understanding-with-vector-search"
           },
           {
             "date": "15 Dec",
             "title": "\ud83d\ude80 Managed Agents: Enhanced Testing & Improved Agent Experience!",
             "what": "Test your Managed Agents with real data and make them live with confidence \u2014 all from one place! \ud83e\udd16 We've enhanced the Managed Agents experience to make testing, publishing, and managing agents simpler and more reliable.",
-            "source": "https://ideas.gohighlevel.com/changelog/managed-agents-enhanced-testing-improved-agent-experience"
+            "source": "https://ideas.gohighlevel.com/announcements/managed-agents-enhanced-testing-improved-agent-experience"
           },
           {
             "date": "15 Dec",
             "title": "\ud83d\ude80 Introducing Managed Agents Integration with Ask AI!",
             "what": "Build, test, publish, and run Managed Agents directly from Ask AI \u2014 all through a simple conversation!",
-            "source": "https://ideas.gohighlevel.com/changelog/introducing-managed-agents-integration-with-ask-ai"
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-managed-agents-integration-with-ask-ai"
           }
         ],
         "count": 5
@@ -735,35 +735,35 @@
             "published": "2026-12-15T18:43:06+00:00",
             "title": "Internal Notifications: Now notify Users dynamically",
             "what": "You can now send internal notifications dynamically using a User custom field or another field or value containing a valid user ID, including values from a webhook or previous workflow step.",
-            "source": "https://ideas.gohighlevel.com/changelog/internal-notifications-now-notify-users-dynamically"
+            "source": "https://ideas.gohighlevel.com/announcements/internal-notifications-now-notify-users-dynamically"
           },
           {
             "date": "15 Dec",
             "published": "2026-12-15T09:48:37+00:00",
             "title": "Migrate a Website from Another Host",
             "what": "You can now bring a WordPress website from another host into your WordPress sites yourself. The website stays online while it migrates, and you connect the domain only when you\u2019re ready. Check first. Switch when you\u2019re ready.",
-            "source": "https://ideas.gohighlevel.com/changelog/migrate-a-website-from-another-host"
+            "source": "https://ideas.gohighlevel.com/announcements/migrate-a-website-from-another-host"
           },
           {
             "date": "15 Dec",
             "published": "2026-12-15T08:06:43+00:00",
             "title": "\ud83d\ude80 Managed Agents: Smarter Document Understanding with Vector Search!",
             "what": "Managed Agents can now understand entire documents, provide page-level citations, and answer questions with up to 56% fewer tokens!",
-            "source": "https://ideas.gohighlevel.com/changelog/managed-agents-smarter-document-understanding-with-vector-search"
+            "source": "https://ideas.gohighlevel.com/announcements/managed-agents-smarter-document-understanding-with-vector-search"
           },
           {
             "date": "15 Dec",
             "published": "2026-12-15T07:56:20+00:00",
             "title": "\ud83d\ude80 Managed Agents: Enhanced Testing & Improved Agent Experience!",
             "what": "Test your Managed Agents with real data and make them live with confidence \u2014 all from one place! \ud83e\udd16 We've enhanced the Managed Agents experience to make testing, publishing, and managing agents simpler and more reliable.",
-            "source": "https://ideas.gohighlevel.com/changelog/managed-agents-enhanced-testing-improved-agent-experience"
+            "source": "https://ideas.gohighlevel.com/announcements/managed-agents-enhanced-testing-improved-agent-experience"
           },
           {
             "date": "15 Dec",
             "published": "2026-12-15T07:49:53+00:00",
             "title": "\ud83d\ude80 Introducing Managed Agents Integration with Ask AI!",
             "what": "Build, test, publish, and run Managed Agents directly from Ask AI \u2014 all through a simple conversation!",
-            "source": "https://ideas.gohighlevel.com/changelog/introducing-managed-agents-integration-with-ask-ai"
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-managed-agents-integration-with-ask-ai"
           }
         ]
       },
@@ -781,35 +781,35 @@
             "published": "2026-12-14T14:13:38+00:00",
             "title": "\u2705 Introducing Guest Confirmation for Restaurant Reservations [Founder&apos;s Plan Exclusive]",
             "what": "Know which guests are still coming before service starts! \u2705 Restaurants can now ask guests to confirm their reservation.",
-            "source": "https://ideas.gohighlevel.com/changelog/introducing-guest-confirmation-for-restaurant-reservations-founders-plan-exclusi"
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-guest-confirmation-for-restaurant-reservations-founders-plan-exclusi"
           },
           {
             "date": "14 Dec",
             "published": "2026-12-14T13:30:00+00:00",
             "title": "Company Field for Contacts: Dropdown with search",
             "what": "You could already link contacts to companies through the Companies associations on a contact. Now there is a faster way: a Company field right on the contact.",
-            "source": "https://ideas.gohighlevel.com/changelog/company-field-for-contacts-dropdown-with-search"
+            "source": "https://ideas.gohighlevel.com/announcements/company-field-for-contacts-dropdown-with-search"
           },
           {
             "date": "14 Dec",
             "published": "2026-12-14T10:41:53+00:00",
             "title": "Conversations: Now organize Trigger Links with Folders",
             "what": "You can now organize Trigger Links into folders by campaign, client or purpose. Group related links, move them in bulk, and browse folders when adding a link to an SMS or email in Conversations.",
-            "source": "https://ideas.gohighlevel.com/changelog/conversations-now-organize-trigger-links-with-folders"
+            "source": "https://ideas.gohighlevel.com/announcements/conversations-now-organize-trigger-links-with-folders"
           },
           {
             "date": "14 Dec",
             "published": "2026-12-14T07:21:22+00:00",
             "title": "Meeting Room: Auto record, transcribe, & more!",
             "what": "Tired of hitting record at the start of every call, or changing the same settings for every booking? Meeting Room now has Settings, so you set your defaults once and every meeting follows them.",
-            "source": "https://ideas.gohighlevel.com/changelog/meeting-room-auto-record-transcribe-more"
+            "source": "https://ideas.gohighlevel.com/announcements/meeting-room-auto-record-transcribe-more"
           },
           {
             "date": "14 Dec",
             "published": "2026-12-14T05:16:01+00:00",
             "title": "Meeting Room: Original sound for musicians and drawing controls",
             "what": "Teaching a music lesson, running a vocal coaching call, or presenting to a group that keeps drawing on your slides? Meeting Room now has Original sound for musicians, plus a switch that controls who can draw on shared screens.",
-            "source": "https://ideas.gohighlevel.com/changelog/meeting-room-original-sound-for-musicians-and-drawing-controls"
+            "source": "https://ideas.gohighlevel.com/announcements/meeting-room-original-sound-for-musicians-and-drawing-controls"
           }
         ]
       },
@@ -966,5 +966,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "441472e1180ec14a"
+  "content_hash": "cdc6ba9b1e498a28"
 }
