@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T05:38:28.823784+00:00",
-  "date_label": "Mon 14 Dec",
-  "greeting": "Evening",
+  "generated_at": "2026-12-15T07:48:54.238895+00:00",
+  "date_label": "Tue 15 Dec",
+  "greeting": "Morning",
   "status": {
     "state": "degraded",
     "label": "Degraded",
@@ -619,77 +619,45 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [
-          {
-            "date": "14 Dec",
-            "title": "\u2705 Introducing Guest Confirmation for Restaurant Reservations [Founder&apos;s Plan Exclusive]",
-            "what": "Know which guests are still coming before service starts! \u2705 Restaurants can now ask guests to confirm their reservation.",
-            "source": "https://ideas.gohighlevel.com/changelog/introducing-guest-confirmation-for-restaurant-reservations-founders-plan-exclusi"
-          },
-          {
-            "date": "14 Dec",
-            "title": "Link Every Contact to a Real Company with the New Company Field",
-            "what": "You could already link contacts to companies through the Companies associations on a contact. Now there is a faster way: a Company field right on the contact.",
-            "source": "https://ideas.gohighlevel.com/changelog/link-every-contact-to-a-real-company-with-the-new-company-field"
-          },
-          {
-            "date": "14 Dec",
-            "title": "Conversations: Now organize Trigger Links with Folders",
-            "what": "You can now organize Trigger Links into folders by campaign, client or purpose. Group related links, move them in bulk, and browse folders when adding a link to an SMS or email in Conversations.",
-            "source": "https://ideas.gohighlevel.com/changelog/conversations-now-organize-trigger-links-with-folders"
-          },
-          {
-            "date": "14 Dec",
-            "title": "Meeting Room: Auto record, transcribe, & more!",
-            "what": "Tired of hitting record at the start of every call, or changing the same settings for every booking? Meeting Room now has Settings, so you set your defaults once and every meeting follows them.",
-            "source": "https://ideas.gohighlevel.com/changelog/meeting-room-auto-record-transcribe-more"
-          },
-          {
-            "date": "14 Dec",
-            "title": "Meeting Room: Original sound for musicians and drawing controls",
-            "what": "Teaching a music lesson, running a vocal coaching call, or presenting to a group that keeps drawing on your slides? Meeting Room now has Original sound for musicians, plus a switch that controls who can draw on shared screens.",
-            "source": "https://ideas.gohighlevel.com/changelog/meeting-room-original-sound-for-musicians-and-drawing-controls"
-          },
-          {
-            "date": "14 Dec",
-            "title": "Meeting Room: Hosts can now stop any screen share",
-            "what": "Someone shared the wrong tab, or left their screen up after they finished presenting? Hosts and co-hosts can now stop any participant's screen share in Meeting Room, on desktop and on phones.",
-            "source": "https://ideas.gohighlevel.com/changelog/meeting-room-hosts-can-now-stop-any-screen-share"
-          }
-        ],
-        "count": 6
+        "items": [],
+        "count": 0
       },
       {
         "key": "client",
         "label": "Incidents",
-        "items": [
-          {
-            "date": "14 Dec",
-            "title": "Delays in Updating Contact Data",
-            "what": "We are investigating delays in processing contact updates. New or edited contacts, tag updates, and bulk actions may take longer than usual to reflect in Contact Search and Smart Lists. Related workflow actions may also be delayed. All.",
-            "source": "https://status.gohighlevel.com"
-          }
-        ],
-        "count": 1
+        "items": [],
+        "count": 0
       },
       {
         "key": "new",
         "label": "Releases",
         "items": [
           {
-            "date": "14 Dec",
-            "title": "DeepSeek releases V4.1-Flash-1214 with better computer use",
-            "what": "Reported by News",
-            "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQk1OaHR1SmJ2NVhremtJV0F2NVRsTlE2Y2xZMC1ocHhVNDVyUTctZFJuRWlTSF85d081N1lzNTBaQ3licnVLNkw3TmFEUkdDR0dudlM1SVRMR3l5X3ZFc1RpMEs0ZnZuTUhPdUhUMDcyeFVjRFE3YmtMQzU5djFVaV9PWHZ1WWxyZ3h4c0VmOXZHYTR4?oc=5"
+            "date": "15 Dec",
+            "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnZjX3l4RGhCUlZzbGRnU2JTdkZ0V0JFWFVuNWhwb2FQUUY5bnBSYVV1Z3BESmhXWjBZN253OGRZWUVMWElkVHBTV2dFOGxuZS1raS1VSDNtUEVPSjd6SXlfVFFVX05Ec01sbFRCSGxDWW9od3UzY0NJcWNDZUhmODZfTl9DZGZxWnRWX0kwTHE?oc=5"
           },
           {
-            "date": "14 Dec",
-            "title": "Meet the new Gemini agent, built to stay steps ahead",
-            "what": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
-            "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+            "date": "15 Dec",
+            "title": "DeepSeek Computer Use Agent Debuts: Second to Claude Opus 5.5 on OSWorld in Self-Reported Scores",
+            "what": "Reported by Self",
+            "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDZsWVpqamc3TExIZXJxbVZYU0xTaERXQUY2VzA0dHY3VEtIeEFJdXl3X1VYT25QdXNYczR3REVUQnZXSTlwSzR1bzhUTlZiUnJZdnNmcXpyYWtpTkZ6QWFiTWZTekhrZWhQcXdVMXVrWjV0YzZvQjZ2SjhwUkZyRVZ1TzA4YU9OZDliYmxPZ3FwdGhBcTJzNnZEWGNJZ2gtZ20zME5WaUVqcXlmU0pTXzVzWU1zSXVhZjJxRE5vMDkxaWlEclJoUjd0Sy01QXFhanRUdWVxOA?oc=5"
+          },
+          {
+            "date": "15 Dec",
+            "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
+            "what": "Reported by Sign",
+            "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5"
+          },
+          {
+            "date": "15 Dec",
+            "title": "China\u2019s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+            "what": "Reported by WSJ",
+            "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
           }
         ],
-        "count": 2
+        "count": 4
       }
     ]
   },
@@ -716,9 +684,9 @@
           {
             "date": "14 Dec",
             "published": "2026-12-14T13:30:00+00:00",
-            "title": "Link Every Contact to a Real Company with the New Company Field",
+            "title": "Company Field for Contacts: Dropdown with search",
             "what": "You could already link contacts to companies through the Companies associations on a contact. Now there is a faster way: a Company field right on the contact.",
-            "source": "https://ideas.gohighlevel.com/changelog/link-every-contact-to-a-real-company-with-the-new-company-field"
+            "source": "https://ideas.gohighlevel.com/changelog/company-field-for-contacts-dropdown-with-search"
           },
           {
             "date": "14 Dec",
@@ -856,35 +824,35 @@
     "items": [
       {
         "vendor": "openweights",
-        "title": "Apple Intelligence launches in China with iOS 27.3, powered by Alibaba's Qwen model",
+        "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214",
         "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNHJCU1RLeEZza0hmN0ZmNEpRNmFMRDlUTUdSVldTU1JDTE43NzRUc2hIZTY5eDRhaUd5LWppc2lkbHdnYzlkUEdtVFI2c29rNnNvdllkVXBWSUR4ZWtoVktpdW9TVXlhYTY3MmxUNlJ3SUttbnJuRURUVnNwMkphT0s3bVpyN3ZOYjRvaG1CWUtLMlR3REk3WmJJOHV1SkV5dHAw?oc=5",
-        "what": "Reported by MLQ.ai",
-        "sort": "2026-12-15T05:03:45+00:00"
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnZjX3l4RGhCUlZzbGRnU2JTdkZ0V0JFWFVuNWhwb2FQUUY5bnBSYVV1Z3BESmhXWjBZN253OGRZWUVMWElkVHBTV2dFOGxuZS1raS1VSDNtUEVPSjd6SXlfVFFVX05Ec01sbFRCSGxDWW9od3UzY0NJcWNDZUhmODZfTl9DZGZxWnRWX0kwTHE?oc=5",
+        "what": "",
+        "sort": "2026-12-15T07:24:40+00:00"
       },
       {
         "vendor": "openweights",
-        "title": "Liang Wenfeng Kept It Secret for 2 Months \u2013 DeepSeek Officially Launches V4.1-Flash-1214 AI Model",
+        "title": "DeepSeek Computer Use Agent Debuts: Second to Claude Opus 5.5 on OSWorld in Self-Reported Scores",
         "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQTU4yZF9fNDZPOEg4cjc3clR4Y2lKdkFtQWcwLUpyblNLZlZkNVBYT3I1N2R2RlJLVEl2NExrdXJtQ3NwVmZNbjV5V0c1M3E1RHE0?oc=5",
-        "what": "Reported by V4.1-Flash",
-        "sort": "2026-12-15T03:44:17+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDZsWVpqamc3TExIZXJxbVZYU0xTaERXQUY2VzA0dHY3VEtIeEFJdXl3X1VYT25QdXNYczR3REVUQnZXSTlwSzR1bzhUTlZiUnJZdnNmcXpyYWtpTkZ6QWFiTWZTekhrZWhQcXdVMXVrWjV0YzZvQjZ2SjhwUkZyRVZ1TzA4YU9OZDliYmxPZ3FwdGhBcTJzNnZEWGNJZ2gtZ20zME5WaUVqcXlmU0pTXzVzWU1zSXVhZjJxRE5vMDkxaWlEclJoUjd0Sy01QXFhanRUdWVxOA?oc=5",
+        "what": "Reported by Self",
+        "sort": "2026-12-15T07:00:09+00:00"
       },
       {
         "vendor": "openweights",
-        "title": "DeepSeek Unveils Major Update: Huawei Ascend-Powered Training Drives Groundbreaking Evolution of Wish-Based Programming",
+        "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
         "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzNG5VZGw3VVM1R3FVMUt4UzF5MFRJNXQtRkh2bWZVNHg1S0dnWWZkQ3k5WjRFTmEtWkVzS216MUc5YlQ5UVFpNVNRVjBmZWNKUmlv?oc=5",
-        "what": "Reported by Wish",
-        "sort": "2026-12-15T00:03:35+00:00"
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
+        "what": "Reported by Sign",
+        "sort": "2026-12-15T06:40:32+00:00"
       },
       {
         "vendor": "openweights",
-        "title": "DeepSeek releases V4.1-Flash-1214 with better computer use",
-        "date": "14 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQk1OaHR1SmJ2NVhremtJV0F2NVRsTlE2Y2xZMC1ocHhVNDVyUTctZFJuRWlTSF85d081N1lzNTBaQ3licnVLNkw3TmFEUkdDR0dudlM1SVRMR3l5X3ZFc1RpMEs0ZnZuTUhPdUhUMDcyeFVjRFE3YmtMQzU5djFVaV9PWHZ1WWxyZ3h4c0VmOXZHYTR4?oc=5",
-        "what": "Reported by News",
-        "sort": "2026-12-14T21:07:22+00:00"
+        "title": "China\u2019s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
+        "what": "Reported by WSJ",
+        "sort": "2026-12-15T05:49:00+00:00"
       },
       {
         "vendor": "google",
@@ -929,5 +897,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "275e476e6fff9cd6"
+  "content_hash": "9e819b3603bc79eb"
 }
