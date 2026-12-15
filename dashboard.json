@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T07:48:54.238895+00:00",
+  "generated_at": "2026-12-15T09:56:54.021483+00:00",
   "date_label": "Tue 15 Dec",
   "greeting": "Morning",
   "status": {
     "state": "degraded",
     "label": "Degraded",
-    "open_incidents": 1
+    "open_incidents": 2
   },
   "sources": [
     {
@@ -381,7 +381,7 @@
             },
             {
               "name": "Responses",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Agents",
@@ -489,7 +489,7 @@
             },
             {
               "name": "Responses",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Agents",
@@ -619,19 +619,57 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "15 Dec",
+            "title": "Migrate a Website from Another Host",
+            "what": "You can now bring a WordPress website from another host into your WordPress sites yourself. The website stays online while it migrates, and you connect the domain only when you\u2019re ready. Check first. Switch when you\u2019re ready.",
+            "source": "https://ideas.gohighlevel.com/changelog/migrate-a-website-from-another-host"
+          },
+          {
+            "date": "15 Dec",
+            "title": "\ud83d\ude80 Managed Agents: Smarter Document Understanding with Vector Search!",
+            "what": "Managed Agents can now understand entire documents, provide page-level citations, and answer questions with up to 56% fewer tokens!",
+            "source": "https://ideas.gohighlevel.com/changelog/managed-agents-smarter-document-understanding-with-vector-search"
+          },
+          {
+            "date": "15 Dec",
+            "title": "\ud83d\ude80 Managed Agents: Enhanced Testing & Improved Agent Experience!",
+            "what": "Test your Managed Agents with real data and make them live with confidence \u2014 all from one place! \ud83e\udd16 We've enhanced the Managed Agents experience to make testing, publishing, and managing agents simpler and more reliable.",
+            "source": "https://ideas.gohighlevel.com/changelog/managed-agents-enhanced-testing-improved-agent-experience"
+          },
+          {
+            "date": "15 Dec",
+            "title": "\ud83d\ude80 Introducing Managed Agents Integration with Ask AI!",
+            "what": "Build, test, publish, and run Managed Agents directly from Ask AI \u2014 all through a simple conversation!",
+            "source": "https://ideas.gohighlevel.com/changelog/introducing-managed-agents-integration-with-ask-ai"
+          }
+        ],
+        "count": 4
       },
       {
         "key": "client",
         "label": "Incidents",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "15 Dec",
+            "title": "AI Studio, Membership Login and Proposal PDF Download Issues",
+            "what": "We are aware of an issue affecting AI Studio. Membership login and image uploads were previously unavailable in Production, but this issue has now been resolved. Proposal PDF downloads are still failing. Our team is investigating the issue.",
+            "source": "https://status.gohighlevel.com"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "new",
         "label": "Releases",
         "items": [
+          {
+            "date": "15 Dec",
+            "title": "China\u2019s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+            "what": "Reported by WSJ",
+            "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
+          },
           {
             "date": "15 Dec",
             "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214",
@@ -649,12 +687,6 @@
             "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
             "what": "Reported by Sign",
             "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5"
-          },
-          {
-            "date": "15 Dec",
-            "title": "China\u2019s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
-            "what": "Reported by WSJ",
-            "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
           }
         ],
         "count": 4
@@ -663,8 +695,47 @@
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "4 incident, 10 changes",
+    "summary": "5 incident, 10 changes",
     "days": [
+      {
+        "date": "15 Dec",
+        "kind": "mixed",
+        "items": [
+          {
+            "title": "AI Studio, Membership Login and Proposal PDF Download Issues",
+            "what": "We are aware of an issue affecting AI Studio. Membership login and image uploads were previously unavailable in Production, but this issue has now been resolved. Proposal PDF downloads are still failing. Our team is investigating the issue.",
+            "source": "https://status.gohighlevel.com"
+          },
+          {
+            "date": "15 Dec",
+            "published": "2026-12-15T09:48:37+00:00",
+            "title": "Migrate a Website from Another Host",
+            "what": "You can now bring a WordPress website from another host into your WordPress sites yourself. The website stays online while it migrates, and you connect the domain only when you\u2019re ready. Check first. Switch when you\u2019re ready.",
+            "source": "https://ideas.gohighlevel.com/changelog/migrate-a-website-from-another-host"
+          },
+          {
+            "date": "15 Dec",
+            "published": "2026-12-15T08:06:43+00:00",
+            "title": "\ud83d\ude80 Managed Agents: Smarter Document Understanding with Vector Search!",
+            "what": "Managed Agents can now understand entire documents, provide page-level citations, and answer questions with up to 56% fewer tokens!",
+            "source": "https://ideas.gohighlevel.com/changelog/managed-agents-smarter-document-understanding-with-vector-search"
+          },
+          {
+            "date": "15 Dec",
+            "published": "2026-12-15T07:56:20+00:00",
+            "title": "\ud83d\ude80 Managed Agents: Enhanced Testing & Improved Agent Experience!",
+            "what": "Test your Managed Agents with real data and make them live with confidence \u2014 all from one place! \ud83e\udd16 We've enhanced the Managed Agents experience to make testing, publishing, and managing agents simpler and more reliable.",
+            "source": "https://ideas.gohighlevel.com/changelog/managed-agents-enhanced-testing-improved-agent-experience"
+          },
+          {
+            "date": "15 Dec",
+            "published": "2026-12-15T07:49:53+00:00",
+            "title": "\ud83d\ude80 Introducing Managed Agents Integration with Ask AI!",
+            "what": "Build, test, publish, and run Managed Agents directly from Ask AI \u2014 all through a simple conversation!",
+            "source": "https://ideas.gohighlevel.com/changelog/introducing-managed-agents-integration-with-ask-ai"
+          }
+        ]
+      },
       {
         "date": "14 Dec",
         "kind": "mixed",
@@ -730,47 +801,13 @@
         ]
       },
       {
-        "date": "11 Dec",
-        "kind": "changes",
-        "items": [
-          {
-            "date": "11 Dec",
-            "published": "2026-12-11T14:58:32+00:00",
-            "title": "A faster, clearer way to pick and send WhatsApp templates",
-            "what": "Choosing a WhatsApp template now works the same way everywhere you send one: Conversations, Bulk WhatsApp and Workflows.",
-            "source": "https://ideas.gohighlevel.com/changelog/a-faster-clearer-way-to-pick-and-send-whatsapp-templates"
-          },
-          {
-            "date": "11 Dec",
-            "published": "2026-12-11T13:44:52+00:00",
-            "title": "Workflow Maps: Sub-account and user access controls with easier labs enablement",
-            "what": "You can now enable Workflow Maps from Workflow settings and manage its rollout in the same place. Turn it on, choose which sub-accounts get access, and decide what each user type can do.",
-            "source": "https://ideas.gohighlevel.com/changelog/workflow-maps-sub-account-and-user-access-controls-with-easier-labs-enablement"
-          },
-          {
-            "date": "11 Dec",
-            "published": "2026-12-11T12:50:23+00:00",
-            "title": "IVR Trigger: Now route number pool calls to an IVR",
-            "what": "You can now connect number pools to your IVR workflows. Inbound calls to any number in a selected pool start the same IVR, so you can give callers a consistent phone menu across your call-tracking numbers.",
-            "source": "https://ideas.gohighlevel.com/changelog/ivr-trigger-now-route-number-pool-calls-to-an-ivr"
-          }
-        ]
-      },
-      {
         "date": "10 Dec",
-        "kind": "mixed",
+        "kind": "incident",
         "items": [
           {
             "title": "QR Codes Not Working",
             "what": "We are aware of an issue where QR code scanning is failing and returning an error. Our team is actively investigating the issue and working to identify the cause. We will provide further updates as more information becomes available.",
             "source": "https://status.gohighlevel.com"
-          },
-          {
-            "date": "10 Dec",
-            "published": "2026-12-10T16:04:40+00:00",
-            "title": "\ud83c\udf0d Restaurants Now Speaks Your Platform Language [Founder&apos;s Plan Exclusive]",
-            "what": "Run your restaurant in your own language! \ud83c\udf0d Restaurants now follows your Platform Language. Change the language in Business Profile, and Restaurants switches with the rest of HighLevel.",
-            "source": "https://ideas.gohighlevel.com/changelog/restaurants-now-speaks-your-platform-language-founders-plan-exclusive"
           }
         ]
       },
@@ -824,6 +861,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "China\u2019s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
+        "what": "Reported by WSJ",
+        "sort": "2026-12-15T08:03:00+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214",
         "date": "15 Dec",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnZjX3l4RGhCUlZzbGRnU2JTdkZ0V0JFWFVuNWhwb2FQUUY5bnBSYVV1Z3BESmhXWjBZN253OGRZWUVMWElkVHBTV2dFOGxuZS1raS1VSDNtUEVPSjd6SXlfVFFVX05Ec01sbFRCSGxDWW9od3UzY0NJcWNDZUhmODZfTl9DZGZxWnRWX0kwTHE?oc=5",
@@ -845,14 +890,6 @@
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
         "what": "Reported by Sign",
         "sort": "2026-12-15T06:40:32+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "China\u2019s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
-        "what": "Reported by WSJ",
-        "sort": "2026-12-15T05:49:00+00:00"
       },
       {
         "vendor": "google",
@@ -897,5 +934,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "9e819b3603bc79eb"
+  "content_hash": "382e159dad2910f2"
 }
