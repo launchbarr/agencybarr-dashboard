@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:35:51.214327+00:00",
+  "generated_at": "2026-12-15T05:38:28.823784+00:00",
   "date_label": "Mon 14 Dec",
   "greeting": "Evening",
   "status": {
@@ -687,15 +687,9 @@
             "title": "Meet the new Gemini agent, built to stay steps ahead",
             "what": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
             "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-          },
-          {
-            "date": "14 Dec",
-            "title": "DeepSeek launches new AI model jointly trained on Nvidia, Huawei chips",
-            "what": "Reported by TradingView",
-            "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOclRmTlpUOS00aHNGam1tSkk3Qm5YYzFRcU9weW51TGtscXNXQ2dmWndiNXVUTU10dmhoYkNIZ3F1dzRGZk84eFIyQTJJajAwUUIwdVBzai1qR19vclRwSFhKb25aSWNSVFBmc2Vjb004RTV4UDBMWXYxTzVWUlZUa1MxX2ExYkFjVjdzTkw2TXZqVjg0VEc5bXpzSUdBOTFtNEZqS284cXphNno0eHFJSHRCdGZ6NDZVRm5nUnVXZ05tZERBMncxYXJ1M3M?oc=5"
           }
         ],
-        "count": 3
+        "count": 2
       }
     ]
   },
@@ -866,7 +860,15 @@
         "date": "15 Dec",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNHJCU1RLeEZza0hmN0ZmNEpRNmFMRDlUTUdSVldTU1JDTE43NzRUc2hIZTY5eDRhaUd5LWppc2lkbHdnYzlkUEdtVFI2c29rNnNvdllkVXBWSUR4ZWtoVktpdW9TVXlhYTY3MmxUNlJ3SUttbnJuRURUVnNwMkphT0s3bVpyN3ZOYjRvaG1CWUtLMlR3REk3WmJJOHV1SkV5dHAw?oc=5",
         "what": "Reported by MLQ.ai",
-        "sort": "2026-12-15T01:10:50+00:00"
+        "sort": "2026-12-15T05:03:45+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Liang Wenfeng Kept It Secret for 2 Months \u2013 DeepSeek Officially Launches V4.1-Flash-1214 AI Model",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQTU4yZF9fNDZPOEg4cjc3clR4Y2lKdkFtQWcwLUpyblNLZlZkNVBYT3I1N2R2RlJLVEl2NExrdXJtQ3NwVmZNbjV5V0c1M3E1RHE0?oc=5",
+        "what": "Reported by V4.1-Flash",
+        "sort": "2026-12-15T03:44:17+00:00"
       },
       {
         "vendor": "openweights",
@@ -891,14 +893,6 @@
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
         "what": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
         "sort": "2026-12-14T17:00:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "DeepSeek launches new AI model jointly trained on Nvidia, Huawei chips",
-        "date": "14 Dec",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOclRmTlpUOS00aHNGam1tSkk3Qm5YYzFRcU9weW51TGtscXNXQ2dmWndiNXVUTU10dmhoYkNIZ3F1dzRGZk84eFIyQTJJajAwUUIwdVBzai1qR19vclRwSFhKb25aSWNSVFBmc2Vjb004RTV4UDBMWXYxTzVWUlZUa1MxX2ExYkFjVjdzTkw2TXZqVjg0VEc5bXpzSUdBOTFtNEZqS284cXphNno0eHFJSHRCdGZ6NDZVRm5nUnVXZ05tZERBMncxYXJ1M3M?oc=5",
-        "what": "Reported by TradingView",
-        "sort": "2026-12-14T15:46:11+00:00"
       },
       {
         "vendor": "openai",
@@ -935,5 +929,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "0b0caebc117bb1e0"
+  "content_hash": "275e476e6fff9cd6"
 }
