@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:56:54.021483+00:00",
+  "generated_at": "2026-12-15T11:36:08.060920+00:00",
   "date_label": "Tue 15 Dec",
   "greeting": "Morning",
   "status": {
@@ -666,15 +666,15 @@
         "items": [
           {
             "date": "15 Dec",
-            "title": "China\u2019s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
-            "what": "Reported by WSJ",
-            "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
+            "title": "China's DeepSeek unveils upgraded AI model trained on NVIDIA chips",
+            "what": "Reported by Inshorts",
+            "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3lUelA5empWT2pEc2QzVUVoY25TZnNtanZBcTJQWFF3N3NJMTlMQlNqLS12NEMwNXI2V3B1ZGpaTjY5RjVWa2NPRTVCMWpvcE9kaUVjZzE0c1ZzZXd5R0VxZExBR29Sb192VGlFSTFVZkZyc0JGdHVTZ2JWekhPZERaT05zMlVJSzVKeG82YVZQTW9CZDFYSWlva3ZvMXVLUi1ab24yUTFXUzV3RGc?oc=5"
           },
           {
             "date": "15 Dec",
-            "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnZjX3l4RGhCUlZzbGRnU2JTdkZ0V0JFWFVuNWhwb2FQUUY5bnBSYVV1Z3BESmhXWjBZN253OGRZWUVMWElkVHBTV2dFOGxuZS1raS1VSDNtUEVPSjd6SXlfVFFVX05Ec01sbFRCSGxDWW9od3UzY0NJcWNDZUhmODZfTl9DZGZxWnRWX0kwTHE?oc=5"
+            "title": "China\u2019s DeepSeek releases AI model upgrade trained on Nvidia, Huawei chips",
+            "what": "Reported by MSN",
+            "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdmNUVVdCRkV2bUc2RzhWMGxhdkpCeFFTeFh5bVh4N2t5RTgtRm9GOHRGRzVZZW1OcElqS3RwMU9qTUxtV053aXdBS2JUNW5yM3ROTllqR3lWRC1Xdjh4c3ZRZmdOS2VNZmFYRk5MSS1ZSThTTkNuVmFjaEUxWTJ3eXVLbG1GWkhHVFFyUlU1RDBtUG5HdTZHbXpVVy1hNkk4MHNOa0VhUXdYZmozMzlQUU5qVGFnS2tMeExGZVhCQU1PQ0U?oc=5"
           },
           {
             "date": "15 Dec",
@@ -861,19 +861,19 @@
     "items": [
       {
         "vendor": "openweights",
-        "title": "China\u2019s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+        "title": "China's DeepSeek unveils upgraded AI model trained on NVIDIA chips",
         "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
-        "what": "Reported by WSJ",
-        "sort": "2026-12-15T08:03:00+00:00"
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3lUelA5empWT2pEc2QzVUVoY25TZnNtanZBcTJQWFF3N3NJMTlMQlNqLS12NEMwNXI2V3B1ZGpaTjY5RjVWa2NPRTVCMWpvcE9kaUVjZzE0c1ZzZXd5R0VxZExBR29Sb192VGlFSTFVZkZyc0JGdHVTZ2JWekhPZERaT05zMlVJSzVKeG82YVZQTW9CZDFYSWlva3ZvMXVLUi1ab24yUTFXUzV3RGc?oc=5",
+        "what": "Reported by Inshorts",
+        "sort": "2026-12-15T10:44:41+00:00"
       },
       {
         "vendor": "openweights",
-        "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214",
+        "title": "China\u2019s DeepSeek releases AI model upgrade trained on Nvidia, Huawei chips",
         "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnZjX3l4RGhCUlZzbGRnU2JTdkZ0V0JFWFVuNWhwb2FQUUY5bnBSYVV1Z3BESmhXWjBZN253OGRZWUVMWElkVHBTV2dFOGxuZS1raS1VSDNtUEVPSjd6SXlfVFFVX05Ec01sbFRCSGxDWW9od3UzY0NJcWNDZUhmODZfTl9DZGZxWnRWX0kwTHE?oc=5",
-        "what": "",
-        "sort": "2026-12-15T07:24:40+00:00"
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdmNUVVdCRkV2bUc2RzhWMGxhdkpCeFFTeFh5bVh4N2t5RTgtRm9GOHRGRzVZZW1OcElqS3RwMU9qTUxtV053aXdBS2JUNW5yM3ROTllqR3lWRC1Xdjh4c3ZRZmdOS2VNZmFYRk5MSS1ZSThTTkNuVmFjaEUxWTJ3eXVLbG1GWkhHVFFyUlU1RDBtUG5HdTZHbXpVVy1hNkk4MHNOa0VhUXdYZmozMzlQUU5qVGFnS2tMeExGZVhCQU1PQ0U?oc=5",
+        "what": "Reported by MSN",
+        "sort": "2026-12-15T09:50:13+00:00"
       },
       {
         "vendor": "openweights",
@@ -934,5 +934,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "382e159dad2910f2"
+  "content_hash": "91228324c8c14026"
 }
