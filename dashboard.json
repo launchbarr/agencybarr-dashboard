@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T17:22:19.025797+00:00",
+  "generated_at": "2026-12-15T19:17:53.031345+00:00",
   "date_label": "Tue 15 Dec",
-  "greeting": "Morning",
+  "greeting": "Afternoon",
   "status": {
     "state": "degraded",
     "label": "Degraded",
@@ -622,6 +622,12 @@
         "items": [
           {
             "date": "15 Dec",
+            "title": "Internal Notifications: Now notify Users dynamically",
+            "what": "You can now send internal notifications dynamically using a User custom field or another field or value containing a valid user ID, including values from a webhook or previous workflow step.",
+            "source": "https://ideas.gohighlevel.com/changelog/internal-notifications-now-notify-users-dynamically"
+          },
+          {
+            "date": "15 Dec",
             "title": "Migrate a Website from Another Host",
             "what": "You can now bring a WordPress website from another host into your WordPress sites yourself. The website stays online while it migrates, and you connect the domain only when you\u2019re ready. Check first. Switch when you\u2019re ready.",
             "source": "https://ideas.gohighlevel.com/changelog/migrate-a-website-from-another-host"
@@ -645,7 +651,7 @@
             "source": "https://ideas.gohighlevel.com/changelog/introducing-managed-agents-integration-with-ask-ai"
           }
         ],
-        "count": 4
+        "count": 5
       },
       {
         "key": "client",
@@ -666,6 +672,18 @@
         "items": [
           {
             "date": "15 Dec",
+            "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+            "what": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+            "source": "https://www.anthropic.com/news/risk-report-updates"
+          },
+          {
+            "date": "15 Dec",
+            "title": "How Gemini 4 is helping scientists accelerate their research",
+            "what": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+          },
+          {
+            "date": "15 Dec",
             "title": "Apple Intelligence Launches in China With Alibaba's Qwen",
             "what": "Reported by Weekly",
             "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUm5DS2dRT0NfeGdPbk1QeGRPd2RtSWUzOEw5SUc2Z1dtdk42ZGhKZVJIUldxUEVSUUJySkNYT0ZkLXdlemdwdGtNTTRTYUZEYjRiN1pVaWExRkxUWXRPYzF1YThRZGdwbkR3Rk5Fam9QQmxCSU1yejdOTG82TGtfYkU1dE0xVUNtR0E?oc=5"
@@ -678,18 +696,24 @@
           },
           {
             "date": "15 Dec",
-            "title": "DeepSeek Computer Use Agent Debuts: Second to Claude Opus 5.5 on OSWorld in Self-Reported Scores",
-            "what": "Reported by Self",
-            "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDZsWVpqamc3TExIZXJxbVZYU0xTaERXQUY2VzA0dHY3VEtIeEFJdXl3X1VYT25QdXNYczR3REVUQnZXSTlwSzR1bzhUTlZiUnJZdnNmcXpyYWtpTkZ6QWFiTWZTekhrZWhQcXdVMXVrWjV0YzZvQjZ2SjhwUkZyRVZ1TzA4YU9OZDliYmxPZ3FwdGhBcTJzNnZEWGNJZ2gtZ20zME5WaUVqcXlmU0pTXzVzWU1zSXVhZjJxRE5vMDkxaWlEclJoUjd0Sy01QXFhanRUdWVxOA?oc=5"
+            "title": "How Meesho lets AI clear low-risk pull requests",
+            "what": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher",
+            "source": "https://openai.com/business/customer-stories/meesho-code-review-codex"
           },
           {
             "date": "15 Dec",
             "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
             "what": "Reported by Sign",
             "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5"
+          },
+          {
+            "date": "15 Dec",
+            "title": "Apple Intelligence launches in China with iOS 27.3, powered by Qwen",
+            "what": "Reported by MLQ.ai",
+            "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNHJCU1RLeEZza0hmN0ZmNEpRNmFMRDlUTUdSVldTU1JDTE43NzRUc2hIZTY5eDRhaUd5LWppc2lkbHdnYzlkUEdtVFI2c29rNnNvdllkVXBWSUR4ZWtoVktpdW9TVXlhYTY3MmxUNlJ3SUttbnJuRURUVnNwMkphT0s3bVpyN3ZOYjRvaG1CWUtLMlR3REk3WmJJOHV1SkV5dHAw?oc=5"
           }
         ],
-        "count": 4
+        "count": 7
       }
     ]
   },
@@ -705,6 +729,13 @@
             "title": "AI Studio, Membership Login and Proposal PDF Download Issues",
             "what": "We are aware of an issue affecting AI Studio. Membership login and image uploads were previously unavailable in Production, but this issue has now been resolved. Proposal PDF downloads are still failing. Our team is investigating the issue.",
             "source": "https://status.gohighlevel.com"
+          },
+          {
+            "date": "15 Dec",
+            "published": "2026-12-15T18:43:06+00:00",
+            "title": "Internal Notifications: Now notify Users dynamically",
+            "what": "You can now send internal notifications dynamically using a User custom field or another field or value containing a valid user ID, including values from a webhook or previous workflow step.",
+            "source": "https://ideas.gohighlevel.com/changelog/internal-notifications-now-notify-users-dynamically"
           },
           {
             "date": "15 Dec",
@@ -779,13 +810,6 @@
             "title": "Meeting Room: Original sound for musicians and drawing controls",
             "what": "Teaching a music lesson, running a vocal coaching call, or presenting to a group that keeps drawing on your slides? Meeting Room now has Original sound for musicians, plus a switch that controls who can draw on shared screens.",
             "source": "https://ideas.gohighlevel.com/changelog/meeting-room-original-sound-for-musicians-and-drawing-controls"
-          },
-          {
-            "date": "14 Dec",
-            "published": "2026-12-14T05:02:46+00:00",
-            "title": "Meeting Room: Hosts can now stop any screen share",
-            "what": "Someone shared the wrong tab, or left their screen up after they finished presenting? Hosts and co-hosts can now stop any participant's screen share in Meeting Room, on desktop and on phones.",
-            "source": "https://ideas.gohighlevel.com/changelog/meeting-room-hosts-can-now-stop-any-screen-share"
           }
         ]
       },
@@ -860,6 +884,22 @@
     ],
     "items": [
       {
+        "vendor": "anthropic",
+        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "date": "15 Dec",
+        "url": "https://www.anthropic.com/news/risk-report-updates",
+        "what": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+        "sort": "2026-12-15T19:04:52.121000+00:00"
+      },
+      {
+        "vendor": "google",
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "date": "15 Dec",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+        "what": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+        "sort": "2026-12-15T17:30:00+00:00"
+      },
+      {
         "vendor": "openweights",
         "title": "Apple Intelligence Launches in China With Alibaba's Qwen",
         "date": "15 Dec",
@@ -876,12 +916,12 @@
         "sort": "2026-12-15T09:50:13+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "DeepSeek Computer Use Agent Debuts: Second to Claude Opus 5.5 on OSWorld in Self-Reported Scores",
+        "vendor": "openai",
+        "title": "How Meesho lets AI clear low-risk pull requests",
         "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDZsWVpqamc3TExIZXJxbVZYU0xTaERXQUY2VzA0dHY3VEtIeEFJdXl3X1VYT25QdXNYczR3REVUQnZXSTlwSzR1bzhUTlZiUnJZdnNmcXpyYWtpTkZ6QWFiTWZTekhrZWhQcXdVMXVrWjV0YzZvQjZ2SjhwUkZyRVZ1TzA4YU9OZDliYmxPZ3FwdGhBcTJzNnZEWGNJZ2gtZ20zME5WaUVqcXlmU0pTXzVzWU1zSXVhZjJxRE5vMDkxaWlEclJoUjd0Sy01QXFhanRUdWVxOA?oc=5",
-        "what": "Reported by Self",
-        "sort": "2026-12-15T07:00:09+00:00"
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "what": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher",
+        "sort": "2026-12-15T08:00:00+00:00"
       },
       {
         "vendor": "openweights",
@@ -890,6 +930,14 @@
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
         "what": "Reported by Sign",
         "sort": "2026-12-15T06:40:32+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Apple Intelligence launches in China with iOS 27.3, powered by Qwen",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNHJCU1RLeEZza0hmN0ZmNEpRNmFMRDlUTUdSVldTU1JDTE43NzRUc2hIZTY5eDRhaUd5LWppc2lkbHdnYzlkUEdtVFI2c29rNnNvdllkVXBWSUR4ZWtoVktpdW9TVXlhYTY3MmxUNlJ3SUttbnJuRURUVnNwMkphT0s3bVpyN3ZOYjRvaG1CWUtLMlR3REk3WmJJOHV1SkV5dHAw?oc=5",
+        "what": "Reported by MLQ.ai",
+        "sort": "2026-12-15T05:03:52+00:00"
       },
       {
         "vendor": "google",
@@ -908,14 +956,6 @@
         "sort": "2026-12-11T19:00:00+00:00"
       },
       {
-        "vendor": "anthropic",
-        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-        "date": "11 Dec",
-        "url": "https://www.anthropic.com/news/risk-report-updates",
-        "what": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-        "sort": "2026-12-11T00:24:09.783000+00:00"
-      },
-      {
         "vendor": "meta",
         "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
         "date": "10 Dec",
@@ -926,5 +966,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "24ada87746c0a865"
+  "content_hash": "441472e1180ec14a"
 }
