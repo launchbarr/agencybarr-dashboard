@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:04:49.276915+00:00",
+  "generated_at": "2026-12-15T22:15:03.282187+00:00",
   "date_label": "Tue 15 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -672,6 +672,18 @@
         "items": [
           {
             "date": "15 Dec",
+            "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+            "what": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and\u2026",
+            "source": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+          },
+          {
+            "date": "15 Dec",
+            "title": "Gemini Decision 2: A frontier decision model",
+            "what": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+          },
+          {
+            "date": "15 Dec",
             "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
             "what": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
             "source": "https://www.anthropic.com/news/risk-report-updates"
@@ -702,18 +714,18 @@
           },
           {
             "date": "15 Dec",
-            "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
-            "what": "Reported by Sign",
-            "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5"
+            "title": "DeepSeek Computer Use Agent Debuts: Second to Claude Opus 5.5 on OSWorld in Self-Reported Scores",
+            "what": "Reported by Self",
+            "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDZsWVpqamc3TExIZXJxbVZYU0xTaERXQUY2VzA0dHY3VEtIeEFJdXl3X1VYT25QdXNYczR3REVUQnZXSTlwSzR1bzhUTlZiUnJZdnNmcXpyYWtpTkZ6QWFiTWZTekhrZWhQcXdVMXVrWjV0YzZvQjZ2SjhwUkZyRVZ1TzA4YU9OZDliYmxPZ3FwdGhBcTJzNnZEWGNJZ2gtZ20zME5WaUVqcXlmU0pTXzVzWU1zSXVhZjJxRE5vMDkxaWlEclJoUjd0Sy01QXFhanRUdWVxOA?oc=5"
           },
           {
             "date": "15 Dec",
-            "title": "Apple Intelligence launches in China with iOS 27.3, powered by Qwen",
-            "what": "Reported by MLQ.ai",
-            "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNHJCU1RLeEZza0hmN0ZmNEpRNmFMRDlUTUdSVldTU1JDTE43NzRUc2hIZTY5eDRhaUd5LWppc2lkbHdnYzlkUEdtVFI2c29rNnNvdllkVXBWSUR4ZWtoVktpdW9TVXlhYTY3MmxUNlJ3SUttbnJuRURUVnNwMkphT0s3bVpyN3ZOYjRvaG1CWUtLMlR3REk3WmJJOHV1SkV5dHAw?oc=5"
+            "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
+            "what": "Reported by Sign",
+            "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5"
           }
         ],
-        "count": 7
+        "count": 9
       }
     ]
   },
@@ -885,6 +897,22 @@
     "items": [
       {
         "vendor": "anthropic",
+        "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+        "date": "15 Dec",
+        "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+        "what": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and\u2026",
+        "sort": "2026-12-15T21:35:30.333000+00:00"
+      },
+      {
+        "vendor": "google",
+        "title": "Gemini Decision 2: A frontier decision model",
+        "date": "15 Dec",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "what": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long",
+        "sort": "2026-12-15T21:00:00+00:00"
+      },
+      {
+        "vendor": "anthropic",
         "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
         "date": "15 Dec",
         "url": "https://www.anthropic.com/news/risk-report-updates",
@@ -925,27 +953,19 @@
       },
       {
         "vendor": "openweights",
+        "title": "DeepSeek Computer Use Agent Debuts: Second to Claude Opus 5.5 on OSWorld in Self-Reported Scores",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDZsWVpqamc3TExIZXJxbVZYU0xTaERXQUY2VzA0dHY3VEtIeEFJdXl3X1VYT25QdXNYczR3REVUQnZXSTlwSzR1bzhUTlZiUnJZdnNmcXpyYWtpTkZ6QWFiTWZTekhrZWhQcXdVMXVrWjV0YzZvQjZ2SjhwUkZyRVZ1TzA4YU9OZDliYmxPZ3FwdGhBcTJzNnZEWGNJZ2gtZ20zME5WaUVqcXlmU0pTXzVzWU1zSXVhZjJxRE5vMDkxaWlEclJoUjd0Sy01QXFhanRUdWVxOA?oc=5",
+        "what": "Reported by Self",
+        "sort": "2026-12-15T07:00:09+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
         "date": "15 Dec",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
         "what": "Reported by Sign",
         "sort": "2026-12-15T06:40:32+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Apple Intelligence launches in China with iOS 27.3, powered by Qwen",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNHJCU1RLeEZza0hmN0ZmNEpRNmFMRDlUTUdSVldTU1JDTE43NzRUc2hIZTY5eDRhaUd5LWppc2lkbHdnYzlkUEdtVFI2c29rNnNvdllkVXBWSUR4ZWtoVktpdW9TVXlhYTY3MmxUNlJ3SUttbnJuRURUVnNwMkphT0s3bVpyN3ZOYjRvaG1CWUtLMlR3REk3WmJJOHV1SkV5dHAw?oc=5",
-        "what": "Reported by MLQ.ai",
-        "sort": "2026-12-15T05:03:52+00:00"
-      },
-      {
-        "vendor": "google",
-        "title": "Meet the new Gemini agent, built to stay steps ahead",
-        "date": "14 Dec",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-        "what": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
-        "sort": "2026-12-14T17:00:00+00:00"
       },
       {
         "vendor": "openai",
@@ -966,5 +986,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "cdc6ba9b1e498a28"
+  "content_hash": "e6962cb281056b47"
 }
