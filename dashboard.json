@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T23:16:56.537730+00:00",
+  "generated_at": "2026-12-15T01:29:04.904880+00:00",
   "date_label": "Mon 14 Dec",
   "greeting": "Evening",
   "status": {
-    "state": "ok",
-    "label": "Online",
-    "open_incidents": 0
+    "state": "degraded",
+    "label": "Degraded",
+    "open_incidents": 1
   },
   "sources": [
     {
@@ -366,12 +366,12 @@
       "name": "CoPilot",
       "status_url": "https://realwave.com",
       "logo": "logos/realwave.png",
-      "state": "ok",
+      "state": "degraded",
       "self": "Real Wave",
       "children": [
         {
           "name": "OpenAI",
-          "state": "ok",
+          "state": "degraded",
           "external": true,
           "status_url": "https://status.openai.com",
           "children": [
@@ -433,7 +433,7 @@
             },
             {
               "name": "Login",
-              "state": "ok"
+              "state": "degraded"
             }
           ]
         },
@@ -474,12 +474,12 @@
       "name": "Directory",
       "status_url": "https://localdirectory.ai",
       "logo": "logos/directory.png",
-      "state": "ok",
+      "state": "degraded",
       "self": "Local Directory AI",
       "children": [
         {
           "name": "OpenAI",
-          "state": "ok",
+          "state": "degraded",
           "external": true,
           "status_url": "https://status.openai.com",
           "children": [
@@ -541,7 +541,7 @@
             },
             {
               "name": "Login",
-              "state": "ok"
+              "state": "degraded"
             }
           ]
         },
@@ -699,15 +699,9 @@
             "title": "DeepSeek releases V4.1 Flash, trained on both Nvidia and Huawei chips",
             "what": "Reported by Fortune",
             "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNempJNEdQUFQxTjZtaERUVWptdEl4cG9SX3lUcnVRaWlSbXVCQ0NQT08xQ1NTUDM3ZHJ2aHptbllhSEx0dVFocUNscFczNjZSQ21Odl9NUFMxRmZVdnpYaXZlcXR3WlBWMXJwWkszR0FhUlFrSE4zQjVwVUtSVjNuRUJZSGhURE9scXMwU2RRRlpWSXJnSHFoWlIxdw?oc=5"
-          },
-          {
-            "date": "14 Dec",
-            "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
-            "what": "Reported by Bloomberg.com",
-            "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5"
           }
         ],
-        "count": 5
+        "count": 4
       }
     ]
   },
@@ -874,6 +868,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "DeepSeek Unveils Major Update: Huawei Ascend-Powered Training Drives Groundbreaking Evolution of Wish-Based Programming",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzNG5VZGw3VVM1R3FVMUt4UzF5MFRJNXQtRkh2bWZVNHg1S0dnWWZkQ3k5WjRFTmEtWkVzS216MUc5YlQ5UVFpNVNRVjBmZWNKUmlv?oc=5",
+        "what": "Reported by Wish",
+        "sort": "2026-12-15T00:03:35+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "DeepSeek releases V4.1-Flash-1214 with better computer use",
         "date": "14 Dec",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQk1OaHR1SmJ2NVhremtJV0F2NVRsTlE2Y2xZMC1ocHhVNDVyUTctZFJuRWlTSF85d081N1lzNTBaQ3licnVLNkw3TmFEUkdDR0dudlM1SVRMR3l5X3ZFc1RpMEs0ZnZuTUhPdUhUMDcyeFVjRFE3YmtMQzU5djFVaV9PWHZ1WWxyZ3h4c0VmOXZHYTR4?oc=5",
@@ -903,14 +905,6 @@
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNempJNEdQUFQxTjZtaERUVWptdEl4cG9SX3lUcnVRaWlSbXVCQ0NQT08xQ1NTUDM3ZHJ2aHptbllhSEx0dVFocUNscFczNjZSQ21Odl9NUFMxRmZVdnpYaXZlcXR3WlBWMXJwWkszR0FhUlFrSE4zQjVwVUtSVjNuRUJZSGhURE9scXMwU2RRRlpWSXJnSHFoWlIxdw?oc=5",
         "what": "Reported by Fortune",
         "sort": "2026-12-14T14:13:55+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
-        "date": "14 Dec",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
-        "what": "Reported by Bloomberg.com",
-        "sort": "2026-12-14T13:49:09+00:00"
       },
       {
         "vendor": "openai",
@@ -947,5 +941,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "5386e2bd7d4b4a8d"
+  "content_hash": "199686b69665a96f"
 }
