@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:40:32.221395+00:00",
+  "generated_at": "2026-12-16T03:38:52.279284+00:00",
   "date_label": "Tue 15 Dec",
   "greeting": "Evening",
   "status": {
@@ -714,15 +714,15 @@
           },
           {
             "date": "15 Dec",
-            "title": "How Meesho lets AI clear low-risk pull requests",
-            "what": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher",
-            "source": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+            "title": "Apple Launches AI in China With Alibaba's Qwen, as ByteDance's Doubao Phone Assistant Exits the Same Day, Exposing Ecosystem Challenges",
+            "what": "Reported by Challenges\u2026",
+            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tU0lwWFFqdEhYN2pub05QYTBqNzlIejFLb2Jnc1owemFFYnItX000NExkNUZiTUY3T3RGRmxHMUhrSUlrRVEyLUtGWXBZaFNsay1UVUVBMkpnbmw3LXhqcDlMeTI4TE93c2VDWjVqWXJ2NFVJclE?oc=5"
           },
           {
             "date": "15 Dec",
-            "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
-            "what": "Reported by Sign",
-            "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5"
+            "title": "How Meesho lets AI clear low-risk pull requests",
+            "what": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher",
+            "source": "https://openai.com/business/customer-stories/meesho-code-review-codex"
           }
         ],
         "count": 9
@@ -952,20 +952,20 @@
         "sort": "2026-12-15T09:50:13+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "Apple Launches AI in China With Alibaba's Qwen, as ByteDance's Doubao Phone Assistant Exits the Same Day, Exposing Ecosystem Challenges",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tU0lwWFFqdEhYN2pub05QYTBqNzlIejFLb2Jnc1owemFFYnItX000NExkNUZiTUY3T3RGRmxHMUhrSUlrRVEyLUtGWXBZaFNsay1UVUVBMkpnbmw3LXhqcDlMeTI4TE93c2VDWjVqWXJ2NFVJclE?oc=5",
+        "what": "Reported by Challenges\u2026",
+        "sort": "2026-12-15T08:55:00+00:00"
+      },
+      {
         "vendor": "openai",
         "title": "How Meesho lets AI clear low-risk pull requests",
         "date": "15 Dec",
         "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
         "what": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher",
         "sort": "2026-12-15T08:00:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
-        "what": "Reported by Sign",
-        "sort": "2026-12-15T06:40:32+00:00"
       },
       {
         "vendor": "openai",
@@ -986,5 +986,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "ea0a9b2cd9abd027"
+  "content_hash": "5ce74abaedf912bc"
 }
