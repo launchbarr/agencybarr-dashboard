@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:41:25.743770+00:00",
+  "generated_at": "2026-12-16T05:39:04.675836+00:00",
   "date_label": "Tue 15 Dec",
   "greeting": "Evening",
   "status": {
@@ -896,6 +896,22 @@
     ],
     "items": [
       {
+        "vendor": "meta",
+        "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+        "date": "16 Dec",
+        "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+        "what": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily\u2026",
+        "sort": "2026-12-16T05:24:13+00:00"
+      },
+      {
+        "vendor": "meta",
+        "title": "Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for Everyone",
+        "date": "16 Dec",
+        "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+        "what": "Muse, Meta\u2019s personal AI agent is now available in India. The post Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for\u2026",
+        "sort": "2026-12-16T05:16:27+00:00"
+      },
+      {
         "vendor": "openweights",
         "title": "DeepSeek unveils AI model trained on Nvidia and Huawei chips",
         "date": "15 Dec",
@@ -974,17 +990,9 @@
         "url": "https://openai.com/index/introducing-gpt-6-3-astra",
         "what": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
         "sort": "2026-12-11T19:00:00+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
-        "date": "10 Dec",
-        "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
-        "what": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The\u2026",
-        "sort": "2026-12-10T16:00:49+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "eaf3b2f73bcbd63d"
+  "content_hash": "e49669b4fb5f40f7"
 }
