@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T05:39:04.675836+00:00",
-  "date_label": "Tue 15 Dec",
-  "greeting": "Evening",
+  "generated_at": "2026-12-16T06:50:42.007412+00:00",
+  "date_label": "Wed 16 Dec",
+  "greeting": "Morning",
   "status": {
-    "state": "degraded",
-    "label": "Degraded",
-    "open_incidents": 1
+    "state": "ok",
+    "label": "Online",
+    "open_incidents": 0
   },
   "sources": [
     {
@@ -366,12 +366,12 @@
       "name": "CoPilot",
       "status_url": "https://realwave.com",
       "logo": "logos/realwave.png",
-      "state": "degraded",
+      "state": "ok",
       "self": "Real Wave",
       "children": [
         {
           "name": "OpenAI",
-          "state": "degraded",
+          "state": "ok",
           "external": true,
           "status_url": "https://status.openai.com",
           "children": [
@@ -474,12 +474,12 @@
       "name": "Directory",
       "status_url": "https://localdirectory.ai",
       "logo": "logos/directory.png",
-      "state": "degraded",
+      "state": "ok",
       "self": "Local Directory AI",
       "children": [
         {
           "name": "OpenAI",
-          "state": "degraded",
+          "state": "ok",
           "external": true,
           "status_url": "https://status.openai.com",
           "children": [
@@ -619,119 +619,39 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [
-          {
-            "date": "15 Dec",
-            "title": "Internal Notifications: Now notify Users dynamically",
-            "what": "You can now send internal notifications dynamically using a User custom field or another field or value containing a valid user ID, including values from a webhook or previous workflow step.",
-            "source": "https://ideas.gohighlevel.com/announcements/internal-notifications-now-notify-users-dynamically"
-          },
-          {
-            "date": "15 Dec",
-            "title": "Migrate a Website from Another Host",
-            "what": "You can now bring a WordPress website from another host into your WordPress sites yourself. The website stays online while it migrates, and you connect the domain only when you\u2019re ready. Check first. Switch when you\u2019re ready.",
-            "source": "https://ideas.gohighlevel.com/announcements/migrate-a-website-from-another-host"
-          },
-          {
-            "date": "15 Dec",
-            "title": "\ud83d\ude80 Managed Agents: Smarter Document Understanding with Vector Search!",
-            "what": "Managed Agents can now understand entire documents, provide page-level citations, and answer questions with up to 56% fewer tokens!",
-            "source": "https://ideas.gohighlevel.com/announcements/managed-agents-smarter-document-understanding-with-vector-search"
-          },
-          {
-            "date": "15 Dec",
-            "title": "\ud83d\ude80 Managed Agents: Enhanced Testing & Improved Agent Experience!",
-            "what": "Test your Managed Agents with real data and make them live with confidence \u2014 all from one place! \ud83e\udd16 We've enhanced the Managed Agents experience to make testing, publishing, and managing agents simpler and more reliable.",
-            "source": "https://ideas.gohighlevel.com/announcements/managed-agents-enhanced-testing-improved-agent-experience"
-          },
-          {
-            "date": "15 Dec",
-            "title": "\ud83d\ude80 Introducing Managed Agents Integration with Ask AI!",
-            "what": "Build, test, publish, and run Managed Agents directly from Ask AI \u2014 all through a simple conversation!",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-managed-agents-integration-with-ask-ai"
-          }
-        ],
-        "count": 5
+        "items": [],
+        "count": 0
       },
       {
         "key": "client",
         "label": "Incidents",
-        "items": [
-          {
-            "date": "15 Dec",
-            "title": "AI Studio, Membership Login and Proposal PDF Download Issues",
-            "what": "We are aware of an issue affecting AI Studio. Membership login and image uploads were previously unavailable in Production, but this issue has now been resolved. Proposal PDF downloads are still failing. Our team is investigating the issue.",
-            "source": "https://status.gohighlevel.com"
-          }
-        ],
-        "count": 1
+        "items": [],
+        "count": 0
       },
       {
         "key": "new",
         "label": "Releases",
         "items": [
           {
-            "date": "15 Dec",
-            "title": "DeepSeek unveils AI model trained on Nvidia and Huawei chips",
-            "what": "Reported by Chosunbiz",
-            "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEJNNjhrbmZoX0tKa3FfQW5BdHMwVGp2UE5jTmRZQ1R4VkpGN29XN3ZFak12ZjlfNFVwU3ItM2V2YjVZaGY2dDl6czk1VmtLOVlCNG1qc0lvMDNsSTVmd1ZpZ3VyRjE2VXEzTXFuTUlWaDVxcDR6MHc3NUhfY1c0MDhZRHhkWTlt0gGcAUFVX3lxTE4tWVBrWHFEOGhhSGg3d1hQMWRxd0M0a0ozSWJidW5KMjVyc2I2OWdpS2EtVy05Rjc0OTVsQy15eXo2dm9WQkVwc1dkZVZyejRIV2pQYm0xc1RoZ3FFeUd2bk9lanQwUWl5Z1R2ejZaWUVCSmU5U0NCVkh5UHZ3dGRsVWJPVXI1d05iM1RzUU5xRUtHenR1VjJGdWF0bQ?oc=5"
+            "date": "16 Dec",
+            "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+            "what": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily\u2026",
+            "source": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/"
           },
           {
-            "date": "15 Dec",
-            "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-            "what": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and\u2026",
-            "source": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
-          },
-          {
-            "date": "15 Dec",
-            "title": "Gemini Decision 2: A frontier decision model",
-            "what": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long",
-            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
-          },
-          {
-            "date": "15 Dec",
-            "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
-            "what": "Reported by Vercel",
-            "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmRqT0VZY3BOcXhhd3BpbUtJYnpfeXpYRkFPcG5GMzAzM2FzY3VVWU9qNnhfaXBZdlZ3Y0VSZUxmdFNCZVJnQjVJYURndzZldmx5aHFWR0tCTEpnOF9EcEZaLXRRYV9oZHA2YmQtZXktUC1Da2pfS29UdTBDckpjRzQ0MFJiTV9mZjJqVA?oc=5"
-          },
-          {
-            "date": "15 Dec",
-            "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-            "what": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-            "source": "https://www.anthropic.com/news/risk-report-updates"
-          },
-          {
-            "date": "15 Dec",
-            "title": "How Gemini 4 is helping scientists accelerate their research",
-            "what": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-            "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-          },
-          {
-            "date": "15 Dec",
-            "title": "Apple Intelligence Launches in China With Alibaba's Qwen",
-            "what": "Reported by Weekly",
-            "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUm5DS2dRT0NfeGdPbk1QeGRPd2RtSWUzOEw5SUc2Z1dtdk42ZGhKZVJIUldxUEVSUUJySkNYT0ZkLXdlemdwdGtNTTRTYUZEYjRiN1pVaWExRkxUWXRPYzF1YThRZGdwbkR3Rk5Fam9QQmxCSU1yejdOTG82TGtfYkU1dE0xVUNtR0E?oc=5"
-          },
-          {
-            "date": "15 Dec",
-            "title": "China\u2019s DeepSeek releases AI model upgrade trained on Nvidia, Huawei chips",
-            "what": "Reported by MSN",
-            "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdmNUVVdCRkV2bUc2RzhWMGxhdkpCeFFTeFh5bVh4N2t5RTgtRm9GOHRGRzVZZW1OcElqS3RwMU9qTUxtV053aXdBS2JUNW5yM3ROTllqR3lWRC1Xdjh4c3ZRZmdOS2VNZmFYRk5MSS1ZSThTTkNuVmFjaEUxWTJ3eXVLbG1GWkhHVFFyUlU1RDBtUG5HdTZHbXpVVy1hNkk4MHNOa0VhUXdYZmozMzlQUU5qVGFnS2tMeExGZVhCQU1PQ0U?oc=5"
-          },
-          {
-            "date": "15 Dec",
-            "title": "How Meesho lets AI clear low-risk pull requests",
-            "what": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher",
-            "source": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+            "date": "16 Dec",
+            "title": "Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for Everyone",
+            "what": "Muse, Meta\u2019s personal AI agent is now available in India. The post Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for\u2026",
+            "source": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
           }
         ],
-        "count": 9
+        "count": 2
       }
     ]
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "5 incident, 10 changes",
+    "summary": "4 incident, 10 changes",
     "days": [
       {
         "date": "15 Dec",
@@ -843,17 +763,6 @@
           {
             "title": "QR Codes Not Working",
             "what": "We are aware of an issue where QR code scanning is failing and returning an error. Our team is actively investigating the issue and working to identify the cause. We will provide further updates as more information becomes available.",
-            "source": "https://status.gohighlevel.com"
-          }
-        ]
-      },
-      {
-        "date": "9 Dec",
-        "kind": "incident",
-        "items": [
-          {
-            "title": "Contacts sync delay issue",
-            "what": "We are experiencing an issue with contact syncing. Contacts that are created or updated via bulk actions / workflows may take longer than usual to appear or update in SmartLists. No data is lost. Updates are queued and will be applied once.",
             "source": "https://status.gohighlevel.com"
           }
         ]
@@ -994,5 +903,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "e49669b4fb5f40f7"
+  "content_hash": "531b4095e5cb6af6"
 }
