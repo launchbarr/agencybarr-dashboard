@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:34:49.093837+00:00",
+  "generated_at": "2026-12-16T20:37:21.860350+00:00",
   "date_label": "Wed 16 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -677,6 +677,12 @@
         "items": [
           {
             "date": "16 Dec",
+            "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+            "what": "Today, we\u2019re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+          },
+          {
+            "date": "16 Dec",
             "title": "Advancing frontier cyber defense with Gemini Titanium",
             "what": "Gemini Titanium is our frontier cybersecurity model with state-of-the",
             "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
@@ -700,7 +706,7 @@
             "source": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
           }
         ],
-        "count": 4
+        "count": 5
       }
     ]
   },
@@ -867,6 +873,14 @@
     "items": [
       {
         "vendor": "google",
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "date": "16 Dec",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "what": "Today, we\u2019re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real",
+        "sort": "2026-12-16T20:00:00+00:00"
+      },
+      {
+        "vendor": "google",
         "title": "Advancing frontier cyber defense with Gemini Titanium",
         "date": "16 Dec",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -896,14 +910,6 @@
         "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
         "what": "Muse, Meta\u2019s personal AI agent is now available in India. The post Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for\u2026",
         "sort": "2026-12-16T05:16:27+00:00"
-      },
-      {
-        "vendor": "google",
-        "title": "Gemini Decision 2: A frontier decision model",
-        "date": "15 Dec",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-        "what": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long",
-        "sort": "2026-12-15T21:00:00+00:00"
       },
       {
         "vendor": "anthropic",
@@ -964,5 +970,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "ba607396bc27e77d"
+  "content_hash": "1d877c2fe6affa78"
 }
