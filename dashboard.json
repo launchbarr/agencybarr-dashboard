@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:52:46.762802+00:00",
+  "generated_at": "2026-12-16T09:48:30.148213+00:00",
   "date_label": "Wed 16 Dec",
   "greeting": "Morning",
   "status": {
@@ -619,8 +619,15 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "16 Dec",
+            "title": "\ud83d\udeab Block Whole Calendars, Add a Note, and Use Blocked Slots in Field Services",
+            "what": "Overview Blocked slots are now more flexible and are also now available in Field Services.",
+            "source": "https://ideas.gohighlevel.com/announcements/block-whole-calendars-add-a-note-and-use-blocked-slots-in-field-services"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "client",
@@ -653,6 +660,19 @@
     "window": "Last 7 days",
     "summary": "4 incident, 10 changes",
     "days": [
+      {
+        "date": "16 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "16 Dec",
+            "published": "2026-12-16T08:58:46+00:00",
+            "title": "\ud83d\udeab Block Whole Calendars, Add a Note, and Use Blocked Slots in Field Services",
+            "what": "Overview Blocked slots are now more flexible and are also now available in Field Services.",
+            "source": "https://ideas.gohighlevel.com/announcements/block-whole-calendars-add-a-note-and-use-blocked-slots-in-field-services"
+          }
+        ]
+      },
       {
         "date": "15 Dec",
         "kind": "mixed",
@@ -735,13 +755,6 @@
             "title": "Meeting Room: Auto record, transcribe, & more!",
             "what": "Tired of hitting record at the start of every call, or changing the same settings for every booking? Meeting Room now has Settings, so you set your defaults once and every meeting follows them.",
             "source": "https://ideas.gohighlevel.com/announcements/meeting-room-auto-record-transcribe-more"
-          },
-          {
-            "date": "14 Dec",
-            "published": "2026-12-14T05:16:01+00:00",
-            "title": "Meeting Room: Original sound for musicians and drawing controls",
-            "what": "Teaching a music lesson, running a vocal coaching call, or presenting to a group that keeps drawing on your slides? Meeting Room now has Original sound for musicians, plus a switch that controls who can draw on shared screens.",
-            "source": "https://ideas.gohighlevel.com/announcements/meeting-room-original-sound-for-musicians-and-drawing-controls"
           }
         ]
       },
@@ -821,14 +834,6 @@
         "sort": "2026-12-16T05:16:27+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "DeepSeek unveils AI model trained on Nvidia and Huawei chips",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEJNNjhrbmZoX0tKa3FfQW5BdHMwVGp2UE5jTmRZQ1R4VkpGN29XN3ZFak12ZjlfNFVwU3ItM2V2YjVZaGY2dDl6czk1VmtLOVlCNG1qc0lvMDNsSTVmd1ZpZ3VyRjE2VXEzTXFuTUlWaDVxcDR6MHc3NUhfY1c0MDhZRHhkWTlt0gGcAUFVX3lxTE4tWVBrWHFEOGhhSGg3d1hQMWRxd0M0a0ozSWJidW5KMjVyc2I2OWdpS2EtVy05Rjc0OTVsQy15eXo2dm9WQkVwc1dkZVZyejRIV2pQYm0xc1RoZ3FFeUd2bk9lanQwUWl5Z1R2ejZaWUVCSmU5U0NCVkh5UHZ3dGRsVWJPVXI1d05iM1RzUU5xRUtHenR1VjJGdWF0bQ?oc=5",
-        "what": "Reported by Chosunbiz",
-        "sort": "2026-12-15T22:44:00+00:00"
-      },
-      {
         "vendor": "anthropic",
         "title": "Policy principles for embedding independent evaluators in frontier AI companies",
         "date": "15 Dec",
@@ -885,6 +890,14 @@
         "sort": "2026-12-15T09:50:13+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "Apple Launches AI in China With Alibaba's Qwen, as ByteDance's Doubao Phone Assistant Exits the Same Day, Exposing Ecosystem Challenges",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tU0lwWFFqdEhYN2pub05QYTBqNzlIejFLb2Jnc1owemFFYnItX000NExkNUZiTUY3T3RGRmxHMUhrSUlrRVEyLUtGWXBZaFNsay1UVUVBMkpnbmw3LXhqcDlMeTI4TE93c2VDWjVqWXJ2NFVJclE?oc=5",
+        "what": "Reported by Challenges\u2026",
+        "sort": "2026-12-15T08:55:00+00:00"
+      },
+      {
         "vendor": "openai",
         "title": "How Meesho lets AI clear low-risk pull requests",
         "date": "15 Dec",
@@ -903,5 +916,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "531b4095e5cb6af6"
+  "content_hash": "328534741a11b94a"
 }
