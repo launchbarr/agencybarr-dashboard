@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:48:30.148213+00:00",
+  "generated_at": "2026-12-16T11:41:34.824776+00:00",
   "date_label": "Wed 16 Dec",
   "greeting": "Morning",
   "status": {
@@ -641,6 +641,12 @@
         "items": [
           {
             "date": "16 Dec",
+            "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+            "what": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and\u2026",
+            "source": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+          },
+          {
+            "date": "16 Dec",
             "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
             "what": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily\u2026",
             "source": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/"
@@ -652,7 +658,7 @@
             "source": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
           }
         ],
-        "count": 2
+        "count": 3
       }
     ]
   },
@@ -818,6 +824,14 @@
     ],
     "items": [
       {
+        "vendor": "anthropic",
+        "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+        "date": "16 Dec",
+        "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+        "what": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and\u2026",
+        "sort": "2026-12-16T10:59:36.752000+00:00"
+      },
+      {
         "vendor": "meta",
         "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
         "date": "16 Dec",
@@ -832,14 +846,6 @@
         "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
         "what": "Muse, Meta\u2019s personal AI agent is now available in India. The post Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for\u2026",
         "sort": "2026-12-16T05:16:27+00:00"
-      },
-      {
-        "vendor": "anthropic",
-        "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-        "date": "15 Dec",
-        "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-        "what": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and\u2026",
-        "sort": "2026-12-15T21:35:30.333000+00:00"
       },
       {
         "vendor": "google",
@@ -916,5 +922,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "328534741a11b94a"
+  "content_hash": "b0ac8ae0f0ed0092"
 }
