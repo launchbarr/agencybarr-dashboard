@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:52:31.396436+00:00",
+  "generated_at": "2026-12-16T15:38:09.855789+00:00",
   "date_label": "Wed 16 Dec",
   "greeting": "Morning",
   "status": {
@@ -653,6 +653,12 @@
         "items": [
           {
             "date": "16 Dec",
+            "title": "China\u2019s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+            "what": "Reported by WSJ",
+            "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
+          },
+          {
+            "date": "16 Dec",
             "title": "Policy principles for embedding independent evaluators in frontier AI companies",
             "what": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and\u2026",
             "source": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
@@ -670,7 +676,7 @@
             "source": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
           }
         ],
-        "count": 3
+        "count": 4
       }
     ]
   },
@@ -836,6 +842,14 @@
     ],
     "items": [
       {
+        "vendor": "openweights",
+        "title": "China\u2019s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+        "date": "16 Dec",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
+        "what": "Reported by WSJ",
+        "sort": "2026-12-16T15:26:04+00:00"
+      },
+      {
         "vendor": "anthropic",
         "title": "Policy principles for embedding independent evaluators in frontier AI companies",
         "date": "16 Dec",
@@ -901,14 +915,6 @@
       },
       {
         "vendor": "openweights",
-        "title": "China\u2019s DeepSeek releases AI model upgrade trained on Nvidia, Huawei chips",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdmNUVVdCRkV2bUc2RzhWMGxhdkpCeFFTeFh5bVh4N2t5RTgtRm9GOHRGRzVZZW1OcElqS3RwMU9qTUxtV053aXdBS2JUNW5yM3ROTllqR3lWRC1Xdjh4c3ZRZmdOS2VNZmFYRk5MSS1ZSThTTkNuVmFjaEUxWTJ3eXVLbG1GWkhHVFFyUlU1RDBtUG5HdTZHbXpVVy1hNkk4MHNOa0VhUXdYZmozMzlQUU5qVGFnS2tMeExGZVhCQU1PQ0U?oc=5",
-        "what": "Reported by MSN",
-        "sort": "2026-12-15T09:50:13+00:00"
-      },
-      {
-        "vendor": "openweights",
         "title": "Apple Launches AI in China With Alibaba's Qwen, as ByteDance's Doubao Phone Assistant Exits the Same Day, Exposing Ecosystem Challenges",
         "date": "15 Dec",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tU0lwWFFqdEhYN2pub05QYTBqNzlIejFLb2Jnc1owemFFYnItX000NExkNUZiTUY3T3RGRmxHMUhrSUlrRVEyLUtGWXBZaFNsay1UVUVBMkpnbmw3LXhqcDlMeTI4TE93c2VDWjVqWXJ2NFVJclE?oc=5",
@@ -934,5 +940,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "68afb2c2deb9714b"
+  "content_hash": "a7bc90f3e49af997"
 }
