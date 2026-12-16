@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:34:48.784026+00:00",
+  "generated_at": "2026-12-16T17:30:07.760239+00:00",
   "date_label": "Wed 16 Dec",
   "greeting": "Morning",
   "status": {
@@ -622,6 +622,12 @@
         "items": [
           {
             "date": "16 Dec",
+            "title": "Improved: Clearer guidance for email reply subjects",
+            "what": "When replying to an email in Conversations, the Subject field could look editable even though it was already read-only. It now clearly shows that the subject is locked, so you know why it cannot be changed.",
+            "source": "https://ideas.gohighlevel.com/announcements/improved-clearer-guidance-for-email-reply-subjects"
+          },
+          {
+            "date": "16 Dec",
             "title": "AI Studio Security Update",
             "what": "All new and existing AI Studio projects are now protected against CVE-2026-140097 (Vite dev server remote code execution and arbitrary file read).",
             "source": "https://ideas.gohighlevel.com/announcements/ai-studio-security-update"
@@ -639,7 +645,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/block-whole-calendars-add-a-note-and-use-blocked-slots-in-field-services"
           }
         ],
-        "count": 3
+        "count": 4
       },
       {
         "key": "client",
@@ -688,6 +694,13 @@
         "date": "16 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "16 Dec",
+            "published": "2026-12-16T17:23:30+00:00",
+            "title": "Improved: Clearer guidance for email reply subjects",
+            "what": "When replying to an email in Conversations, the Subject field could look editable even though it was already read-only. It now clearly shows that the subject is locked, so you know why it cannot be changed.",
+            "source": "https://ideas.gohighlevel.com/announcements/improved-clearer-guidance-for-email-reply-subjects"
+          },
           {
             "date": "16 Dec",
             "published": "2026-12-16T13:36:41+00:00",
@@ -772,13 +785,6 @@
             "title": "\u2705 Introducing Guest Confirmation for Restaurant Reservations [Founder&apos;s Plan Exclusive]",
             "what": "Know which guests are still coming before service starts! \u2705 Restaurants can now ask guests to confirm their reservation.",
             "source": "https://ideas.gohighlevel.com/announcements/introducing-guest-confirmation-for-restaurant-reservations-founders-plan-exclusi"
-          },
-          {
-            "date": "14 Dec",
-            "published": "2026-12-14T13:30:00+00:00",
-            "title": "Company Field for Contacts: Dropdown with search",
-            "what": "You could already link contacts to companies through the Companies associations on a contact. Now there is a faster way: a Company field right on the contact.",
-            "source": "https://ideas.gohighlevel.com/announcements/company-field-for-contacts-dropdown-with-search"
           }
         ]
       },
@@ -940,5 +946,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "d6c35e6773048761"
+  "content_hash": "6dad881d90a5154d"
 }
