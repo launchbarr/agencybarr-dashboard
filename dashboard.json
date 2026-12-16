@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:41:34.824776+00:00",
+  "generated_at": "2026-12-16T12:47:47.781867+00:00",
   "date_label": "Wed 16 Dec",
   "greeting": "Morning",
   "status": {
@@ -622,12 +622,18 @@
         "items": [
           {
             "date": "16 Dec",
+            "title": "\ud83c\udff7\ufe0f Add a &quot;Powered by&quot; Link to Restaurant Websites [Founder&apos;s Plan Exclusive]",
+            "what": "Put your agency's name on every restaurant website you build! \ud83c\udff7\ufe0f Agencies can now add a small \"Powered by\" link to the footer of a restaurant website.",
+            "source": "https://ideas.gohighlevel.com/announcements/add-a-powered-by-link-to-restaurant-websites-founders-plan-exclusive"
+          },
+          {
+            "date": "16 Dec",
             "title": "\ud83d\udeab Block Whole Calendars, Add a Note, and Use Blocked Slots in Field Services",
             "what": "Overview Blocked slots are now more flexible and are also now available in Field Services.",
             "source": "https://ideas.gohighlevel.com/announcements/block-whole-calendars-add-a-note-and-use-blocked-slots-in-field-services"
           }
         ],
-        "count": 1
+        "count": 2
       },
       {
         "key": "client",
@@ -670,6 +676,13 @@
         "date": "16 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "16 Dec",
+            "published": "2026-12-16T12:47:23+00:00",
+            "title": "\ud83c\udff7\ufe0f Add a &quot;Powered by&quot; Link to Restaurant Websites [Founder&apos;s Plan Exclusive]",
+            "what": "Put your agency's name on every restaurant website you build! \ud83c\udff7\ufe0f Agencies can now add a small \"Powered by\" link to the footer of a restaurant website.",
+            "source": "https://ideas.gohighlevel.com/announcements/add-a-powered-by-link-to-restaurant-websites-founders-plan-exclusive"
+          },
           {
             "date": "16 Dec",
             "published": "2026-12-16T08:58:46+00:00",
@@ -754,13 +767,6 @@
             "title": "Conversations: Now organize Trigger Links with Folders",
             "what": "You can now organize Trigger Links into folders by campaign, client or purpose. Group related links, move them in bulk, and browse folders when adding a link to an SMS or email in Conversations.",
             "source": "https://ideas.gohighlevel.com/announcements/conversations-now-organize-trigger-links-with-folders"
-          },
-          {
-            "date": "14 Dec",
-            "published": "2026-12-14T07:21:22+00:00",
-            "title": "Meeting Room: Auto record, transcribe, & more!",
-            "what": "Tired of hitting record at the start of every call, or changing the same settings for every booking? Meeting Room now has Settings, so you set your defaults once and every meeting follows them.",
-            "source": "https://ideas.gohighlevel.com/announcements/meeting-room-auto-record-transcribe-more"
           }
         ]
       },
@@ -922,5 +928,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "b0ac8ae0f0ed0092"
+  "content_hash": "d26b42b77ed3baf1"
 }
