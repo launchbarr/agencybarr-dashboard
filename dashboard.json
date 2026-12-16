@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T22:31:31.526729+00:00",
+  "generated_at": "2026-12-16T23:29:02.637287+00:00",
   "date_label": "Wed 16 Dec",
-  "greeting": "Afternoon",
+  "greeting": "Evening",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -934,6 +934,22 @@
         "sort": "2026-12-15T19:04:52.121000+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "Apple Intelligence Launches in China With Alibaba's Qwen",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUm5DS2dRT0NfeGdPbk1QeGRPd2RtSWUzOEw5SUc2Z1dtdk42ZGhKZVJIUldxUEVSUUJySkNYT0ZkLXdlemdwdGtNTTRTYUZEYjRiN1pVaWExRkxUWXRPYzF1YThRZGdwbkR3Rk5Fam9QQmxCSU1yejdOTG82TGtfYkU1dE0xVUNtR0E?oc=5",
+        "what": "Reported by Weekly",
+        "sort": "2026-12-15T10:59:29+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Apple Launches AI in China With Alibaba's Qwen, as ByteDance's Doubao Phone Assistant Exits the Same Day, Exposing Ecosystem Challenges",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tU0lwWFFqdEhYN2pub05QYTBqNzlIejFLb2Jnc1owemFFYnItX000NExkNUZiTUY3T3RGRmxHMUhrSUlrRVEyLUtGWXBZaFNsay1UVUVBMkpnbmw3LXhqcDlMeTI4TE93c2VDWjVqWXJ2NFVJclE?oc=5",
+        "what": "Reported by Challenges\u2026",
+        "sort": "2026-12-15T08:55:00+00:00"
+      },
+      {
         "vendor": "openai",
         "title": "How Meesho lets AI clear low-risk pull requests",
         "date": "15 Dec",
@@ -943,27 +959,11 @@
       },
       {
         "vendor": "openweights",
-        "title": "DeepSeek launches new AI model jointly trained on Nvidia, Huawei chips",
-        "date": "14 Dec",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOclRmTlpUOS00aHNGam1tSkk3Qm5YYzFRcU9weW51TGtscXNXQ2dmWndiNXVUTU10dmhoYkNIZ3F1dzRGZk84eFIyQTJJajAwUUIwdVBzai1qR19vclRwSFhKb25aSWNSVFBmc2Vjb004RTV4UDBMWXYxTzVWUlZUa1MxX2ExYkFjVjdzTkw2TXZqVjg0VEc5bXpzSUdBOTFtNEZqS284cXphNno0eHFJSHRCdGZ6NDZVRm5nUnVXZ05tZERBMncxYXJ1M3M?oc=5",
-        "what": "Reported by TradingView",
-        "sort": "2026-12-14T15:46:11+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
-        "date": "14 Dec",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
-        "what": "Reported by Bloomberg.com",
-        "sort": "2026-12-14T13:49:09+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "DeepSeek V5 Release Date: What We Know, and Why V4.1 Pro Comes First",
-        "date": "14 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MZDQ0aF91RzQ2OV8zOWlpcWt5QzItZXgxeGpRTk8wWGZNZmRJX29DUE5nT0VaNEI5cXFkM2ZfSHcyNElHNEhB?oc=5",
-        "what": "Reported by AI",
-        "sort": "2026-12-14T08:00:00+00:00"
+        "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
+        "what": "Reported by Sign",
+        "sort": "2026-12-15T06:40:32+00:00"
       },
       {
         "vendor": "openai",
@@ -976,5 +976,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "f37a22b3505c899a"
+  "content_hash": "ff7cea5c60665d77"
 }
