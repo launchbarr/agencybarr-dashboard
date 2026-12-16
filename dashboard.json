@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T17:30:07.760239+00:00",
+  "generated_at": "2026-12-16T19:34:49.093837+00:00",
   "date_label": "Wed 16 Dec",
-  "greeting": "Morning",
+  "greeting": "Afternoon",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -622,6 +622,24 @@
         "items": [
           {
             "date": "16 Dec",
+            "title": "\ud83d\udcdd Guests Can Now Add Order Notes at Checkout [Founder&apos;s Plan Exclusive]",
+            "what": "Let guests tell you exactly what they need, right at checkout! \ud83d\udcdd Your restaurant website's checkout now has an Additional notes box.",
+            "source": "https://ideas.gohighlevel.com/announcements/guests-can-now-add-order-notes-at-checkout-founders-plan-exclusive"
+          },
+          {
+            "date": "16 Dec",
+            "title": "Video Testimonials Auto Stitching \u2728",
+            "what": "We\u2019re making video testimonials easier to consume and repurpose with automatic video stitching and downloadable transcripts. \u2728 What\u2019s New?",
+            "source": "https://ideas.gohighlevel.com/announcements/video-testimonials-auto-stitching"
+          },
+          {
+            "date": "16 Dec",
+            "title": "Reputation \u2013 Public API for Reviews and Review Sources (v3) \u2728",
+            "what": "Overview: We\u2019re excited to introduce Public APIs for Reputation Management, enabling agencies and developers to access reviews and connected review sources directly through Marketplace apps and Private Integrations.",
+            "source": "https://ideas.gohighlevel.com/announcements/reputation-public-api-for-reviews-and-review-sources-v3"
+          },
+          {
+            "date": "16 Dec",
             "title": "Improved: Clearer guidance for email reply subjects",
             "what": "When replying to an email in Conversations, the Subject field could look editable even though it was already read-only. It now clearly shows that the subject is locked, so you know why it cannot be changed.",
             "source": "https://ideas.gohighlevel.com/announcements/improved-clearer-guidance-for-email-reply-subjects"
@@ -645,7 +663,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/block-whole-calendars-add-a-note-and-use-blocked-slots-in-field-services"
           }
         ],
-        "count": 4
+        "count": 7
       },
       {
         "key": "client",
@@ -694,6 +712,27 @@
         "date": "16 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "16 Dec",
+            "published": "2026-12-16T18:54:13+00:00",
+            "title": "\ud83d\udcdd Guests Can Now Add Order Notes at Checkout [Founder&apos;s Plan Exclusive]",
+            "what": "Let guests tell you exactly what they need, right at checkout! \ud83d\udcdd Your restaurant website's checkout now has an Additional notes box.",
+            "source": "https://ideas.gohighlevel.com/announcements/guests-can-now-add-order-notes-at-checkout-founders-plan-exclusive"
+          },
+          {
+            "date": "16 Dec",
+            "published": "2026-12-16T18:52:48+00:00",
+            "title": "Video Testimonials Auto Stitching \u2728",
+            "what": "We\u2019re making video testimonials easier to consume and repurpose with automatic video stitching and downloadable transcripts. \u2728 What\u2019s New?",
+            "source": "https://ideas.gohighlevel.com/announcements/video-testimonials-auto-stitching"
+          },
+          {
+            "date": "16 Dec",
+            "published": "2026-12-16T18:47:07+00:00",
+            "title": "Reputation \u2013 Public API for Reviews and Review Sources (v3) \u2728",
+            "what": "Overview: We\u2019re excited to introduce Public APIs for Reputation Management, enabling agencies and developers to access reviews and connected review sources directly through Marketplace apps and Private Integrations.",
+            "source": "https://ideas.gohighlevel.com/announcements/reputation-public-api-for-reviews-and-review-sources-v3"
+          },
           {
             "date": "16 Dec",
             "published": "2026-12-16T17:23:30+00:00",
@@ -753,38 +792,17 @@
             "title": "\ud83d\ude80 Managed Agents: Smarter Document Understanding with Vector Search!",
             "what": "Managed Agents can now understand entire documents, provide page-level citations, and answer questions with up to 56% fewer tokens!",
             "source": "https://ideas.gohighlevel.com/announcements/managed-agents-smarter-document-understanding-with-vector-search"
-          },
-          {
-            "date": "15 Dec",
-            "published": "2026-12-15T07:56:20+00:00",
-            "title": "\ud83d\ude80 Managed Agents: Enhanced Testing & Improved Agent Experience!",
-            "what": "Test your Managed Agents with real data and make them live with confidence \u2014 all from one place! \ud83e\udd16 We've enhanced the Managed Agents experience to make testing, publishing, and managing agents simpler and more reliable.",
-            "source": "https://ideas.gohighlevel.com/announcements/managed-agents-enhanced-testing-improved-agent-experience"
-          },
-          {
-            "date": "15 Dec",
-            "published": "2026-12-15T07:49:53+00:00",
-            "title": "\ud83d\ude80 Introducing Managed Agents Integration with Ask AI!",
-            "what": "Build, test, publish, and run Managed Agents directly from Ask AI \u2014 all through a simple conversation!",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-managed-agents-integration-with-ask-ai"
           }
         ]
       },
       {
         "date": "14 Dec",
-        "kind": "mixed",
+        "kind": "incident",
         "items": [
           {
             "title": "Delays in Updating Contact Data",
             "what": "We are investigating delays in processing contact updates. New or edited contacts, tag updates, and bulk actions may take longer than usual to reflect in Contact Search and Smart Lists. Related workflow actions may also be delayed. All.",
             "source": "https://status.gohighlevel.com"
-          },
-          {
-            "date": "14 Dec",
-            "published": "2026-12-14T14:13:38+00:00",
-            "title": "\u2705 Introducing Guest Confirmation for Restaurant Reservations [Founder&apos;s Plan Exclusive]",
-            "what": "Know which guests are still coming before service starts! \u2705 Restaurants can now ask guests to confirm their reservation.",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-guest-confirmation-for-restaurant-reservations-founders-plan-exclusi"
           }
         ]
       },
@@ -946,5 +964,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "6dad881d90a5154d"
+  "content_hash": "ba607396bc27e77d"
 }
