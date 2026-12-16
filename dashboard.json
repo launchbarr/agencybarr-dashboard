@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T22:15:03.282187+00:00",
+  "generated_at": "2026-12-16T00:11:47.862667+00:00",
   "date_label": "Tue 15 Dec",
-  "greeting": "Afternoon",
+  "greeting": "Evening",
   "status": {
     "state": "degraded",
     "label": "Degraded",
@@ -672,6 +672,12 @@
         "items": [
           {
             "date": "15 Dec",
+            "title": "DeepSeek unveils AI model trained on Nvidia and Huawei chips",
+            "what": "Reported by Chosunbiz",
+            "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEJNNjhrbmZoX0tKa3FfQW5BdHMwVGp2UE5jTmRZQ1R4VkpGN29XN3ZFak12ZjlfNFVwU3ItM2V2YjVZaGY2dDl6czk1VmtLOVlCNG1qc0lvMDNsSTVmd1ZpZ3VyRjE2VXEzTXFuTUlWaDVxcDR6MHc3NUhfY1c0MDhZRHhkWTlt0gGcAUFVX3lxTE4tWVBrWHFEOGhhSGg3d1hQMWRxd0M0a0ozSWJidW5KMjVyc2I2OWdpS2EtVy05Rjc0OTVsQy15eXo2dm9WQkVwc1dkZVZyejRIV2pQYm0xc1RoZ3FFeUd2bk9lanQwUWl5Z1R2ejZaWUVCSmU5U0NCVkh5UHZ3dGRsVWJPVXI1d05iM1RzUU5xRUtHenR1VjJGdWF0bQ?oc=5"
+          },
+          {
+            "date": "15 Dec",
             "title": "Policy principles for embedding independent evaluators in frontier AI companies",
             "what": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and\u2026",
             "source": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
@@ -711,12 +717,6 @@
             "title": "How Meesho lets AI clear low-risk pull requests",
             "what": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher",
             "source": "https://openai.com/business/customer-stories/meesho-code-review-codex"
-          },
-          {
-            "date": "15 Dec",
-            "title": "DeepSeek Computer Use Agent Debuts: Second to Claude Opus 5.5 on OSWorld in Self-Reported Scores",
-            "what": "Reported by Self",
-            "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDZsWVpqamc3TExIZXJxbVZYU0xTaERXQUY2VzA0dHY3VEtIeEFJdXl3X1VYT25QdXNYczR3REVUQnZXSTlwSzR1bzhUTlZiUnJZdnNmcXpyYWtpTkZ6QWFiTWZTekhrZWhQcXdVMXVrWjV0YzZvQjZ2SjhwUkZyRVZ1TzA4YU9OZDliYmxPZ3FwdGhBcTJzNnZEWGNJZ2gtZ20zME5WaUVqcXlmU0pTXzVzWU1zSXVhZjJxRE5vMDkxaWlEclJoUjd0Sy01QXFhanRUdWVxOA?oc=5"
           },
           {
             "date": "15 Dec",
@@ -896,6 +896,14 @@
     ],
     "items": [
       {
+        "vendor": "openweights",
+        "title": "DeepSeek unveils AI model trained on Nvidia and Huawei chips",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEJNNjhrbmZoX0tKa3FfQW5BdHMwVGp2UE5jTmRZQ1R4VkpGN29XN3ZFak12ZjlfNFVwU3ItM2V2YjVZaGY2dDl6czk1VmtLOVlCNG1qc0lvMDNsSTVmd1ZpZ3VyRjE2VXEzTXFuTUlWaDVxcDR6MHc3NUhfY1c0MDhZRHhkWTlt0gGcAUFVX3lxTE4tWVBrWHFEOGhhSGg3d1hQMWRxd0M0a0ozSWJidW5KMjVyc2I2OWdpS2EtVy05Rjc0OTVsQy15eXo2dm9WQkVwc1dkZVZyejRIV2pQYm0xc1RoZ3FFeUd2bk9lanQwUWl5Z1R2ejZaWUVCSmU5U0NCVkh5UHZ3dGRsVWJPVXI1d05iM1RzUU5xRUtHenR1VjJGdWF0bQ?oc=5",
+        "what": "Reported by Chosunbiz",
+        "sort": "2026-12-15T22:44:00+00:00"
+      },
+      {
         "vendor": "anthropic",
         "title": "Policy principles for embedding independent evaluators in frontier AI companies",
         "date": "15 Dec",
@@ -953,14 +961,6 @@
       },
       {
         "vendor": "openweights",
-        "title": "DeepSeek Computer Use Agent Debuts: Second to Claude Opus 5.5 on OSWorld in Self-Reported Scores",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDZsWVpqamc3TExIZXJxbVZYU0xTaERXQUY2VzA0dHY3VEtIeEFJdXl3X1VYT25QdXNYczR3REVUQnZXSTlwSzR1bzhUTlZiUnJZdnNmcXpyYWtpTkZ6QWFiTWZTekhrZWhQcXdVMXVrWjV0YzZvQjZ2SjhwUkZyRVZ1TzA4YU9OZDliYmxPZ3FwdGhBcTJzNnZEWGNJZ2gtZ20zME5WaUVqcXlmU0pTXzVzWU1zSXVhZjJxRE5vMDkxaWlEclJoUjd0Sy01QXFhanRUdWVxOA?oc=5",
-        "what": "Reported by Self",
-        "sort": "2026-12-15T07:00:09+00:00"
-      },
-      {
-        "vendor": "openweights",
         "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
         "date": "15 Dec",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
@@ -986,5 +986,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "e6962cb281056b47"
+  "content_hash": "ea0a9b2cd9abd027"
 }
