@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:11:47.862667+00:00",
+  "generated_at": "2026-12-16T01:57:54.512198+00:00",
   "date_label": "Tue 15 Dec",
   "greeting": "Evening",
   "status": {
@@ -672,12 +672,6 @@
         "items": [
           {
             "date": "15 Dec",
-            "title": "DeepSeek unveils AI model trained on Nvidia and Huawei chips",
-            "what": "Reported by Chosunbiz",
-            "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEJNNjhrbmZoX0tKa3FfQW5BdHMwVGp2UE5jTmRZQ1R4VkpGN29XN3ZFak12ZjlfNFVwU3ItM2V2YjVZaGY2dDl6czk1VmtLOVlCNG1qc0lvMDNsSTVmd1ZpZ3VyRjE2VXEzTXFuTUlWaDVxcDR6MHc3NUhfY1c0MDhZRHhkWTlt0gGcAUFVX3lxTE4tWVBrWHFEOGhhSGg3d1hQMWRxd0M0a0ozSWJidW5KMjVyc2I2OWdpS2EtVy05Rjc0OTVsQy15eXo2dm9WQkVwc1dkZVZyejRIV2pQYm0xc1RoZ3FFeUd2bk9lanQwUWl5Z1R2ejZaWUVCSmU5U0NCVkh5UHZ3dGRsVWJPVXI1d05iM1RzUU5xRUtHenR1VjJGdWF0bQ?oc=5"
-          },
-          {
-            "date": "15 Dec",
             "title": "Policy principles for embedding independent evaluators in frontier AI companies",
             "what": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and\u2026",
             "source": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
@@ -702,30 +696,12 @@
           },
           {
             "date": "15 Dec",
-            "title": "Apple Intelligence Launches in China With Alibaba's Qwen",
-            "what": "Reported by Weekly",
-            "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUm5DS2dRT0NfeGdPbk1QeGRPd2RtSWUzOEw5SUc2Z1dtdk42ZGhKZVJIUldxUEVSUUJySkNYT0ZkLXdlemdwdGtNTTRTYUZEYjRiN1pVaWExRkxUWXRPYzF1YThRZGdwbkR3Rk5Fam9QQmxCSU1yejdOTG82TGtfYkU1dE0xVUNtR0E?oc=5"
-          },
-          {
-            "date": "15 Dec",
-            "title": "China\u2019s DeepSeek releases AI model upgrade trained on Nvidia, Huawei chips",
-            "what": "Reported by MSN",
-            "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdmNUVVdCRkV2bUc2RzhWMGxhdkpCeFFTeFh5bVh4N2t5RTgtRm9GOHRGRzVZZW1OcElqS3RwMU9qTUxtV053aXdBS2JUNW5yM3ROTllqR3lWRC1Xdjh4c3ZRZmdOS2VNZmFYRk5MSS1ZSThTTkNuVmFjaEUxWTJ3eXVLbG1GWkhHVFFyUlU1RDBtUG5HdTZHbXpVVy1hNkk4MHNOa0VhUXdYZmozMzlQUU5qVGFnS2tMeExGZVhCQU1PQ0U?oc=5"
-          },
-          {
-            "date": "15 Dec",
             "title": "How Meesho lets AI clear low-risk pull requests",
             "what": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher",
             "source": "https://openai.com/business/customer-stories/meesho-code-review-codex"
-          },
-          {
-            "date": "15 Dec",
-            "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
-            "what": "Reported by Sign",
-            "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5"
           }
         ],
-        "count": 9
+        "count": 5
       }
     ]
   },
@@ -896,14 +872,6 @@
     ],
     "items": [
       {
-        "vendor": "openweights",
-        "title": "DeepSeek unveils AI model trained on Nvidia and Huawei chips",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEJNNjhrbmZoX0tKa3FfQW5BdHMwVGp2UE5jTmRZQ1R4VkpGN29XN3ZFak12ZjlfNFVwU3ItM2V2YjVZaGY2dDl6czk1VmtLOVlCNG1qc0lvMDNsSTVmd1ZpZ3VyRjE2VXEzTXFuTUlWaDVxcDR6MHc3NUhfY1c0MDhZRHhkWTlt0gGcAUFVX3lxTE4tWVBrWHFEOGhhSGg3d1hQMWRxd0M0a0ozSWJidW5KMjVyc2I2OWdpS2EtVy05Rjc0OTVsQy15eXo2dm9WQkVwc1dkZVZyejRIV2pQYm0xc1RoZ3FFeUd2bk9lanQwUWl5Z1R2ejZaWUVCSmU5U0NCVkh5UHZ3dGRsVWJPVXI1d05iM1RzUU5xRUtHenR1VjJGdWF0bQ?oc=5",
-        "what": "Reported by Chosunbiz",
-        "sort": "2026-12-15T22:44:00+00:00"
-      },
-      {
         "vendor": "anthropic",
         "title": "Policy principles for embedding independent evaluators in frontier AI companies",
         "date": "15 Dec",
@@ -936,22 +904,6 @@
         "sort": "2026-12-15T17:30:00+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Apple Intelligence Launches in China With Alibaba's Qwen",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUm5DS2dRT0NfeGdPbk1QeGRPd2RtSWUzOEw5SUc2Z1dtdk42ZGhKZVJIUldxUEVSUUJySkNYT0ZkLXdlemdwdGtNTTRTYUZEYjRiN1pVaWExRkxUWXRPYzF1YThRZGdwbkR3Rk5Fam9QQmxCSU1yejdOTG82TGtfYkU1dE0xVUNtR0E?oc=5",
-        "what": "Reported by Weekly",
-        "sort": "2026-12-15T10:59:29+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "China\u2019s DeepSeek releases AI model upgrade trained on Nvidia, Huawei chips",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdmNUVVdCRkV2bUc2RzhWMGxhdkpCeFFTeFh5bVh4N2t5RTgtRm9GOHRGRzVZZW1OcElqS3RwMU9qTUxtV053aXdBS2JUNW5yM3ROTllqR3lWRC1Xdjh4c3ZRZmdOS2VNZmFYRk5MSS1ZSThTTkNuVmFjaEUxWTJ3eXVLbG1GWkhHVFFyUlU1RDBtUG5HdTZHbXpVVy1hNkk4MHNOa0VhUXdYZmozMzlQUU5qVGFnS2tMeExGZVhCQU1PQ0U?oc=5",
-        "what": "Reported by MSN",
-        "sort": "2026-12-15T09:50:13+00:00"
-      },
-      {
         "vendor": "openai",
         "title": "How Meesho lets AI clear low-risk pull requests",
         "date": "15 Dec",
@@ -960,20 +912,20 @@
         "sort": "2026-12-15T08:00:00+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
-        "what": "Reported by Sign",
-        "sort": "2026-12-15T06:40:32+00:00"
-      },
-      {
         "vendor": "openai",
         "title": "Introducing GPT\u20116.3 Astra",
         "date": "11 Dec",
         "url": "https://openai.com/index/introducing-gpt-6-3-astra",
         "what": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
         "sort": "2026-12-11T19:00:00+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+        "date": "11 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+        "what": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional\u2026",
+        "sort": "2026-12-11T18:54:00+00:00"
       },
       {
         "vendor": "meta",
@@ -986,5 +938,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "ea0a9b2cd9abd027"
+  "content_hash": "afc5b53f3082304c"
 }
