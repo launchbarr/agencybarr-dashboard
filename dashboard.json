@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:38:09.855789+00:00",
+  "generated_at": "2026-12-16T16:34:48.784026+00:00",
   "date_label": "Wed 16 Dec",
   "greeting": "Morning",
   "status": {
@@ -653,9 +653,9 @@
         "items": [
           {
             "date": "16 Dec",
-            "title": "China\u2019s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
-            "what": "Reported by WSJ",
-            "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
+            "title": "Advancing frontier cyber defense with Gemini Titanium",
+            "what": "Gemini Titanium is our frontier cybersecurity model with state-of-the",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
           },
           {
             "date": "16 Dec",
@@ -842,12 +842,12 @@
     ],
     "items": [
       {
-        "vendor": "openweights",
-        "title": "China\u2019s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+        "vendor": "google",
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
         "date": "16 Dec",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
-        "what": "Reported by WSJ",
-        "sort": "2026-12-16T15:26:04+00:00"
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "what": "Gemini Titanium is our frontier cybersecurity model with state-of-the",
+        "sort": "2026-12-16T16:00:00+00:00"
       },
       {
         "vendor": "anthropic",
@@ -882,14 +882,6 @@
         "sort": "2026-12-15T21:00:00+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmRqT0VZY3BOcXhhd3BpbUtJYnpfeXpYRkFPcG5GMzAzM2FzY3VVWU9qNnhfaXBZdlZ3Y0VSZUxmdFNCZVJnQjVJYURndzZldmx5aHFWR0tCTEpnOF9EcEZaLXRRYV9oZHA2YmQtZXktUC1Da2pfS29UdTBDckpjRzQ0MFJiTV9mZjJqVA?oc=5",
-        "what": "Reported by Vercel",
-        "sort": "2026-12-15T19:09:00+00:00"
-      },
-      {
         "vendor": "anthropic",
         "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
         "date": "15 Dec",
@@ -898,20 +890,20 @@
         "sort": "2026-12-15T19:04:52.121000+00:00"
       },
       {
-        "vendor": "google",
-        "title": "How Gemini 4 is helping scientists accelerate their research",
-        "date": "15 Dec",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-        "what": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-        "sort": "2026-12-15T17:30:00+00:00"
-      },
-      {
         "vendor": "openweights",
         "title": "Apple Intelligence Launches in China With Alibaba's Qwen",
         "date": "15 Dec",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUm5DS2dRT0NfeGdPbk1QeGRPd2RtSWUzOEw5SUc2Z1dtdk42ZGhKZVJIUldxUEVSUUJySkNYT0ZkLXdlemdwdGtNTTRTYUZEYjRiN1pVaWExRkxUWXRPYzF1YThRZGdwbkR3Rk5Fam9QQmxCSU1yejdOTG82TGtfYkU1dE0xVUNtR0E?oc=5",
         "what": "Reported by Weekly",
         "sort": "2026-12-15T10:59:29+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "China\u2019s DeepSeek releases AI model upgrade trained on Nvidia, Huawei chips",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdmNUVVdCRkV2bUc2RzhWMGxhdkpCeFFTeFh5bVh4N2t5RTgtRm9GOHRGRzVZZW1OcElqS3RwMU9qTUxtV053aXdBS2JUNW5yM3ROTllqR3lWRC1Xdjh4c3ZRZmdOS2VNZmFYRk5MSS1ZSThTTkNuVmFjaEUxWTJ3eXVLbG1GWkhHVFFyUlU1RDBtUG5HdTZHbXpVVy1hNkk4MHNOa0VhUXdYZmozMzlQUU5qVGFnS2tMeExGZVhCQU1PQ0U?oc=5",
+        "what": "Reported by MSN",
+        "sort": "2026-12-15T09:50:13+00:00"
       },
       {
         "vendor": "openweights",
@@ -930,6 +922,14 @@
         "sort": "2026-12-15T08:00:00+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
+        "what": "Reported by Sign",
+        "sort": "2026-12-15T06:40:32+00:00"
+      },
+      {
         "vendor": "openai",
         "title": "Introducing GPT\u20116.3 Astra",
         "date": "11 Dec",
@@ -940,5 +940,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "a7bc90f3e49af997"
+  "content_hash": "d6c35e6773048761"
 }
