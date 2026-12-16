@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:38:52.279284+00:00",
+  "generated_at": "2026-12-16T04:41:25.743770+00:00",
   "date_label": "Tue 15 Dec",
   "greeting": "Evening",
   "status": {
@@ -690,6 +690,12 @@
           },
           {
             "date": "15 Dec",
+            "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+            "what": "Reported by Vercel",
+            "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmRqT0VZY3BOcXhhd3BpbUtJYnpfeXpYRkFPcG5GMzAzM2FzY3VVWU9qNnhfaXBZdlZ3Y0VSZUxmdFNCZVJnQjVJYURndzZldmx5aHFWR0tCTEpnOF9EcEZaLXRRYV9oZHA2YmQtZXktUC1Da2pfS29UdTBDckpjRzQ0MFJiTV9mZjJqVA?oc=5"
+          },
+          {
+            "date": "15 Dec",
             "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
             "what": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
             "source": "https://www.anthropic.com/news/risk-report-updates"
@@ -711,12 +717,6 @@
             "title": "China\u2019s DeepSeek releases AI model upgrade trained on Nvidia, Huawei chips",
             "what": "Reported by MSN",
             "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdmNUVVdCRkV2bUc2RzhWMGxhdkpCeFFTeFh5bVh4N2t5RTgtRm9GOHRGRzVZZW1OcElqS3RwMU9qTUxtV053aXdBS2JUNW5yM3ROTllqR3lWRC1Xdjh4c3ZRZmdOS2VNZmFYRk5MSS1ZSThTTkNuVmFjaEUxWTJ3eXVLbG1GWkhHVFFyUlU1RDBtUG5HdTZHbXpVVy1hNkk4MHNOa0VhUXdYZmozMzlQUU5qVGFnS2tMeExGZVhCQU1PQ0U?oc=5"
-          },
-          {
-            "date": "15 Dec",
-            "title": "Apple Launches AI in China With Alibaba's Qwen, as ByteDance's Doubao Phone Assistant Exits the Same Day, Exposing Ecosystem Challenges",
-            "what": "Reported by Challenges\u2026",
-            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tU0lwWFFqdEhYN2pub05QYTBqNzlIejFLb2Jnc1owemFFYnItX000NExkNUZiTUY3T3RGRmxHMUhrSUlrRVEyLUtGWXBZaFNsay1UVUVBMkpnbmw3LXhqcDlMeTI4TE93c2VDWjVqWXJ2NFVJclE?oc=5"
           },
           {
             "date": "15 Dec",
@@ -920,6 +920,14 @@
         "sort": "2026-12-15T21:00:00+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmRqT0VZY3BOcXhhd3BpbUtJYnpfeXpYRkFPcG5GMzAzM2FzY3VVWU9qNnhfaXBZdlZ3Y0VSZUxmdFNCZVJnQjVJYURndzZldmx5aHFWR0tCTEpnOF9EcEZaLXRRYV9oZHA2YmQtZXktUC1Da2pfS29UdTBDckpjRzQ0MFJiTV9mZjJqVA?oc=5",
+        "what": "Reported by Vercel",
+        "sort": "2026-12-15T19:09:00+00:00"
+      },
+      {
         "vendor": "anthropic",
         "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
         "date": "15 Dec",
@@ -952,14 +960,6 @@
         "sort": "2026-12-15T09:50:13+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Apple Launches AI in China With Alibaba's Qwen, as ByteDance's Doubao Phone Assistant Exits the Same Day, Exposing Ecosystem Challenges",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tU0lwWFFqdEhYN2pub05QYTBqNzlIejFLb2Jnc1owemFFYnItX000NExkNUZiTUY3T3RGRmxHMUhrSUlrRVEyLUtGWXBZaFNsay1UVUVBMkpnbmw3LXhqcDlMeTI4TE93c2VDWjVqWXJ2NFVJclE?oc=5",
-        "what": "Reported by Challenges\u2026",
-        "sort": "2026-12-15T08:55:00+00:00"
-      },
-      {
         "vendor": "openai",
         "title": "How Meesho lets AI clear low-risk pull requests",
         "date": "15 Dec",
@@ -986,5 +986,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "5ce74abaedf912bc"
+  "content_hash": "eaf3b2f73bcbd63d"
 }
