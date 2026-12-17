@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:38:04.692368+00:00",
+  "generated_at": "2026-12-17T20:33:32.579655+00:00",
   "date_label": "Thu 17 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -683,6 +683,18 @@
         "items": [
           {
             "date": "17 Dec",
+            "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models",
+            "what": "Reported by SiliconANGLE",
+            "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFlZLUdIdWgwV2o4bzEwelFHcGVyOUFjM2otNzJnZXVyWHV3ZjhKZ0paQUtfMS1wMW9kMGxjdlFEY1VSM3cxNHUwVjlXbC0wd3Jwb1piOC1Pc0thRkxIUzNKS2IweTVyeVNGV3dRdEJLUnhURFFPbWdqSjlyLV95N1ZIQmVNcXZNemE1YnZpS3B0YTN4bDdYYlB4ZElraGtsR29jNGk4U3gtRkRWbVE0?oc=5"
+          },
+          {
+            "date": "17 Dec",
+            "title": "Mistral releases Nano and Flash 5 open models to take on DeepSeek and Kimi",
+            "what": "Reported by Fortune",
+            "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1gxM2xKUlZYZU1pQ3ljSWI2dnVob0E4T1VnMUw5LXcyMlBkWXdvTm8waFRSeGMwZUd3OE5mVTNNZjIzbVNRNDh2Uk81QXQ4X0JiMFRmb19HUGlOXy00NmhvMENyWXVkZG1ZTW93LWRYaE9tMjc0Z0pfMkFUQTBjbHQxX1ByNkZJeElUMzhvbjFueUNxSzB2dndHMHBWSjliclA5Mw?oc=5"
+          },
+          {
+            "date": "17 Dec",
             "title": "Mistral releases two open-weight AI models, saying Nano runs on a single H100",
             "what": "Reported by Daily",
             "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdjZyNzhTWEFTYkFhNUZYN3JrVlJiMkNtVzZ4UnJWYXRiR2Ntdi1RLWFhNmdTNTB4ME9BT1NJd2VadGJGd0dmWnpocVgxTjRrRlV0Tk0wY29DcVlrRy1BbDF0RnZhV3NwVEhzZWNnZjJTampNUGR5TEk3Sk1nSXFMalh3OTNLRW5LeHdCbzFkWmY2NUpVWDh6UC1WanZkVElmMU1GMU9EOFhjSklPY2Mw?oc=5"
@@ -692,18 +704,6 @@
             "title": "Mistral releases open-weight Mistral 5 Flash and Nano with 1M-token context",
             "what": "",
             "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczNoSlBIbzdtQXJ0VjB1RmNoZHFqVlR1UEZlM2drTE1ySm9oa1kzbkI5UmN6YlRKNHRFMEdJRjFxclI2bHgwWC1meVZwQjQ2VFFrVHAydGQ1dkx4LW14VUp0VVBEUTRIbEZ2amNqSUlIZnExajRRVnBwY1Nib2oxTElXTUl2V0prc0JaMGtCamc3UmtEbGpUTjJYT2w?oc=5"
-          },
-          {
-            "date": "17 Dec",
-            "title": "Mistral released NemoChonk Nano & Flash open-weight models",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX3RiUncxdl9keWsyZmtoMm10d3RJeDFrRWR0T1BIOEpDbDgtdVBGOXNER3VQemdWcU9oVHBBbDNrMnlvdG1YMTFmbktQTXdDLU1Fdm5wZTF0QlJhSk03Nl9QNDhvcTROdFVLOHpBVHZuMm5aQ0lmeU14bnRlZHo0UThNSjRGQ3hMVkN4VWk4YjdEZw?oc=5"
-          },
-          {
-            "date": "17 Dec",
-            "title": "DeepSeek Releases Open-weight AI Model Trained On Huawei And Nvidia Chips",
-            "what": "Reported by Dataconomy",
-            "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNW1YZml2THJ2aXNCVXVwYlVHNVk3b0JoSTByV0h1VVpLUXNqUDU4QWJWci1wam9ia3RWc3Z1dllXOVJ1T3ZJdEZLX21hRnRoWHVXR2xybVN6TnFaM2J2bzFHeUY2NUl1c1FpUHRPQldRTGg1TlFMcm5zdWVyaHFMUndmamE1aE9oMl9VdnNGekRLR0EzZnc?oc=5"
           }
         ],
         "count": 4
@@ -868,6 +868,22 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models",
+        "date": "17 Dec",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFlZLUdIdWgwV2o4bzEwelFHcGVyOUFjM2otNzJnZXVyWHV3ZjhKZ0paQUtfMS1wMW9kMGxjdlFEY1VSM3cxNHUwVjlXbC0wd3Jwb1piOC1Pc0thRkxIUzNKS2IweTVyeVNGV3dRdEJLUnhURFFPbWdqSjlyLV95N1ZIQmVNcXZNemE1YnZpS3B0YTN4bDdYYlB4ZElraGtsR29jNGk4U3gtRkRWbVE0?oc=5",
+        "what": "Reported by SiliconANGLE",
+        "sort": "2026-12-17T20:25:00+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Mistral releases Nano and Flash 5 open models to take on DeepSeek and Kimi",
+        "date": "17 Dec",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1gxM2xKUlZYZU1pQ3ljSWI2dnVob0E4T1VnMUw5LXcyMlBkWXdvTm8waFRSeGMwZUd3OE5mVTNNZjIzbVNRNDh2Uk81QXQ4X0JiMFRmb19HUGlOXy00NmhvMENyWXVkZG1ZTW93LWRYaE9tMjc0Z0pfMkFUQTBjbHQxX1ByNkZJeElUMzhvbjFueUNxSzB2dndHMHBWSjliclA5Mw?oc=5",
+        "what": "Reported by Fortune",
+        "sort": "2026-12-17T19:36:19+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Mistral releases two open-weight AI models, saying Nano runs on a single H100",
         "date": "17 Dec",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdjZyNzhTWEFTYkFhNUZYN3JrVlJiMkNtVzZ4UnJWYXRiR2Ntdi1RLWFhNmdTNTB4ME9BT1NJd2VadGJGd0dmWnpocVgxTjRrRlV0Tk0wY29DcVlrRy1BbDF0RnZhV3NwVEhzZWNnZjJTampNUGR5TEk3Sk1nSXFMalh3OTNLRW5LeHdCbzFkWmY2NUpVWDh6UC1WanZkVElmMU1GMU9EOFhjSklPY2Mw?oc=5",
@@ -880,23 +896,7 @@
         "date": "17 Dec",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczNoSlBIbzdtQXJ0VjB1RmNoZHFqVlR1UEZlM2drTE1ySm9oa1kzbkI5UmN6YlRKNHRFMEdJRjFxclI2bHgwWC1meVZwQjQ2VFFrVHAydGQ1dkx4LW14VUp0VVBEUTRIbEZ2amNqSUlIZnExajRRVnBwY1Nib2oxTElXTUl2V0prc0JaMGtCamc3UmtEbGpUTjJYT2w?oc=5",
         "what": "",
-        "sort": "2026-12-17T17:04:28+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral released NemoChonk Nano & Flash open-weight models",
-        "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX3RiUncxdl9keWsyZmtoMm10d3RJeDFrRWR0T1BIOEpDbDgtdVBGOXNER3VQemdWcU9oVHBBbDNrMnlvdG1YMTFmbktQTXdDLU1Fdm5wZTF0QlJhSk03Nl9QNDhvcTROdFVLOHpBVHZuMm5aQ0lmeU14bnRlZHo0UThNSjRGQ3hMVkN4VWk4YjdEZw?oc=5",
-        "what": "",
-        "sort": "2026-12-17T16:19:34+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "DeepSeek Releases Open-weight AI Model Trained On Huawei And Nvidia Chips",
-        "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNW1YZml2THJ2aXNCVXVwYlVHNVk3b0JoSTByV0h1VVpLUXNqUDU4QWJWci1wam9ia3RWc3Z1dllXOVJ1T3ZJdEZLX21hRnRoWHVXR2xybVN6TnFaM2J2bzFHeUY2NUl1c1FpUHRPQldRTGg1TlFMcm5zdWVyaHFMUndmamE1aE9oMl9VdnNGekRLR0EzZnc?oc=5",
-        "what": "Reported by Dataconomy",
-        "sort": "2026-12-17T07:34:10+00:00"
+        "sort": "2026-12-17T17:04:57+00:00"
       },
       {
         "vendor": "google",
@@ -965,5 +965,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "900e0007871b4049"
+  "content_hash": "bc827c115995db45"
 }
