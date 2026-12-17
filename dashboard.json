@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:37:53.778623+00:00",
+  "generated_at": "2026-12-17T16:38:20.149687+00:00",
   "date_label": "Thu 17 Dec",
   "greeting": "Morning",
   "status": {
@@ -622,6 +622,12 @@
         "items": [
           {
             "date": "17 Dec",
+            "title": "WhatsApp message rates update for January 1, 2027",
+            "what": "Meta is updating its WhatsApp rate card on January 1, 2027 . Only three markets change: messages to India and Indonesia get cheaper, and utility and service messages to Colombia go up.",
+            "source": "https://ideas.gohighlevel.com/announcements/whatsapp-message-rates-update-for-january-1-2027"
+          },
+          {
+            "date": "17 Dec",
             "title": "Help desk now in Labs",
             "what": "HighLevel\u2019s own Help desk (ticketing) product, moves from private beta to Labs today.",
             "source": "https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs"
@@ -651,7 +657,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/guests-can-now-order-and-browse-your-full-menu-on-any-website-founders-plan-excl"
           }
         ],
-        "count": 5
+        "count": 6
       },
       {
         "key": "client",
@@ -665,12 +671,18 @@
         "items": [
           {
             "date": "17 Dec",
+            "title": "Mistral released NemoChonk Nano & Flash open-weight models",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX3RiUncxdl9keWsyZmtoMm10d3RJeDFrRWR0T1BIOEpDbDgtdVBGOXNER3VQemdWcU9oVHBBbDNrMnlvdG1YMTFmbktQTXdDLU1Fdm5wZTF0QlJhSk03Nl9QNDhvcTROdFVLOHpBVHZuMm5aQ0lmeU14bnRlZHo0UThNSjRGQ3hMVkN4VWk4YjdEZw?oc=5"
+          },
+          {
+            "date": "17 Dec",
             "title": "DeepSeek Releases Open-weight AI Model Trained On Huawei And Nvidia Chips",
             "what": "Reported by Dataconomy",
             "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNW1YZml2THJ2aXNCVXVwYlVHNVk3b0JoSTByV0h1VVpLUXNqUDU4QWJWci1wam9ia3RWc3Z1dllXOVJ1T3ZJdEZLX21hRnRoWHVXR2xybVN6TnFaM2J2bzFHeUY2NUl1c1FpUHRPQldRTGg1TlFMcm5zdWVyaHFMUndmamE1aE9oMl9VdnNGekRLR0EzZnc?oc=5"
           }
         ],
-        "count": 1
+        "count": 2
       }
     ]
   },
@@ -682,6 +694,13 @@
         "date": "17 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "17 Dec",
+            "published": "2026-12-17T16:03:15+00:00",
+            "title": "WhatsApp message rates update for January 1, 2027",
+            "what": "Meta is updating its WhatsApp rate card on January 1, 2027 . Only three markets change: messages to India and Indonesia get cheaper, and utility and service messages to Colombia go up.",
+            "source": "https://ideas.gohighlevel.com/announcements/whatsapp-message-rates-update-for-january-1-2027"
+          },
           {
             "date": "17 Dec",
             "published": "2026-12-17T15:03:02+00:00",
@@ -750,13 +769,6 @@
             "title": "Improved: Clearer guidance for email reply subjects",
             "what": "When replying to an email in Conversations, the Subject field could look editable even though it was already read-only. It now clearly shows that the subject is locked, so you know why it cannot be changed.",
             "source": "https://ideas.gohighlevel.com/announcements/improved-clearer-guidance-for-email-reply-subjects"
-          },
-          {
-            "date": "16 Dec",
-            "published": "2026-12-16T13:36:41+00:00",
-            "title": "AI Studio Security Update",
-            "what": "All new and existing AI Studio projects are now protected against CVE-2026-140097 (Vite dev server remote code execution and arbitrary file read).",
-            "source": "https://ideas.gohighlevel.com/announcements/ai-studio-security-update"
           }
         ]
       },
@@ -832,6 +844,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Mistral released NemoChonk Nano & Flash open-weight models",
+        "date": "17 Dec",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX3RiUncxdl9keWsyZmtoMm10d3RJeDFrRWR0T1BIOEpDbDgtdVBGOXNER3VQemdWcU9oVHBBbDNrMnlvdG1YMTFmbktQTXdDLU1Fdm5wZTF0QlJhSk03Nl9QNDhvcTROdFVLOHpBVHZuMm5aQ0lmeU14bnRlZHo0UThNSjRGQ3hMVkN4VWk4YjdEZw?oc=5",
+        "what": "",
+        "sort": "2026-12-17T16:19:34+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "DeepSeek Releases Open-weight AI Model Trained On Huawei And Nvidia Chips",
         "date": "17 Dec",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNW1YZml2THJ2aXNCVXVwYlVHNVk3b0JoSTByV0h1VVpLUXNqUDU4QWJWci1wam9ia3RWc3Z1dllXOVJ1T3ZJdEZLX21hRnRoWHVXR2xybVN6TnFaM2J2bzFHeUY2NUl1c1FpUHRPQldRTGg1TlFMcm5zdWVyaHFMUndmamE1aE9oMl9VdnNGekRLR0EzZnc?oc=5",
@@ -903,14 +923,6 @@
         "sort": "2026-12-15T09:50:13+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Apple Launches AI in China With Alibaba's Qwen, as ByteDance's Doubao Phone Assistant Exits the Same Day, Exposing Ecosystem Challenges",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tU0lwWFFqdEhYN2pub05QYTBqNzlIejFLb2Jnc1owemFFYnItX000NExkNUZiTUY3T3RGRmxHMUhrSUlrRVEyLUtGWXBZaFNsay1UVUVBMkpnbmw3LXhqcDlMeTI4TE93c2VDWjVqWXJ2NFVJclE?oc=5",
-        "what": "Reported by Challenges\u2026",
-        "sort": "2026-12-15T08:55:00+00:00"
-      },
-      {
         "vendor": "openai",
         "title": "How Meesho lets AI clear low-risk pull requests",
         "date": "15 Dec",
@@ -929,5 +941,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "60192684e2ad5625"
+  "content_hash": "c277361ebba64196"
 }
