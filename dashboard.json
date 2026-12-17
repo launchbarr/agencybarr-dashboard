@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:51:43.066426+00:00",
+  "generated_at": "2026-12-17T10:39:55.695289+00:00",
   "date_label": "Thu 17 Dec",
   "greeting": "Morning",
   "status": {
@@ -644,8 +644,15 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "17 Dec",
+            "title": "DeepSeek Releases Open-weight AI Model Trained On Huawei And Nvidia Chips",
+            "what": "Reported by Dataconomy",
+            "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNW1YZml2THJ2aXNCVXVwYlVHNVk3b0JoSTByV0h1VVpLUXNqUDU4QWJWci1wam9ia3RWc3Z1dllXOVJ1T3ZJdEZLX21hRnRoWHVXR2xybVN6TnFaM2J2bzFHeUY2NUl1c1FpUHRPQldRTGg1TlFMcm5zdWVyaHFMUndmamE1aE9oMl9VdnNGekRLR0EzZnc?oc=5"
+          }
+        ],
+        "count": 1
       }
     ]
   },
@@ -806,6 +813,14 @@
     ],
     "items": [
       {
+        "vendor": "openweights",
+        "title": "DeepSeek Releases Open-weight AI Model Trained On Huawei And Nvidia Chips",
+        "date": "17 Dec",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNW1YZml2THJ2aXNCVXVwYlVHNVk3b0JoSTByV0h1VVpLUXNqUDU4QWJWci1wam9ia3RWc3Z1dllXOVJ1T3ZJdEZLX21hRnRoWHVXR2xybVN6TnFaM2J2bzFHeUY2NUl1c1FpUHRPQldRTGg1TlFMcm5zdWVyaHFMUndmamE1aE9oMl9VdnNGekRLR0EzZnc?oc=5",
+        "what": "Reported by Dataconomy",
+        "sort": "2026-12-17T07:34:10+00:00"
+      },
+      {
         "vendor": "google",
         "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
         "date": "16 Dec",
@@ -886,14 +901,6 @@
         "sort": "2026-12-15T08:00:00+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
-        "what": "Reported by Sign",
-        "sort": "2026-12-15T06:40:32+00:00"
-      },
-      {
         "vendor": "openai",
         "title": "Introducing GPT\u20116.3 Astra",
         "date": "11 Dec",
@@ -904,5 +911,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "66ad532eba371f86"
+  "content_hash": "c081388305b41a89"
 }
