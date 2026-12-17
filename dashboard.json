@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:50:01.544111+00:00",
+  "generated_at": "2026-12-17T02:42:24.033051+00:00",
   "date_label": "Wed 16 Dec",
   "greeting": "Evening",
   "status": {
@@ -715,6 +715,26 @@
     "summary": "4 incident, 10 changes",
     "days": [
       {
+        "date": "17 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "17 Dec",
+            "published": "2026-12-17T02:19:02+00:00",
+            "title": "\u2728 Style Your Website Widgets With AI or Your Own CSS [Founder&apos;s Plan Exclusive]",
+            "what": "Restyle your website widgets just by describing the change! \u2728 The website widget builder now has Custom CSS under Look. Tell Style with AI what you want and it writes the CSS for you, or edit the CSS yourself. \u2728 What's New?",
+            "source": "https://ideas.gohighlevel.com/announcements/style-your-website-widgets-with-ai-or-your-own-css-founders-plan-exclusive"
+          },
+          {
+            "date": "17 Dec",
+            "published": "2026-12-17T02:18:11+00:00",
+            "title": "\ud83d\udecd\ufe0f Guests Can Now Order and Browse Your Full Menu on Any Website [Founder&apos;s Plan Exclusive]",
+            "what": "Your menu and online ordering, right on your own website! \ud83d\udecd\ufe0f The Order online and Menu website widgets now show your full menu and online ordering inside the website you already have, like WordPress, Wix or Squarespace.",
+            "source": "https://ideas.gohighlevel.com/announcements/guests-can-now-order-and-browse-your-full-menu-on-any-website-founders-plan-excl"
+          }
+        ]
+      },
+      {
         "date": "16 Dec",
         "kind": "changes",
         "items": [
@@ -784,20 +804,6 @@
             "title": "Internal Notifications: Now notify Users dynamically",
             "what": "You can now send internal notifications dynamically using a User custom field or another field or value containing a valid user ID, including values from a webhook or previous workflow step.",
             "source": "https://ideas.gohighlevel.com/announcements/internal-notifications-now-notify-users-dynamically"
-          },
-          {
-            "date": "15 Dec",
-            "published": "2026-12-15T09:48:37+00:00",
-            "title": "Migrate a Website from Another Host",
-            "what": "You can now bring a WordPress website from another host into your WordPress sites yourself. The website stays online while it migrates, and you connect the domain only when you\u2019re ready. Check first. Switch when you\u2019re ready.",
-            "source": "https://ideas.gohighlevel.com/announcements/migrate-a-website-from-another-host"
-          },
-          {
-            "date": "15 Dec",
-            "published": "2026-12-15T08:06:43+00:00",
-            "title": "\ud83d\ude80 Managed Agents: Smarter Document Understanding with Vector Search!",
-            "what": "Managed Agents can now understand entire documents, provide page-level citations, and answer questions with up to 56% fewer tokens!",
-            "source": "https://ideas.gohighlevel.com/announcements/managed-agents-smarter-document-understanding-with-vector-search"
           }
         ]
       },
@@ -871,14 +877,6 @@
       }
     ],
     "items": [
-      {
-        "vendor": "openweights",
-        "title": "DeepSeek Unveils Upgraded AI Model Trained on Nvidia and Huawei Chips",
-        "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdFJjNTRyMm1iTkJia2JQUVB3bkxGZDhBTXNrd0p0M0NObnB4R2NlaTVYb3FNRkt5TkxWV2pTRnBvbDZ4OF9qbFR6VTVybUFZeHpRYTF0M1pkSEtXNzZGd1FqR2RwTFV2OGV2SzFsZnlNaF9POTZwVDFTajJMRkxZZndzOUh3R0M5dDNnVVVEV0FDd0hLMEh5YzU2d1k?oc=5",
-        "what": "Reported by Daily",
-        "sort": "2026-12-17T00:24:52+00:00"
-      },
       {
         "vendor": "google",
         "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -960,6 +958,14 @@
         "sort": "2026-12-15T08:00:00+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
+        "date": "15 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
+        "what": "Reported by Sign",
+        "sort": "2026-12-15T06:40:32+00:00"
+      },
+      {
         "vendor": "openai",
         "title": "Introducing GPT\u20116.3 Astra",
         "date": "11 Dec",
@@ -970,5 +976,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "14eae7a5aba67d65"
+  "content_hash": "7906cb3fc217a08f"
 }
