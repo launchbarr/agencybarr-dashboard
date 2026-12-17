@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T02:42:24.033051+00:00",
-  "date_label": "Wed 16 Dec",
-  "greeting": "Evening",
+  "generated_at": "2026-12-17T06:51:43.066426+00:00",
+  "date_label": "Thu 17 Dec",
+  "greeting": "Morning",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -621,49 +621,19 @@
         "label": "Platform",
         "items": [
           {
-            "date": "16 Dec",
-            "title": "\ud83d\udcdd Guests Can Now Add Order Notes at Checkout [Founder&apos;s Plan Exclusive]",
-            "what": "Let guests tell you exactly what they need, right at checkout! \ud83d\udcdd Your restaurant website's checkout now has an Additional notes box.",
-            "source": "https://ideas.gohighlevel.com/announcements/guests-can-now-add-order-notes-at-checkout-founders-plan-exclusive"
+            "date": "17 Dec",
+            "title": "\u2728 Style Your Website Widgets With AI or Your Own CSS [Founder&apos;s Plan Exclusive]",
+            "what": "Restyle your website widgets just by describing the change! \u2728 The website widget builder now has Custom CSS under Look. Tell Style with AI what you want and it writes the CSS for you, or edit the CSS yourself. \u2728 What's New?",
+            "source": "https://ideas.gohighlevel.com/announcements/style-your-website-widgets-with-ai-or-your-own-css-founders-plan-exclusive"
           },
           {
-            "date": "16 Dec",
-            "title": "Video Testimonials Auto Stitching \u2728",
-            "what": "We\u2019re making video testimonials easier to consume and repurpose with automatic video stitching and downloadable transcripts. \u2728 What\u2019s New?",
-            "source": "https://ideas.gohighlevel.com/announcements/video-testimonials-auto-stitching"
-          },
-          {
-            "date": "16 Dec",
-            "title": "Reputation \u2013 Public API for Reviews and Review Sources (v3) \u2728",
-            "what": "Overview: We\u2019re excited to introduce Public APIs for Reputation Management, enabling agencies and developers to access reviews and connected review sources directly through Marketplace apps and Private Integrations.",
-            "source": "https://ideas.gohighlevel.com/announcements/reputation-public-api-for-reviews-and-review-sources-v3"
-          },
-          {
-            "date": "16 Dec",
-            "title": "Improved: Clearer guidance for email reply subjects",
-            "what": "When replying to an email in Conversations, the Subject field could look editable even though it was already read-only. It now clearly shows that the subject is locked, so you know why it cannot be changed.",
-            "source": "https://ideas.gohighlevel.com/announcements/improved-clearer-guidance-for-email-reply-subjects"
-          },
-          {
-            "date": "16 Dec",
-            "title": "AI Studio Security Update",
-            "what": "All new and existing AI Studio projects are now protected against CVE-2026-140097 (Vite dev server remote code execution and arbitrary file read).",
-            "source": "https://ideas.gohighlevel.com/announcements/ai-studio-security-update"
-          },
-          {
-            "date": "16 Dec",
-            "title": "\ud83c\udff7\ufe0f Add a &quot;Powered by&quot; Link to Restaurant Websites [Founder&apos;s Plan Exclusive]",
-            "what": "Put your agency's name on every restaurant website you build! \ud83c\udff7\ufe0f Agencies can now add a small \"Powered by\" link to the footer of a restaurant website.",
-            "source": "https://ideas.gohighlevel.com/announcements/add-a-powered-by-link-to-restaurant-websites-founders-plan-exclusive"
-          },
-          {
-            "date": "16 Dec",
-            "title": "\ud83d\udeab Block Whole Calendars, Add a Note, and Use Blocked Slots in Field Services",
-            "what": "Overview Blocked slots are now more flexible and are also now available in Field Services.",
-            "source": "https://ideas.gohighlevel.com/announcements/block-whole-calendars-add-a-note-and-use-blocked-slots-in-field-services"
+            "date": "17 Dec",
+            "title": "\ud83d\udecd\ufe0f Guests Can Now Order and Browse Your Full Menu on Any Website [Founder&apos;s Plan Exclusive]",
+            "what": "Your menu and online ordering, right on your own website! \ud83d\udecd\ufe0f The Order online and Menu website widgets now show your full menu and online ordering inside the website you already have, like WordPress, Wix or Squarespace.",
+            "source": "https://ideas.gohighlevel.com/announcements/guests-can-now-order-and-browse-your-full-menu-on-any-website-founders-plan-excl"
           }
         ],
-        "count": 7
+        "count": 2
       },
       {
         "key": "client",
@@ -674,45 +644,14 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [
-          {
-            "date": "16 Dec",
-            "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-            "what": "Today, we\u2019re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real",
-            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-          },
-          {
-            "date": "16 Dec",
-            "title": "Advancing frontier cyber defense with Gemini Titanium",
-            "what": "Gemini Titanium is our frontier cybersecurity model with state-of-the",
-            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-          },
-          {
-            "date": "16 Dec",
-            "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-            "what": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and\u2026",
-            "source": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
-          },
-          {
-            "date": "16 Dec",
-            "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
-            "what": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily\u2026",
-            "source": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/"
-          },
-          {
-            "date": "16 Dec",
-            "title": "Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for Everyone",
-            "what": "Muse, Meta\u2019s personal AI agent is now available in India. The post Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for\u2026",
-            "source": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
-          }
-        ],
-        "count": 5
+        "items": [],
+        "count": 0
       }
     ]
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "4 incident, 10 changes",
+    "summary": "3 incident, 10 changes",
     "days": [
       {
         "date": "17 Dec",
@@ -825,17 +764,6 @@
           {
             "title": "Error 21408: issue with sending SMS from the US to US recipients We have identified the issue affecting calls",
             "what": "We are continuing to monitor the situation.",
-            "source": "https://status.gohighlevel.com"
-          }
-        ]
-      },
-      {
-        "date": "10 Dec",
-        "kind": "incident",
-        "items": [
-          {
-            "title": "QR Codes Not Working",
-            "what": "We are aware of an issue where QR code scanning is failing and returning an error. Our team is actively investigating the issue and working to identify the cause. We will provide further updates as more information becomes available.",
             "source": "https://status.gohighlevel.com"
           }
         ]
@@ -976,5 +904,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "7906cb3fc217a08f"
+  "content_hash": "66ad532eba371f86"
 }
