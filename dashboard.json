@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:51:29.387009+00:00",
+  "generated_at": "2026-12-17T01:50:01.544111+00:00",
   "date_label": "Wed 16 Dec",
   "greeting": "Evening",
   "status": {
@@ -872,6 +872,14 @@
     ],
     "items": [
       {
+        "vendor": "openweights",
+        "title": "DeepSeek Unveils Upgraded AI Model Trained on Nvidia and Huawei Chips",
+        "date": "17 Dec",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdFJjNTRyMm1iTkJia2JQUVB3bkxGZDhBTXNrd0p0M0NObnB4R2NlaTVYb3FNRkt5TkxWV2pTRnBvbDZ4OF9qbFR6VTVybUFZeHpRYTF0M1pkSEtXNzZGd1FqR2RwTFV2OGV2SzFsZnlNaF9POTZwVDFTajJMRkxZZndzOUh3R0M5dDNnVVVEV0FDd0hLMEh5YzU2d1k?oc=5",
+        "what": "Reported by Daily",
+        "sort": "2026-12-17T00:24:52+00:00"
+      },
+      {
         "vendor": "google",
         "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
         "date": "16 Dec",
@@ -952,14 +960,6 @@
         "sort": "2026-12-15T08:00:00+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
-        "what": "Reported by Sign",
-        "sort": "2026-12-15T06:40:32+00:00"
-      },
-      {
         "vendor": "openai",
         "title": "Introducing GPT\u20116.3 Astra",
         "date": "11 Dec",
@@ -970,5 +970,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "1d877c2fe6affa78"
+  "content_hash": "14eae7a5aba67d65"
 }
