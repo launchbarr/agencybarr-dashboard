@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:45:06.436863+00:00",
+  "generated_at": "2026-12-17T15:37:53.778623+00:00",
   "date_label": "Thu 17 Dec",
   "greeting": "Morning",
   "status": {
@@ -622,6 +622,12 @@
         "items": [
           {
             "date": "17 Dec",
+            "title": "Help desk now in Labs",
+            "what": "HighLevel\u2019s own Help desk (ticketing) product, moves from private beta to Labs today.",
+            "source": "https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs"
+          },
+          {
+            "date": "17 Dec",
             "title": "Meta Conversion API: Custom Events, Event Source URL & Event ID",
             "what": "What\u2019s New?",
             "source": "https://ideas.gohighlevel.com/announcements/meta-conversion-api-custom-events-event-source-url-event-id"
@@ -645,7 +651,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/guests-can-now-order-and-browse-your-full-menu-on-any-website-founders-plan-excl"
           }
         ],
-        "count": 4
+        "count": 5
       },
       {
         "key": "client",
@@ -676,6 +682,13 @@
         "date": "17 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "17 Dec",
+            "published": "2026-12-17T15:03:02+00:00",
+            "title": "Help desk now in Labs",
+            "what": "HighLevel\u2019s own Help desk (ticketing) product, moves from private beta to Labs today.",
+            "source": "https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs"
+          },
           {
             "date": "17 Dec",
             "published": "2026-12-17T14:31:26+00:00",
@@ -744,13 +757,6 @@
             "title": "AI Studio Security Update",
             "what": "All new and existing AI Studio projects are now protected against CVE-2026-140097 (Vite dev server remote code execution and arbitrary file read).",
             "source": "https://ideas.gohighlevel.com/announcements/ai-studio-security-update"
-          },
-          {
-            "date": "16 Dec",
-            "published": "2026-12-16T12:47:23+00:00",
-            "title": "\ud83c\udff7\ufe0f Add a &quot;Powered by&quot; Link to Restaurant Websites [Founder&apos;s Plan Exclusive]",
-            "what": "Put your agency's name on every restaurant website you build! \ud83c\udff7\ufe0f Agencies can now add a small \"Powered by\" link to the footer of a restaurant website.",
-            "source": "https://ideas.gohighlevel.com/announcements/add-a-powered-by-link-to-restaurant-websites-founders-plan-exclusive"
           }
         ]
       },
@@ -923,5 +929,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "a21de09e883f129e"
+  "content_hash": "60192684e2ad5625"
 }
