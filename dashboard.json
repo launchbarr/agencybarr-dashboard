@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T17:30:08.726423+00:00",
+  "generated_at": "2026-12-17T18:38:17.624102+00:00",
   "date_label": "Thu 17 Dec",
-  "greeting": "Morning",
+  "greeting": "Afternoon",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -622,6 +622,12 @@
         "items": [
           {
             "date": "17 Dec",
+            "title": "\u2328\ufe0f Conversations: Customize Enter Key Behavior For Sending Messages",
+            "what": "Ever pressed Enter to start a new line and sent your reply before you were done? You can now decide whether Enter sends your message or starts a new line.",
+            "source": "https://ideas.gohighlevel.com/announcements/conversations-customize-enter-key-behavior-for-sending-messages"
+          },
+          {
+            "date": "17 Dec",
             "title": "A Simpler Way to Add Tools in the AI Agent Action",
             "what": "Adding tools to the AI Agent Action in workflows just got a lot simpler. Tick the tools you want, let the AI decide the values, and add them all with one click. Fewer clicks, fewer forms, and every tool you add is ready to use.",
             "source": "https://ideas.gohighlevel.com/announcements/a-simpler-way-to-add-tools-in-the-ai-agent-action"
@@ -663,7 +669,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/guests-can-now-order-and-browse-your-full-menu-on-any-website-founders-plan-excl"
           }
         ],
-        "count": 7
+        "count": 8
       },
       {
         "key": "client",
@@ -674,33 +680,8 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [
-          {
-            "date": "17 Dec",
-            "title": "Mistral releases open-weight Mistral 5 Flash and Nano with 1M-token context",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczNoSlBIbzdtQXJ0VjB1RmNoZHFqVlR1UEZlM2drTE1ySm9oa1kzbkI5UmN6YlRKNHRFMEdJRjFxclI2bHgwWC1meVZwQjQ2VFFrVHAydGQ1dkx4LW14VUp0VVBEUTRIbEZ2amNqSUlIZnExajRRVnBwY1Nib2oxTElXTUl2V0prc0JaMGtCamc3UmtEbGpUTjJYT2w?oc=5"
-          },
-          {
-            "date": "17 Dec",
-            "title": "Mistral released NemoChonk Nano & Flash open-weight models",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX3RiUncxdl9keWsyZmtoMm10d3RJeDFrRWR0T1BIOEpDbDgtdVBGOXNER3VQemdWcU9oVHBBbDNrMnlvdG1YMTFmbktQTXdDLU1Fdm5wZTF0QlJhSk03Nl9QNDhvcTROdFVLOHpBVHZuMm5aQ0lmeU14bnRlZHo0UThNSjRGQ3hMVkN4VWk4YjdEZw?oc=5"
-          },
-          {
-            "date": "17 Dec",
-            "title": "DeepSeek Releases Open-weight AI Model Trained On Huawei And Nvidia Chips",
-            "what": "Reported by Dataconomy",
-            "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNW1YZml2THJ2aXNCVXVwYlVHNVk3b0JoSTByV0h1VVpLUXNqUDU4QWJWci1wam9ia3RWc3Z1dllXOVJ1T3ZJdEZLX21hRnRoWHVXR2xybVN6TnFaM2J2bzFHeUY2NUl1c1FpUHRPQldRTGg1TlFMcm5zdWVyaHFMUndmamE1aE9oMl9VdnNGekRLR0EzZnc?oc=5"
-          },
-          {
-            "date": "17 Dec",
-            "title": "Mistral 5 Flash and Nano: Listed, Not Announced Yet",
-            "what": "Reported by explainx.ai",
-            "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVUR1MjUxenFjaHdaWjdETTMtN1RDMFVPdUdySlEtQXE5Q0E3U2VVeGdsY1dxa2ZsYzVuQy1fN3lncDlXU0ZfWXpJX0Vzak9aMk5jQ2NQVVNJakxtNzRhbXVuZERBaUdEOE9LY0Nwdjl5ZGZ1dGh1MUx0SnZLdEpmZENNLUZ4cElaNzRydzg0NlliRDNmNzVwc1lxVXJsem5vSWRaLUtELTB6NTJzUVZ5U1VVLWxEX0prR3lFOVBZTXdaYXRpY05HSG5wV181OG9hdnh2MWdrQlI?oc=5"
-          }
-        ],
-        "count": 4
+        "items": [],
+        "count": 0
       }
     ]
   },
@@ -712,6 +693,13 @@
         "date": "17 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "17 Dec",
+            "published": "2026-12-17T17:51:38+00:00",
+            "title": "\u2328\ufe0f Conversations: Customize Enter Key Behavior For Sending Messages",
+            "what": "Ever pressed Enter to start a new line and sent your reply before you were done? You can now decide whether Enter sends your message or starts a new line.",
+            "source": "https://ideas.gohighlevel.com/announcements/conversations-customize-enter-key-behavior-for-sending-messages"
+          },
           {
             "date": "17 Dec",
             "published": "2026-12-17T17:20:50+00:00",
@@ -780,13 +768,6 @@
             "title": "Video Testimonials Auto Stitching \u2728",
             "what": "We\u2019re making video testimonials easier to consume and repurpose with automatic video stitching and downloadable transcripts. \u2728 What\u2019s New?",
             "source": "https://ideas.gohighlevel.com/announcements/video-testimonials-auto-stitching"
-          },
-          {
-            "date": "16 Dec",
-            "published": "2026-12-16T18:47:07+00:00",
-            "title": "Reputation \u2013 Public API for Reviews and Review Sources (v3) \u2728",
-            "what": "Overview: We\u2019re excited to introduce Public APIs for Reputation Management, enabling agencies and developers to access reviews and connected review sources directly through Marketplace apps and Private Integrations.",
-            "source": "https://ideas.gohighlevel.com/announcements/reputation-public-api-for-reviews-and-review-sources-v3"
           }
         ]
       },
@@ -861,38 +842,6 @@
     ],
     "items": [
       {
-        "vendor": "openweights",
-        "title": "Mistral releases open-weight Mistral 5 Flash and Nano with 1M-token context",
-        "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczNoSlBIbzdtQXJ0VjB1RmNoZHFqVlR1UEZlM2drTE1ySm9oa1kzbkI5UmN6YlRKNHRFMEdJRjFxclI2bHgwWC1meVZwQjQ2VFFrVHAydGQ1dkx4LW14VUp0VVBEUTRIbEZ2amNqSUlIZnExajRRVnBwY1Nib2oxTElXTUl2V0prc0JaMGtCamc3UmtEbGpUTjJYT2w?oc=5",
-        "what": "",
-        "sort": "2026-12-17T17:04:28+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral released NemoChonk Nano & Flash open-weight models",
-        "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX3RiUncxdl9keWsyZmtoMm10d3RJeDFrRWR0T1BIOEpDbDgtdVBGOXNER3VQemdWcU9oVHBBbDNrMnlvdG1YMTFmbktQTXdDLU1Fdm5wZTF0QlJhSk03Nl9QNDhvcTROdFVLOHpBVHZuMm5aQ0lmeU14bnRlZHo0UThNSjRGQ3hMVkN4VWk4YjdEZw?oc=5",
-        "what": "",
-        "sort": "2026-12-17T16:19:34+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "DeepSeek Releases Open-weight AI Model Trained On Huawei And Nvidia Chips",
-        "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNW1YZml2THJ2aXNCVXVwYlVHNVk3b0JoSTByV0h1VVpLUXNqUDU4QWJWci1wam9ia3RWc3Z1dllXOVJ1T3ZJdEZLX21hRnRoWHVXR2xybVN6TnFaM2J2bzFHeUY2NUl1c1FpUHRPQldRTGg1TlFMcm5zdWVyaHFMUndmamE1aE9oMl9VdnNGekRLR0EzZnc?oc=5",
-        "what": "Reported by Dataconomy",
-        "sort": "2026-12-17T07:34:10+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral 5 Flash and Nano: Listed, Not Announced Yet",
-        "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVUR1MjUxenFjaHdaWjdETTMtN1RDMFVPdUdySlEtQXE5Q0E3U2VVeGdsY1dxa2ZsYzVuQy1fN3lncDlXU0ZfWXpJX0Vzak9aMk5jQ2NQVVNJakxtNzRhbXVuZERBaUdEOE9LY0Nwdjl5ZGZ1dGh1MUx0SnZLdEpmZENNLUZ4cElaNzRydzg0NlliRDNmNzVwc1lxVXJsem5vSWRaLUtELTB6NTJzUVZ5U1VVLWxEX0prR3lFOVBZTXdaYXRpY05HSG5wV181OG9hdnh2MWdrQlI?oc=5",
-        "what": "Reported by explainx.ai",
-        "sort": "2026-12-17T00:00:00+00:00"
-      },
-      {
         "vendor": "google",
         "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
         "date": "16 Dec",
@@ -955,9 +904,17 @@
         "url": "https://openai.com/index/introducing-gpt-6-3-astra",
         "what": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
         "sort": "2026-12-11T19:00:00+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+        "date": "11 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+        "what": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional\u2026",
+        "sort": "2026-12-11T18:54:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "5e7e59d00f8f2d83"
+  "content_hash": "aa3ad1e4aeed0ab4"
 }
