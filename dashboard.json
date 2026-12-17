@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:39:55.695289+00:00",
+  "generated_at": "2026-12-17T12:44:46.646142+00:00",
   "date_label": "Thu 17 Dec",
   "greeting": "Morning",
   "status": {
@@ -622,6 +622,12 @@
         "items": [
           {
             "date": "17 Dec",
+            "title": "Geo Permissions: Manage Where Your Business Can Call and Text",
+            "what": "Know exactly which countries your sub-accounts can communicate to, and block the rest",
+            "source": "https://ideas.gohighlevel.com/announcements/geo-permissions-manage-where-your-business-can-call-and-text"
+          },
+          {
+            "date": "17 Dec",
             "title": "\u2728 Style Your Website Widgets With AI or Your Own CSS [Founder&apos;s Plan Exclusive]",
             "what": "Restyle your website widgets just by describing the change! \u2728 The website widget builder now has Custom CSS under Look. Tell Style with AI what you want and it writes the CSS for you, or edit the CSS yourself. \u2728 What's New?",
             "source": "https://ideas.gohighlevel.com/announcements/style-your-website-widgets-with-ai-or-your-own-css-founders-plan-exclusive"
@@ -633,7 +639,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/guests-can-now-order-and-browse-your-full-menu-on-any-website-founders-plan-excl"
           }
         ],
-        "count": 2
+        "count": 3
       },
       {
         "key": "client",
@@ -664,6 +670,13 @@
         "date": "17 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "17 Dec",
+            "published": "2026-12-17T12:32:57+00:00",
+            "title": "Geo Permissions: Manage Where Your Business Can Call and Text",
+            "what": "Know exactly which countries your sub-accounts can communicate to, and block the rest",
+            "source": "https://ideas.gohighlevel.com/announcements/geo-permissions-manage-where-your-business-can-call-and-text"
+          },
           {
             "date": "17 Dec",
             "published": "2026-12-17T02:19:02+00:00",
@@ -737,19 +750,12 @@
       },
       {
         "date": "15 Dec",
-        "kind": "mixed",
+        "kind": "incident",
         "items": [
           {
             "title": "AI Studio, Membership Login and Proposal PDF Download Issues",
             "what": "We are aware of an issue affecting AI Studio. Membership login and image uploads were previously unavailable in Production, but this issue has now been resolved. Proposal PDF downloads are still failing. Our team is investigating the issue.",
             "source": "https://status.gohighlevel.com"
-          },
-          {
-            "date": "15 Dec",
-            "published": "2026-12-15T18:43:06+00:00",
-            "title": "Internal Notifications: Now notify Users dynamically",
-            "what": "You can now send internal notifications dynamically using a User custom field or another field or value containing a valid user ID, including values from a webhook or previous workflow step.",
-            "source": "https://ideas.gohighlevel.com/announcements/internal-notifications-now-notify-users-dynamically"
           }
         ]
       },
@@ -911,5 +917,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "c081388305b41a89"
+  "content_hash": "700edefc98f8d6ff"
 }
