@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:30:36.715339+00:00",
+  "generated_at": "2026-12-18T22:29:33.340245+00:00",
   "date_label": "Fri 18 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -647,7 +647,7 @@
         "items": [
           {
             "date": "18 Dec",
-            "title": "AWS Launches Z.ai's Loop-Transformer Flagship GLM 5.4 on Amazon Bedrock",
+            "title": "AWS launches Z.ai's loop-transformer flagship GLM 5.4 on Amazon Bedrock",
             "what": "Reported by MLQ.ai",
             "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDdoajF6WTI3VHFRSER4VEd3V3FPZFFTdTQ4ZDY1SzBhUTBhR0x0OEpHcHh0SDJkMldTSzFUZE5YT1hqc3AtMW9JMFMzcElfU0NIZEoycGdoVFI3X29RUzhmck45THhFc2xhdXprZm1qWld1Q0NzdHBNeFFzUEo5dDFBbzNpd3hvQUszekhXMnhla2c?oc=5"
           },
@@ -850,7 +850,7 @@
     "items": [
       {
         "vendor": "openweights",
-        "title": "AWS Launches Z.ai's Loop-Transformer Flagship GLM 5.4 on Amazon Bedrock",
+        "title": "AWS launches Z.ai's loop-transformer flagship GLM 5.4 on Amazon Bedrock",
         "date": "18 Dec",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDdoajF6WTI3VHFRSER4VEd3V3FPZFFTdTQ4ZDY1SzBhUTBhR0x0OEpHcHh0SDJkMldTSzFUZE5YT1hqc3AtMW9JMFMzcElfU0NIZEoycGdoVFI3X29RUzhmck45THhFc2xhdXprZm1qWld1Q0NzdHBNeFFzUEo5dDFBbzNpd3hvQUszekhXMnhla2c?oc=5",
         "what": "Reported by MLQ.ai",
@@ -947,5 +947,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "17cd0213c1183c36"
+  "content_hash": "312b8767d9e1365b"
 }
