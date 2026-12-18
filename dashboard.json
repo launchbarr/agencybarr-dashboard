@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:41:42.334201+00:00",
+  "generated_at": "2026-12-18T19:40:19.500550+00:00",
   "date_label": "Fri 18 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -647,6 +647,18 @@
         "items": [
           {
             "date": "18 Dec",
+            "title": "AWS Launches Z.ai's Loop-Transformer Flagship GLM 5.4 on Amazon Bedrock",
+            "what": "Reported by MLQ.ai",
+            "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDdoajF6WTI3VHFRSER4VEd3V3FPZFFTdTQ4ZDY1SzBhUTBhR0x0OEpHcHh0SDJkMldTSzFUZE5YT1hqc3AtMW9JMFMzcElfU0NIZEoycGdoVFI3X29RUzhmck45THhFc2xhdXprZm1qWld1Q0NzdHBNeFFzUEo5dDFBbzNpd3hvQUszekhXMnhla2c?oc=5"
+          },
+          {
+            "date": "18 Dec",
+            "title": "Introducing GLM 5.4 on Amazon Bedrock",
+            "what": "Reported by Services",
+            "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5"
+          },
+          {
+            "date": "18 Dec",
             "title": "Introducing Gemini Helium",
             "what": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
             "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
@@ -668,15 +680,9 @@
             "title": "Introducing GPT-Live-1.2 with full-duplex video",
             "what": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
             "source": "https://openai.com/index/introducing-gpt-live-1-2"
-          },
-          {
-            "date": "18 Dec",
-            "title": "Mistral releases NemoChonk Nano 95B A7B model with open weights",
-            "what": "Reported by TechGig",
-            "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS3g3MzVpdHZSZUtVQ0U3azFZalhjcDB0UGZwNlk3LTJzUEExQmZ1YmVCRTJlUDZROWNydHZQRnltVUcyNzhDc1hIN3A0dkNsbURvR2Vtbi1rWi1uV0s2TzVQWlFlV3JYTG9VYkxSY0plSTViY193U3lhNkxrbUJQaEFlLTd3UFlmaFlyMnZDMi1ydFVrM1JLNEMwYWlhR2ZlMzdJTXRLY0xzVGJya2JqSlBXdGZULV9KaGtsS3RHeGJrYTRxdC1fNW1aZ1JiVmVzbUFkYmExV1hvOXhkbUdn0gGoAUFVX3lxTFA0OWpOYmJFbGwyd2hJSjFacHZNQ0xKRzIyRVRuZzJfUDEyNVgxMFVDdk9NbjlLX0V3S1g4T05VV0p3UXRKenQxMzd4ZlFTaWhfUzdjS2tXME91bWczZXlUbUhwbW1fM1k0a0gtRGhHUGNDVVRWeC00VlVjR252OTk3MTdid29naEZsX0tyeXdocjhUb2VOOEJ1WkdSWFBrWnhYUDlkT2Y5Zw?oc=5"
           }
         ],
-        "count": 5
+        "count": 6
       }
     ]
   },
@@ -837,6 +843,22 @@
     ],
     "items": [
       {
+        "vendor": "openweights",
+        "title": "AWS Launches Z.ai's Loop-Transformer Flagship GLM 5.4 on Amazon Bedrock",
+        "date": "18 Dec",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDdoajF6WTI3VHFRSER4VEd3V3FPZFFTdTQ4ZDY1SzBhUTBhR0x0OEpHcHh0SDJkMldTSzFUZE5YT1hqc3AtMW9JMFMzcElfU0NIZEoycGdoVFI3X29RUzhmck45THhFc2xhdXprZm1qWld1Q0NzdHBNeFFzUEo5dDFBbzNpd3hvQUszekhXMnhla2c?oc=5",
+        "what": "Reported by MLQ.ai",
+        "sort": "2026-12-18T19:21:04+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Introducing GLM 5.4 on Amazon Bedrock",
+        "date": "18 Dec",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5",
+        "what": "Reported by Services",
+        "sort": "2026-12-18T19:10:24+00:00"
+      },
+      {
         "vendor": "google",
         "title": "Introducing Gemini Helium",
         "date": "18 Dec",
@@ -867,22 +889,6 @@
         "url": "https://openai.com/index/introducing-gpt-live-1-2",
         "what": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
         "sort": "2026-12-18T08:00:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral releases NemoChonk Nano 95B A7B model with open weights",
-        "date": "18 Dec",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS3g3MzVpdHZSZUtVQ0U3azFZalhjcDB0UGZwNlk3LTJzUEExQmZ1YmVCRTJlUDZROWNydHZQRnltVUcyNzhDc1hIN3A0dkNsbURvR2Vtbi1rWi1uV0s2TzVQWlFlV3JYTG9VYkxSY0plSTViY193U3lhNkxrbUJQaEFlLTd3UFlmaFlyMnZDMi1ydFVrM1JLNEMwYWlhR2ZlMzdJTXRLY0xzVGJya2JqSlBXdGZULV9KaGtsS3RHeGJrYTRxdC1fNW1aZ1JiVmVzbUFkYmExV1hvOXhkbUdn0gGoAUFVX3lxTFA0OWpOYmJFbGwyd2hJSjFacHZNQ0xKRzIyRVRuZzJfUDEyNVgxMFVDdk9NbjlLX0V3S1g4T05VV0p3UXRKenQxMzd4ZlFTaWhfUzdjS2tXME91bWczZXlUbUhwbW1fM1k0a0gtRGhHUGNDVVRWeC00VlVjR252OTk3MTdid29naEZsX0tyeXdocjhUb2VOOEJ1WkdSWFBrWnhYUDlkT2Y5Zw?oc=5",
-        "what": "Reported by TechGig",
-        "sort": "2026-12-18T02:26:49+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral Releases Two Open-Weight AI Models, Nano and Flash 5: how 7 outlets framed it",
-        "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWWptaE5jZWFZdXktTVNhNFhfZGRLSDRIZUhCdHBYTVRhckVsT2YwRFVzWmtnUVNNVmpNUGxXdk9SMnlCV3JGRDFOX0JINndLQ2VKcHAyaWxkbVN5V0VOXzRoczlsSHpjVmc3b0hDQTJTd094RzBzSGx5WklaemtYMFp0ajZUa1hkaGV5LWh1cU1oOGlMWjVwbS10YWtjOFdJaHhRWnMxTEl4dWlhZ0gxNkgzZjVRaW1VOEFJaElfYmlOQlBwRUJSR2Z1SXJ4QQ?oc=5",
-        "what": "Reported by NewsCord",
-        "sort": "2026-12-17T20:38:00+00:00"
       },
       {
         "vendor": "google",
@@ -935,5 +941,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "1a26782def01c4e8"
+  "content_hash": "1b184691da25e487"
 }
