@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:33:08.446220+00:00",
+  "generated_at": "2026-12-18T17:32:54.000735+00:00",
   "date_label": "Fri 18 Dec",
   "greeting": "Morning",
   "status": {
@@ -647,6 +647,12 @@
         "items": [
           {
             "date": "18 Dec",
+            "title": "Introducing Gemini Helium",
+            "what": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+          },
+          {
+            "date": "18 Dec",
             "title": "Mistral challenges China's dominance in open AI: the company releases two new models Nano and Flash 5",
             "what": "Reported by dev.ua",
             "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3ZsQmJlTUpKRzJpbkZOS1hibkxZc1FVcUFZVk16bUw4Z083OGcyYlRyaVdzcWx0NzFQbXdrLWdoVjVwVzZsNHhlMUVER1VQaFMtdnlicHlUMUY4U2RYUEktSzNmbHlWNTJhMDF6T1R4THRvbld2ZHRUeWxVVmJOSzA0TUJWLTdjRnRGa1lBZjYzZXBxZVhlOTVkQlJkdDA?oc=5"
@@ -670,7 +676,7 @@
             "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS3g3MzVpdHZSZUtVQ0U3azFZalhjcDB0UGZwNlk3LTJzUEExQmZ1YmVCRTJlUDZROWNydHZQRnltVUcyNzhDc1hIN3A0dkNsbURvR2Vtbi1rWi1uV0s2TzVQWlFlV3JYTG9VYkxSY0plSTViY193U3lhNkxrbUJQaEFlLTd3UFlmaFlyMnZDMi1ydFVrM1JLNEMwYWlhR2ZlMzdJTXRLY0xzVGJya2JqSlBXdGZULV9KaGtsS3RHeGJrYTRxdC1fNW1aZ1JiVmVzbUFkYmExV1hvOXhkbUdn0gGoAUFVX3lxTFA0OWpOYmJFbGwyd2hJSjFacHZNQ0xKRzIyRVRuZzJfUDEyNVgxMFVDdk9NbjlLX0V3S1g4T05VV0p3UXRKenQxMzd4ZlFTaWhfUzdjS2tXME91bWczZXlUbUhwbW1fM1k0a0gtRGhHUGNDVVRWeC00VlVjR252OTk3MTdid29naEZsX0tyeXdocjhUb2VOOEJ1WkdSWFBrWnhYUDlkT2Y5Zw?oc=5"
           }
         ],
-        "count": 4
+        "count": 5
       }
     ]
   },
@@ -831,6 +837,14 @@
     ],
     "items": [
       {
+        "vendor": "google",
+        "title": "Introducing Gemini Helium",
+        "date": "18 Dec",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "what": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+        "sort": "2026-12-18T16:00:00+00:00"
+      },
+      {
         "vendor": "openweights",
         "title": "Mistral challenges China's dominance in open AI: the company releases two new models Nano and Flash 5",
         "date": "18 Dec",
@@ -866,9 +880,9 @@
         "vendor": "openweights",
         "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
         "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVUZpbndqdVBnd1A4OXpPdk12ZWMzUTMzY3RQMDNvSDc1Nnd4MWpTa3VONjduVm95OGpFell3MUdwZTRNVkxKVm82eW96VDJvaDhtYi1oTUtRS2t1UUpGTlJFTzJ5dTFBcGVGeVZWdEtzT24wZGcxeWJPLTktSnhBNFBwc1loOUxnemF6SFp6NHJkYjFLQ2I2Xy1rTVhNeGdUc0loV3JHSlprLVpXbjNDcHE0dWtOTDVXOS14WkI3eDJJT2tPaGIxZHNTMXMwUnNZTElN?oc=5",
-        "what": "Reported by IndyStar",
-        "sort": "2026-12-17T21:08:14+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSzlKa2ZIRzRNbU5HUjM5MnRlaC1HWGxWRno4ekNSVjlBb3NxYjNadThKNHVyNERXQWoycXMzd1NlQjdKODByWUwyNW14Sk82bURLcmxKenZLZ09vTl9KMDBEQ1ZkZVRNSGk3aGtqSTBWenNTWXNNRFA0eS0yWFp4dGhPdXZwQmhHUmg5ck1rMFpxWHhTTzN0V1gwODBaVlRMQzlZWFV2N3IxTDdSOTV3d3VGY2FNaXVsNEhIczRaSXh1c3FxUFBjQWlZUFVTOHRtYzZHSWpoTQ?oc=5",
+        "what": "Reported by News",
+        "sort": "2026-12-17T21:12:04+00:00"
       },
       {
         "vendor": "google",
@@ -877,14 +891,6 @@
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
         "what": "Today, we\u2019re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real",
         "sort": "2026-12-16T20:00:00+00:00"
-      },
-      {
-        "vendor": "google",
-        "title": "Advancing frontier cyber defense with Gemini Titanium",
-        "date": "16 Dec",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-        "what": "Gemini Titanium is our frontier cybersecurity model with state-of-the",
-        "sort": "2026-12-16T16:00:00+00:00"
       },
       {
         "vendor": "anthropic",
@@ -929,5 +935,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "a52d69e9342b12a0"
+  "content_hash": "536b57971a7fc344"
 }
