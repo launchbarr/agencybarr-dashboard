@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:46:33.266669+00:00",
+  "generated_at": "2026-12-18T09:43:00.211014+00:00",
   "date_label": "Fri 18 Dec",
   "greeting": "Morning",
   "status": {
@@ -634,12 +634,18 @@
         "items": [
           {
             "date": "18 Dec",
+            "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllid9IBgwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllidw?oc=5"
+          },
+          {
+            "date": "18 Dec",
             "title": "Mistral releases NemoChonk Nano 95B A7B model with open weights",
             "what": "Reported by TechGig",
             "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS3g3MzVpdHZSZUtVQ0U3azFZalhjcDB0UGZwNlk3LTJzUEExQmZ1YmVCRTJlUDZROWNydHZQRnltVUcyNzhDc1hIN3A0dkNsbURvR2Vtbi1rWi1uV0s2TzVQWlFlV3JYTG9VYkxSY0plSTViY193U3lhNkxrbUJQaEFlLTd3UFlmaFlyMnZDMi1ydFVrM1JLNEMwYWlhR2ZlMzdJTXRLY0xzVGJya2JqSlBXdGZULV9KaGtsS3RHeGJrYTRxdC1fNW1aZ1JiVmVzbUFkYmExV1hvOXhkbUdn0gGoAUFVX3lxTFA0OWpOYmJFbGwyd2hJSjFacHZNQ0xKRzIyRVRuZzJfUDEyNVgxMFVDdk9NbjlLX0V3S1g4T05VV0p3UXRKenQxMzd4ZlFTaWhfUzdjS2tXME91bWczZXlUbUhwbW1fM1k0a0gtRGhHUGNDVVRWeC00VlVjR252OTk3MTdid29naEZsX0tyeXdocjhUb2VOOEJ1WkdSWFBrWnhYUDlkT2Y5Zw?oc=5"
           }
         ],
-        "count": 1
+        "count": 2
       }
     ]
   },
@@ -801,6 +807,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+        "date": "18 Dec",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllid9IBgwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllidw?oc=5",
+        "what": "",
+        "sort": "2026-12-18T08:24:50+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Mistral releases NemoChonk Nano 95B A7B model with open weights",
         "date": "18 Dec",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS3g3MzVpdHZSZUtVQ0U3azFZalhjcDB0UGZwNlk3LTJzUEExQmZ1YmVCRTJlUDZROWNydHZQRnltVUcyNzhDc1hIN3A0dkNsbURvR2Vtbi1rWi1uV0s2TzVQWlFlV3JYTG9VYkxSY0plSTViY193U3lhNkxrbUJQaEFlLTd3UFlmaFlyMnZDMi1ydFVrM1JLNEMwYWlhR2ZlMzdJTXRLY0xzVGJya2JqSlBXdGZULV9KaGtsS3RHeGJrYTRxdC1fNW1aZ1JiVmVzbUFkYmExV1hvOXhkbUdn0gGoAUFVX3lxTFA0OWpOYmJFbGwyd2hJSjFacHZNQ0xKRzIyRVRuZzJfUDEyNVgxMFVDdk9NbjlLX0V3S1g4T05VV0p3UXRKenQxMzd4ZlFTaWhfUzdjS2tXME91bWczZXlUbUhwbW1fM1k0a0gtRGhHUGNDVVRWeC00VlVjR252OTk3MTdid29naEZsX0tyeXdocjhUb2VOOEJ1WkdSWFBrWnhYUDlkT2Y5Zw?oc=5",
@@ -811,9 +825,9 @@
         "vendor": "openweights",
         "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
         "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSzlKa2ZIRzRNbU5HUjM5MnRlaC1HWGxWRno4ekNSVjlBb3NxYjNadThKNHVyNERXQWoycXMzd1NlQjdKODByWUwyNW14Sk82bURLcmxKenZLZ09vTl9KMDBEQ1ZkZVRNSGk3aGtqSTBWenNTWXNNRFA0eS0yWFp4dGhPdXZwQmhHUmg5ck1rMFpxWHhTTzN0V1gwODBaVlRMQzlZWFV2N3IxTDdSOTV3d3VGY2FNaXVsNEhIczRaSXh1c3FxUFBjQWlZUFVTOHRtYzZHSWpoTQ?oc=5",
-        "what": "Reported by News",
-        "sort": "2026-12-17T21:12:04+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVUZpbndqdVBnd1A4OXpPdk12ZWMzUTMzY3RQMDNvSDc1Nnd4MWpTa3VONjduVm95OGpFell3MUdwZTRNVkxKVm82eW96VDJvaDhtYi1oTUtRS2t1UUpGTlJFTzJ5dTFBcGVGeVZWdEtzT24wZGcxeWJPLTktSnhBNFBwc1loOUxnemF6SFp6NHJkYjFLQ2I2Xy1rTVhNeGdUc0loV3JHSlprLVpXbjNDcHE0dWtOTDVXOS14WkI3eDJJT2tPaGIxZHNTMXMwUnNZTElN?oc=5",
+        "what": "Reported by IndyStar",
+        "sort": "2026-12-17T21:08:14+00:00"
       },
       {
         "vendor": "openweights",
@@ -822,14 +836,6 @@
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWWptaE5jZWFZdXktTVNhNFhfZGRLSDRIZUhCdHBYTVRhckVsT2YwRFVzWmtnUVNNVmpNUGxXdk9SMnlCV3JGRDFOX0JINndLQ2VKcHAyaWxkbVN5V0VOXzRoczlsSHpjVmc3b0hDQTJTd094RzBzSGx5WklaemtYMFp0ajZUa1hkaGV5LWh1cU1oOGlMWjVwbS10YWtjOFdJaHhRWnMxTEl4dWlhZ0gxNkgzZjVRaW1VOEFJaElfYmlOQlBwRUJSR2Z1SXJ4QQ?oc=5",
         "what": "Reported by NewsCord",
         "sort": "2026-12-17T20:38:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models",
-        "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFlZLUdIdWgwV2o4bzEwelFHcGVyOUFjM2otNzJnZXVyWHV3ZjhKZ0paQUtfMS1wMW9kMGxjdlFEY1VSM3cxNHUwVjlXbC0wd3Jwb1piOC1Pc0thRkxIUzNKS2IweTVyeVNGV3dRdEJLUnhURFFPbWdqSjlyLV95N1ZIQmVNcXZNemE1YnZpS3B0YTN4bDdYYlB4ZElraGtsR29jNGk4U3gtRkRWbVE0?oc=5",
-        "what": "Reported by SiliconANGLE",
-        "sort": "2026-12-17T20:25:00+00:00"
       },
       {
         "vendor": "google",
@@ -898,5 +904,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "a3a79b0025c643f1"
+  "content_hash": "a5f997c2f97c4406"
 }
