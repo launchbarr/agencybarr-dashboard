@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T03:42:40.785876+00:00",
-  "date_label": "Thu 17 Dec",
-  "greeting": "Evening",
+  "generated_at": "2026-12-18T06:51:00.534487+00:00",
+  "date_label": "Fri 18 Dec",
+  "greeting": "Morning",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -619,57 +619,8 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [
-          {
-            "date": "17 Dec",
-            "title": "\u2328\ufe0f Conversations: Customize Enter Key Behavior For Sending Messages",
-            "what": "Ever pressed Enter to start a new line and sent your reply before you were done? You can now decide whether Enter sends your message or starts a new line.",
-            "source": "https://ideas.gohighlevel.com/announcements/conversations-customize-enter-key-behavior-for-sending-messages"
-          },
-          {
-            "date": "17 Dec",
-            "title": "A Simpler Way to Add Tools in the AI Agent Action",
-            "what": "Adding tools to the AI Agent Action in workflows just got a lot simpler. Tick the tools you want, let the AI decide the values, and add them all with one click. Fewer clicks, fewer forms, and every tool you add is ready to use.",
-            "source": "https://ideas.gohighlevel.com/announcements/a-simpler-way-to-add-tools-in-the-ai-agent-action"
-          },
-          {
-            "date": "17 Dec",
-            "title": "WhatsApp message rates update for January 1, 2027",
-            "what": "Meta is updating its WhatsApp rate card on January 1, 2027 . Only three markets change: messages to India and Indonesia get cheaper, and utility and service messages to Colombia go up.",
-            "source": "https://ideas.gohighlevel.com/announcements/whatsapp-message-rates-update-for-january-1-2027"
-          },
-          {
-            "date": "17 Dec",
-            "title": "Help desk now in Labs",
-            "what": "HighLevel\u2019s own Help desk (ticketing) product, moves from private beta to Labs today.",
-            "source": "https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs"
-          },
-          {
-            "date": "17 Dec",
-            "title": "Meta Conversion API: Custom Events, Event Source URL & Event ID",
-            "what": "What\u2019s New?",
-            "source": "https://ideas.gohighlevel.com/announcements/meta-conversion-api-custom-events-event-source-url-event-id"
-          },
-          {
-            "date": "17 Dec",
-            "title": "Geo Permissions: Manage Where Your Business Can Call and Text",
-            "what": "Know exactly which countries your sub-accounts can communicate to, and block the rest",
-            "source": "https://ideas.gohighlevel.com/announcements/geo-permissions-manage-where-your-business-can-call-and-text"
-          },
-          {
-            "date": "17 Dec",
-            "title": "\u2728 Style Your Website Widgets With AI or Your Own CSS [Founder&apos;s Plan Exclusive]",
-            "what": "Restyle your website widgets just by describing the change! \u2728 The website widget builder now has Custom CSS under Look. Tell Style with AI what you want and it writes the CSS for you, or edit the CSS yourself. \u2728 What's New?",
-            "source": "https://ideas.gohighlevel.com/announcements/style-your-website-widgets-with-ai-or-your-own-css-founders-plan-exclusive"
-          },
-          {
-            "date": "17 Dec",
-            "title": "\ud83d\udecd\ufe0f Guests Can Now Order and Browse Your Full Menu on Any Website [Founder&apos;s Plan Exclusive]",
-            "what": "Your menu and online ordering, right on your own website! \ud83d\udecd\ufe0f The Order online and Menu website widgets now show your full menu and online ordering inside the website you already have, like WordPress, Wix or Squarespace.",
-            "source": "https://ideas.gohighlevel.com/announcements/guests-can-now-order-and-browse-your-full-menu-on-any-website-founders-plan-excl"
-          }
-        ],
-        "count": 8
+        "items": [],
+        "count": 0
       },
       {
         "key": "client",
@@ -682,25 +633,13 @@
         "label": "Releases",
         "items": [
           {
-            "date": "17 Dec",
-            "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
-            "what": "Reported by News",
-            "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSzlKa2ZIRzRNbU5HUjM5MnRlaC1HWGxWRno4ekNSVjlBb3NxYjNadThKNHVyNERXQWoycXMzd1NlQjdKODByWUwyNW14Sk82bURLcmxKenZLZ09vTl9KMDBEQ1ZkZVRNSGk3aGtqSTBWenNTWXNNRFA0eS0yWFp4dGhPdXZwQmhHUmg5ck1rMFpxWHhTTzN0V1gwODBaVlRMQzlZWFV2N3IxTDdSOTV3d3VGY2FNaXVsNEhIczRaSXh1c3FxUFBjQWlZUFVTOHRtYzZHSWpoTQ?oc=5"
-          },
-          {
-            "date": "17 Dec",
-            "title": "Mistral Releases Two Open-Weight AI Models, Nano and Flash 5: how 7 outlets framed it",
-            "what": "Reported by NewsCord",
-            "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWWptaE5jZWFZdXktTVNhNFhfZGRLSDRIZUhCdHBYTVRhckVsT2YwRFVzWmtnUVNNVmpNUGxXdk9SMnlCV3JGRDFOX0JINndLQ2VKcHAyaWxkbVN5V0VOXzRoczlsSHpjVmc3b0hDQTJTd094RzBzSGx5WklaemtYMFp0ajZUa1hkaGV5LWh1cU1oOGlMWjVwbS10YWtjOFdJaHhRWnMxTEl4dWlhZ0gxNkgzZjVRaW1VOEFJaElfYmlOQlBwRUJSR2Z1SXJ4QQ?oc=5"
-          },
-          {
-            "date": "17 Dec",
-            "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models",
-            "what": "Reported by SiliconANGLE",
-            "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFlZLUdIdWgwV2o4bzEwelFHcGVyOUFjM2otNzJnZXVyWHV3ZjhKZ0paQUtfMS1wMW9kMGxjdlFEY1VSM3cxNHUwVjlXbC0wd3Jwb1piOC1Pc0thRkxIUzNKS2IweTVyeVNGV3dRdEJLUnhURFFPbWdqSjlyLV95N1ZIQmVNcXZNemE1YnZpS3B0YTN4bDdYYlB4ZElraGtsR29jNGk4U3gtRkRWbVE0?oc=5"
+            "date": "18 Dec",
+            "title": "Mistral releases NemoChonk Nano 95B A7B model with open weights",
+            "what": "Reported by TechGig",
+            "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS3g3MzVpdHZSZUtVQ0U3azFZalhjcDB0UGZwNlk3LTJzUEExQmZ1YmVCRTJlUDZROWNydHZQRnltVUcyNzhDc1hIN3A0dkNsbURvR2Vtbi1rWi1uV0s2TzVQWlFlV3JYTG9VYkxSY0plSTViY193U3lhNkxrbUJQaEFlLTd3UFlmaFlyMnZDMi1ydFVrM1JLNEMwYWlhR2ZlMzdJTXRLY0xzVGJya2JqSlBXdGZULV9KaGtsS3RHeGJrYTRxdC1fNW1aZ1JiVmVzbUFkYmExV1hvOXhkbUdn0gGoAUFVX3lxTFA0OWpOYmJFbGwyd2hJSjFacHZNQ0xKRzIyRVRuZzJfUDEyNVgxMFVDdk9NbjlLX0V3S1g4T05VV0p3UXRKenQxMzd4ZlFTaWhfUzdjS2tXME91bWczZXlUbUhwbW1fM1k0a0gtRGhHUGNDVVRWeC00VlVjR252OTk3MTdid29naEZsX0tyeXdocjhUb2VOOEJ1WkdSWFBrWnhYUDlkT2Y5Zw?oc=5"
           }
         ],
-        "count": 3
+        "count": 1
       }
     ]
   },
@@ -872,9 +811,9 @@
         "vendor": "openweights",
         "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
         "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSzlKa2ZIRzRNbU5HUjM5MnRlaC1HWGxWRno4ekNSVjlBb3NxYjNadThKNHVyNERXQWoycXMzd1NlQjdKODByWUwyNW14Sk82bURLcmxKenZLZ09vTl9KMDBEQ1ZkZVRNSGk3aGtqSTBWenNTWXNNRFA0eS0yWFp4dGhPdXZwQmhHUmg5ck1rMFpxWHhTTzN0V1gwODBaVlRMQzlZWFV2N3IxTDdSOTV3d3VGY2FNaXVsNEhIczRaSXh1c3FxUFBjQWlZUFVTOHRtYzZHSWpoTQ?oc=5",
-        "what": "Reported by News",
-        "sort": "2026-12-17T21:12:04+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVUZpbndqdVBnd1A4OXpPdk12ZWMzUTMzY3RQMDNvSDc1Nnd4MWpTa3VONjduVm95OGpFell3MUdwZTRNVkxKVm82eW96VDJvaDhtYi1oTUtRS2t1UUpGTlJFTzJ5dTFBcGVGeVZWdEtzT24wZGcxeWJPLTktSnhBNFBwc1loOUxnemF6SFp6NHJkYjFLQ2I2Xy1rTVhNeGdUc0loV3JHSlprLVpXbjNDcHE0dWtOTDVXOS14WkI3eDJJT2tPaGIxZHNTMXMwUnNZTElN?oc=5",
+        "what": "Reported by IndyStar",
+        "sort": "2026-12-17T21:08:14+00:00"
       },
       {
         "vendor": "openweights",
@@ -959,5 +898,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "e61715a5067032ee"
+  "content_hash": "ec93233814783d8d"
 }
