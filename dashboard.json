@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T19:40:19.500550+00:00",
+  "generated_at": "2026-12-18T20:31:20.311796+00:00",
   "date_label": "Fri 18 Dec",
   "greeting": "Afternoon",
   "status": {
-    "state": "ok",
-    "label": "Online",
+    "state": "degraded",
+    "label": "Degraded",
     "open_incidents": 0
   },
   "sources": [
@@ -366,12 +366,12 @@
       "name": "CoPilot",
       "status_url": "https://realwave.com",
       "logo": "logos/realwave.png",
-      "state": "ok",
+      "state": "degraded",
       "self": "Real Wave",
       "children": [
         {
           "name": "OpenAI",
-          "state": "ok",
+          "state": "degraded",
           "external": true,
           "status_url": "https://status.openai.com",
           "children": [
@@ -381,7 +381,7 @@
             },
             {
               "name": "Responses",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Agents",
@@ -405,7 +405,7 @@
             },
             {
               "name": "Batch",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Audio",
@@ -474,12 +474,12 @@
       "name": "Directory",
       "status_url": "https://localdirectory.ai",
       "logo": "logos/directory.png",
-      "state": "ok",
+      "state": "degraded",
       "self": "Local Directory AI",
       "children": [
         {
           "name": "OpenAI",
-          "state": "ok",
+          "state": "degraded",
           "external": true,
           "status_url": "https://status.openai.com",
           "children": [
@@ -489,7 +489,7 @@
             },
             {
               "name": "Responses",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Agents",
@@ -513,7 +513,7 @@
             },
             {
               "name": "Batch",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Audio",
@@ -665,6 +665,12 @@
           },
           {
             "date": "18 Dec",
+            "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+            "what": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify\u2026",
+            "source": "https://openai.com/index/human-oversight-of-ai-research"
+          },
+          {
+            "date": "18 Dec",
             "title": "Mistral challenges China's dominance in open AI: the company releases two new models Nano and Flash 5",
             "what": "Reported by dev.ua",
             "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3ZsQmJlTUpKRzJpbkZOS1hibkxZc1FVcUFZVk16bUw4Z083OGcyYlRyaVdzcWx0NzFQbXdrLWdoVjVwVzZsNHhlMUVER1VQaFMtdnlicHlUMUY4U2RYUEktSzNmbHlWNTJhMDF6T1R4THRvbld2ZHRUeWxVVmJOSzA0TUJWLTdjRnRGa1lBZjYzZXBxZVhlOTVkQlJkdDA?oc=5"
@@ -682,7 +688,7 @@
             "source": "https://openai.com/index/introducing-gpt-live-1-2"
           }
         ],
-        "count": 6
+        "count": 7
       }
     ]
   },
@@ -867,6 +873,14 @@
         "sort": "2026-12-18T16:00:00+00:00"
       },
       {
+        "vendor": "openai",
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "date": "18 Dec",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
+        "what": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify\u2026",
+        "sort": "2026-12-18T11:30:00+00:00"
+      },
+      {
         "vendor": "openweights",
         "title": "Mistral challenges China's dominance in open AI: the company releases two new models Nano and Flash 5",
         "date": "18 Dec",
@@ -929,17 +943,9 @@
         "url": "https://www.anthropic.com/news/risk-report-updates",
         "what": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
         "sort": "2026-12-15T19:04:52.121000+00:00"
-      },
-      {
-        "vendor": "openai",
-        "title": "How Meesho lets AI clear low-risk pull requests",
-        "date": "15 Dec",
-        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-        "what": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher",
-        "sort": "2026-12-15T08:00:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "1b184691da25e487"
+  "content_hash": "55adf16ab3b59a8c"
 }
