@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T20:31:20.311796+00:00",
+  "generated_at": "2026-12-18T21:30:36.715339+00:00",
   "date_label": "Fri 18 Dec",
   "greeting": "Afternoon",
   "status": {
-    "state": "degraded",
-    "label": "Degraded",
+    "state": "ok",
+    "label": "Online",
     "open_incidents": 0
   },
   "sources": [
@@ -366,12 +366,12 @@
       "name": "CoPilot",
       "status_url": "https://realwave.com",
       "logo": "logos/realwave.png",
-      "state": "degraded",
+      "state": "ok",
       "self": "Real Wave",
       "children": [
         {
           "name": "OpenAI",
-          "state": "degraded",
+          "state": "ok",
           "external": true,
           "status_url": "https://status.openai.com",
           "children": [
@@ -381,7 +381,7 @@
             },
             {
               "name": "Responses",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Agents",
@@ -405,7 +405,7 @@
             },
             {
               "name": "Batch",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Audio",
@@ -474,12 +474,12 @@
       "name": "Directory",
       "status_url": "https://localdirectory.ai",
       "logo": "logos/directory.png",
-      "state": "degraded",
+      "state": "ok",
       "self": "Local Directory AI",
       "children": [
         {
           "name": "OpenAI",
-          "state": "degraded",
+          "state": "ok",
           "external": true,
           "status_url": "https://status.openai.com",
           "children": [
@@ -489,7 +489,7 @@
             },
             {
               "name": "Responses",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Agents",
@@ -513,7 +513,7 @@
             },
             {
               "name": "Batch",
-              "state": "degraded"
+              "state": "ok"
             },
             {
               "name": "Audio",
@@ -653,7 +653,7 @@
           },
           {
             "date": "18 Dec",
-            "title": "Introducing GLM 5.4 on Amazon Bedrock",
+            "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services",
             "what": "Reported by Services",
             "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5"
           },
@@ -671,15 +671,15 @@
           },
           {
             "date": "18 Dec",
-            "title": "Mistral challenges China's dominance in open AI: the company releases two new models Nano and Flash 5",
-            "what": "Reported by dev.ua",
-            "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3ZsQmJlTUpKRzJpbkZOS1hibkxZc1FVcUFZVk16bUw4Z083OGcyYlRyaVdzcWx0NzFQbXdrLWdoVjVwVzZsNHhlMUVER1VQaFMtdnlicHlUMUY4U2RYUEktSzNmbHlWNTJhMDF6T1R4THRvbld2ZHRUeWxVVmJOSzA0TUJWLTdjRnRGa1lBZjYzZXBxZVhlOTVkQlJkdDA?oc=5"
+            "title": "Mistral AI Releases NemoChonk Nano And Flash Open-weight Models",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk02dGotQ0Z5c19MTnJKS212OV9aVjBtNlZZU3I0TWxqai03MTdIZ1hTTTR4RDVqSnlTT05yV0dHelJWY1lGT2VMTjhaT0dMY2hEQ0FORFVRN3kwUktubXc0aGdSbWlORlY1eEdJOXFLajhNaWZnZk52STVEUC00a29fRndmaWU4UHZUYnB6bFFXd1ZGUnc?oc=5"
           },
           {
             "date": "18 Dec",
-            "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllid9IBgwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllidw?oc=5"
+            "title": "Mistral challenges China's dominance in open AI: the company releases two new models Nano and Flash 5",
+            "what": "Reported by dev.ua",
+            "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3ZsQmJlTUpKRzJpbkZOS1hibkxZc1FVcUFZVk16bUw4Z083OGcyYlRyaVdzcWx0NzFQbXdrLWdoVjVwVzZsNHhlMUVER1VQaFMtdnlicHlUMUY4U2RYUEktSzNmbHlWNTJhMDF6T1R4THRvbld2ZHRUeWxVVmJOSzA0TUJWLTdjRnRGa1lBZjYzZXBxZVhlOTVkQlJkdDA?oc=5"
           },
           {
             "date": "18 Dec",
@@ -858,7 +858,7 @@
       },
       {
         "vendor": "openweights",
-        "title": "Introducing GLM 5.4 on Amazon Bedrock",
+        "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services",
         "date": "18 Dec",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5",
         "what": "Reported by Services",
@@ -882,19 +882,19 @@
       },
       {
         "vendor": "openweights",
+        "title": "Mistral AI Releases NemoChonk Nano And Flash Open-weight Models",
+        "date": "18 Dec",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk02dGotQ0Z5c19MTnJKS212OV9aVjBtNlZZU3I0TWxqai03MTdIZ1hTTTR4RDVqSnlTT05yV0dHelJWY1lGT2VMTjhaT0dMY2hEQ0FORFVRN3kwUktubXc0aGdSbWlORlY1eEdJOXFLajhNaWZnZk52STVEUC00a29fRndmaWU4UHZUYnB6bFFXd1ZGUnc?oc=5",
+        "what": "",
+        "sort": "2026-12-18T09:41:33+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Mistral challenges China's dominance in open AI: the company releases two new models Nano and Flash 5",
         "date": "18 Dec",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3ZsQmJlTUpKRzJpbkZOS1hibkxZc1FVcUFZVk16bUw4Z083OGcyYlRyaVdzcWx0NzFQbXdrLWdoVjVwVzZsNHhlMUVER1VQaFMtdnlicHlUMUY4U2RYUEktSzNmbHlWNTJhMDF6T1R4THRvbld2ZHRUeWxVVmJOSzA0TUJWLTdjRnRGa1lBZjYzZXBxZVhlOTVkQlJkdDA?oc=5",
         "what": "Reported by dev.ua",
         "sort": "2026-12-18T08:32:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
-        "date": "18 Dec",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllid9IBgwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllidw?oc=5",
-        "what": "",
-        "sort": "2026-12-18T08:24:50+00:00"
       },
       {
         "vendor": "openai",
@@ -947,5 +947,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "55adf16ab3b59a8c"
+  "content_hash": "17cd0213c1183c36"
 }
