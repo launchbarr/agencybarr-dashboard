@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:43:00.211014+00:00",
+  "generated_at": "2026-12-18T10:40:12.369323+00:00",
   "date_label": "Fri 18 Dec",
   "greeting": "Morning",
   "status": {
@@ -619,8 +619,15 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "18 Dec",
+            "title": "Workflows API & MCP Now in Labs \u2013 Turn It On Yourself and Let AI Build Your Workflows",
+            "what": "You can now turn on the Workflows API and workflows in the LeadConnector MCP server yourself. Both are in Labs: switch them on in Settings \u2192 Labs, with no request form and no wait.",
+            "source": "https://ideas.gohighlevel.com/announcements/workflows-api-mcp-now-in-labs-turn-it-on-yourself-and-let-ai-build-your-workflow"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "client",
@@ -653,6 +660,19 @@
     "window": "Last 7 days",
     "summary": "3 incident, 10 changes",
     "days": [
+      {
+        "date": "18 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "18 Dec",
+            "published": "2026-12-18T10:13:02+00:00",
+            "title": "Workflows API & MCP Now in Labs \u2013 Turn It On Yourself and Let AI Build Your Workflows",
+            "what": "You can now turn on the Workflows API and workflows in the LeadConnector MCP server yourself. Both are in Labs: switch them on in Settings \u2192 Labs, with no request form and no wait.",
+            "source": "https://ideas.gohighlevel.com/announcements/workflows-api-mcp-now-in-labs-turn-it-on-yourself-and-let-ai-build-your-workflow"
+          }
+        ]
+      },
       {
         "date": "17 Dec",
         "kind": "changes",
@@ -725,13 +745,6 @@
             "title": "\ud83d\udcdd Guests Can Now Add Order Notes at Checkout [Founder&apos;s Plan Exclusive]",
             "what": "Let guests tell you exactly what they need, right at checkout! \ud83d\udcdd Your restaurant website's checkout now has an Additional notes box.",
             "source": "https://ideas.gohighlevel.com/announcements/guests-can-now-add-order-notes-at-checkout-founders-plan-exclusive"
-          },
-          {
-            "date": "16 Dec",
-            "published": "2026-12-16T18:52:48+00:00",
-            "title": "Video Testimonials Auto Stitching \u2728",
-            "what": "We\u2019re making video testimonials easier to consume and repurpose with automatic video stitching and downloadable transcripts. \u2728 What\u2019s New?",
-            "source": "https://ideas.gohighlevel.com/announcements/video-testimonials-auto-stitching"
           }
         ]
       },
@@ -825,9 +838,9 @@
         "vendor": "openweights",
         "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
         "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVUZpbndqdVBnd1A4OXpPdk12ZWMzUTMzY3RQMDNvSDc1Nnd4MWpTa3VONjduVm95OGpFell3MUdwZTRNVkxKVm82eW96VDJvaDhtYi1oTUtRS2t1UUpGTlJFTzJ5dTFBcGVGeVZWdEtzT24wZGcxeWJPLTktSnhBNFBwc1loOUxnemF6SFp6NHJkYjFLQ2I2Xy1rTVhNeGdUc0loV3JHSlprLVpXbjNDcHE0dWtOTDVXOS14WkI3eDJJT2tPaGIxZHNTMXMwUnNZTElN?oc=5",
-        "what": "Reported by IndyStar",
-        "sort": "2026-12-17T21:08:14+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSzlKa2ZIRzRNbU5HUjM5MnRlaC1HWGxWRno4ekNSVjlBb3NxYjNadThKNHVyNERXQWoycXMzd1NlQjdKODByWUwyNW14Sk82bURLcmxKenZLZ09vTl9KMDBEQ1ZkZVRNSGk3aGtqSTBWenNTWXNNRFA0eS0yWFp4dGhPdXZwQmhHUmg5ck1rMFpxWHhTTzN0V1gwODBaVlRMQzlZWFV2N3IxTDdSOTV3d3VGY2FNaXVsNEhIczRaSXh1c3FxUFBjQWlZUFVTOHRtYzZHSWpoTQ?oc=5",
+        "what": "Reported by News",
+        "sort": "2026-12-17T21:12:04+00:00"
       },
       {
         "vendor": "openweights",
@@ -904,5 +917,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "a5f997c2f97c4406"
+  "content_hash": "833a16d41cc6b080"
 }
