@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:35:02.282007+00:00",
+  "generated_at": "2026-12-18T16:33:08.446220+00:00",
   "date_label": "Fri 18 Dec",
   "greeting": "Morning",
   "status": {
@@ -622,12 +622,18 @@
         "items": [
           {
             "date": "18 Dec",
-            "title": "Workflows API & MCP Now in Labs \u2013 Turn It On Yourself and Let AI Build Your Workflows",
+            "title": "Conversations: Bulk emails sent via SMTP no longer mark conversations as read",
+            "what": "When you send an email through Bulk Actions or an email campaign using SMTP, it still appears in the conversation. It no longer counts as a reply from your team.",
+            "source": "https://ideas.gohighlevel.com/announcements/conversations-bulk-emails-sent-via-smtp-no-longer-mark-conversations-as-read"
+          },
+          {
+            "date": "18 Dec",
+            "title": "Workflows API & MCP Now in Labs \u2013 Turn It On and Let AI Build Your Workflows",
             "what": "You can now turn on the Workflows API and workflows in the LeadConnector MCP server yourself. Both are in Labs: switch them on in Settings \u2192 Labs, with no request form and no wait.",
-            "source": "https://ideas.gohighlevel.com/announcements/workflows-api-mcp-now-in-labs-turn-it-on-yourself-and-let-ai-build-your-workflow"
+            "source": "https://ideas.gohighlevel.com/announcements/workflows-api-mcp-now-in-labs-turn-it-on-and-let-ai-build-your-workflows"
           }
         ],
-        "count": 1
+        "count": 2
       },
       {
         "key": "client",
@@ -641,9 +647,21 @@
         "items": [
           {
             "date": "18 Dec",
+            "title": "Mistral challenges China's dominance in open AI: the company releases two new models Nano and Flash 5",
+            "what": "Reported by dev.ua",
+            "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3ZsQmJlTUpKRzJpbkZOS1hibkxZc1FVcUFZVk16bUw4Z083OGcyYlRyaVdzcWx0NzFQbXdrLWdoVjVwVzZsNHhlMUVER1VQaFMtdnlicHlUMUY4U2RYUEktSzNmbHlWNTJhMDF6T1R4THRvbld2ZHRUeWxVVmJOSzA0TUJWLTdjRnRGa1lBZjYzZXBxZVhlOTVkQlJkdDA?oc=5"
+          },
+          {
+            "date": "18 Dec",
             "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
             "what": "",
             "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllid9IBgwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllidw?oc=5"
+          },
+          {
+            "date": "18 Dec",
+            "title": "Introducing GPT-Live-1.2 with full-duplex video",
+            "what": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+            "source": "https://openai.com/index/introducing-gpt-live-1-2"
           },
           {
             "date": "18 Dec",
@@ -652,7 +670,7 @@
             "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS3g3MzVpdHZSZUtVQ0U3azFZalhjcDB0UGZwNlk3LTJzUEExQmZ1YmVCRTJlUDZROWNydHZQRnltVUcyNzhDc1hIN3A0dkNsbURvR2Vtbi1rWi1uV0s2TzVQWlFlV3JYTG9VYkxSY0plSTViY193U3lhNkxrbUJQaEFlLTd3UFlmaFlyMnZDMi1ydFVrM1JLNEMwYWlhR2ZlMzdJTXRLY0xzVGJya2JqSlBXdGZULV9KaGtsS3RHeGJrYTRxdC1fNW1aZ1JiVmVzbUFkYmExV1hvOXhkbUdn0gGoAUFVX3lxTFA0OWpOYmJFbGwyd2hJSjFacHZNQ0xKRzIyRVRuZzJfUDEyNVgxMFVDdk9NbjlLX0V3S1g4T05VV0p3UXRKenQxMzd4ZlFTaWhfUzdjS2tXME91bWczZXlUbUhwbW1fM1k0a0gtRGhHUGNDVVRWeC00VlVjR252OTk3MTdid29naEZsX0tyeXdocjhUb2VOOEJ1WkdSWFBrWnhYUDlkT2Y5Zw?oc=5"
           }
         ],
-        "count": 2
+        "count": 4
       }
     ]
   },
@@ -666,10 +684,17 @@
         "items": [
           {
             "date": "18 Dec",
+            "published": "2026-12-18T15:48:04+00:00",
+            "title": "Conversations: Bulk emails sent via SMTP no longer mark conversations as read",
+            "what": "When you send an email through Bulk Actions or an email campaign using SMTP, it still appears in the conversation. It no longer counts as a reply from your team.",
+            "source": "https://ideas.gohighlevel.com/announcements/conversations-bulk-emails-sent-via-smtp-no-longer-mark-conversations-as-read"
+          },
+          {
+            "date": "18 Dec",
             "published": "2026-12-18T10:13:02+00:00",
-            "title": "Workflows API & MCP Now in Labs \u2013 Turn It On Yourself and Let AI Build Your Workflows",
+            "title": "Workflows API & MCP Now in Labs \u2013 Turn It On and Let AI Build Your Workflows",
             "what": "You can now turn on the Workflows API and workflows in the LeadConnector MCP server yourself. Both are in Labs: switch them on in Settings \u2192 Labs, with no request form and no wait.",
-            "source": "https://ideas.gohighlevel.com/announcements/workflows-api-mcp-now-in-labs-turn-it-on-yourself-and-let-ai-build-your-workflow"
+            "source": "https://ideas.gohighlevel.com/announcements/workflows-api-mcp-now-in-labs-turn-it-on-and-let-ai-build-your-workflows"
           }
         ]
       },
@@ -732,19 +757,6 @@
             "title": "\ud83d\udecd\ufe0f Guests Can Now Order and Browse Your Full Menu on Any Website [Founder&apos;s Plan Exclusive]",
             "what": "Your menu and online ordering, right on your own website! \ud83d\udecd\ufe0f The Order online and Menu website widgets now show your full menu and online ordering inside the website you already have, like WordPress, Wix or Squarespace.",
             "source": "https://ideas.gohighlevel.com/announcements/guests-can-now-order-and-browse-your-full-menu-on-any-website-founders-plan-excl"
-          }
-        ]
-      },
-      {
-        "date": "16 Dec",
-        "kind": "changes",
-        "items": [
-          {
-            "date": "16 Dec",
-            "published": "2026-12-16T18:54:13+00:00",
-            "title": "\ud83d\udcdd Guests Can Now Add Order Notes at Checkout [Founder&apos;s Plan Exclusive]",
-            "what": "Let guests tell you exactly what they need, right at checkout! \ud83d\udcdd Your restaurant website's checkout now has an Additional notes box.",
-            "source": "https://ideas.gohighlevel.com/announcements/guests-can-now-add-order-notes-at-checkout-founders-plan-exclusive"
           }
         ]
       },
@@ -820,11 +832,27 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Mistral challenges China's dominance in open AI: the company releases two new models Nano and Flash 5",
+        "date": "18 Dec",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3ZsQmJlTUpKRzJpbkZOS1hibkxZc1FVcUFZVk16bUw4Z083OGcyYlRyaVdzcWx0NzFQbXdrLWdoVjVwVzZsNHhlMUVER1VQaFMtdnlicHlUMUY4U2RYUEktSzNmbHlWNTJhMDF6T1R4THRvbld2ZHRUeWxVVmJOSzA0TUJWLTdjRnRGa1lBZjYzZXBxZVhlOTVkQlJkdDA?oc=5",
+        "what": "Reported by dev.ua",
+        "sort": "2026-12-18T08:32:00+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
         "date": "18 Dec",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllid9IBgwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllidw?oc=5",
         "what": "",
         "sort": "2026-12-18T08:24:50+00:00"
+      },
+      {
+        "vendor": "openai",
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "date": "18 Dec",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "what": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "sort": "2026-12-18T08:00:00+00:00"
       },
       {
         "vendor": "openweights",
@@ -838,17 +866,9 @@
         "vendor": "openweights",
         "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
         "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSzlKa2ZIRzRNbU5HUjM5MnRlaC1HWGxWRno4ekNSVjlBb3NxYjNadThKNHVyNERXQWoycXMzd1NlQjdKODByWUwyNW14Sk82bURLcmxKenZLZ09vTl9KMDBEQ1ZkZVRNSGk3aGtqSTBWenNTWXNNRFA0eS0yWFp4dGhPdXZwQmhHUmg5ck1rMFpxWHhTTzN0V1gwODBaVlRMQzlZWFV2N3IxTDdSOTV3d3VGY2FNaXVsNEhIczRaSXh1c3FxUFBjQWlZUFVTOHRtYzZHSWpoTQ?oc=5",
-        "what": "Reported by News",
-        "sort": "2026-12-17T21:12:04+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral Releases Two Open-Weight AI Models, Nano and Flash 5: how 7 outlets framed it",
-        "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWWptaE5jZWFZdXktTVNhNFhfZGRLSDRIZUhCdHBYTVRhckVsT2YwRFVzWmtnUVNNVmpNUGxXdk9SMnlCV3JGRDFOX0JINndLQ2VKcHAyaWxkbVN5V0VOXzRoczlsSHpjVmc3b0hDQTJTd094RzBzSGx5WklaemtYMFp0ajZUa1hkaGV5LWh1cU1oOGlMWjVwbS10YWtjOFdJaHhRWnMxTEl4dWlhZ0gxNkgzZjVRaW1VOEFJaElfYmlOQlBwRUJSR2Z1SXJ4QQ?oc=5",
-        "what": "Reported by NewsCord",
-        "sort": "2026-12-17T20:38:00+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVUZpbndqdVBnd1A4OXpPdk12ZWMzUTMzY3RQMDNvSDc1Nnd4MWpTa3VONjduVm95OGpFell3MUdwZTRNVkxKVm82eW96VDJvaDhtYi1oTUtRS2t1UUpGTlJFTzJ5dTFBcGVGeVZWdEtzT24wZGcxeWJPLTktSnhBNFBwc1loOUxnemF6SFp6NHJkYjFLQ2I2Xy1rTVhNeGdUc0loV3JHSlprLVpXbjNDcHE0dWtOTDVXOS14WkI3eDJJT2tPaGIxZHNTMXMwUnNZTElN?oc=5",
+        "what": "Reported by IndyStar",
+        "sort": "2026-12-17T21:08:14+00:00"
       },
       {
         "vendor": "google",
@@ -905,17 +925,9 @@
         "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
         "what": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher",
         "sort": "2026-12-15T08:00:00+00:00"
-      },
-      {
-        "vendor": "openai",
-        "title": "Introducing GPT\u20116.3 Astra",
-        "date": "11 Dec",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-        "what": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
-        "sort": "2026-12-11T19:00:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "833a16d41cc6b080"
+  "content_hash": "a52d69e9342b12a0"
 }
