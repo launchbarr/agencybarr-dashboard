@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T22:29:33.340245+00:00",
+  "generated_at": "2026-12-19T01:50:01.213206+00:00",
   "date_label": "Fri 18 Dec",
-  "greeting": "Afternoon",
+  "greeting": "Evening",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -849,6 +849,14 @@
     ],
     "items": [
       {
+        "vendor": "anthropic",
+        "title": "Expanding our safeguards on AI research",
+        "date": "19 Dec",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "what": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly\u2026",
+        "sort": "2026-12-19T01:40:05.251000+00:00"
+      },
+      {
         "vendor": "openweights",
         "title": "AWS launches Z.ai's loop-transformer flagship GLM 5.4 on Amazon Bedrock",
         "date": "18 Dec",
@@ -935,17 +943,9 @@
         "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
         "what": "Muse, Meta\u2019s personal AI agent is now available in India. The post Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for\u2026",
         "sort": "2026-12-16T05:16:27+00:00"
-      },
-      {
-        "vendor": "anthropic",
-        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-        "date": "15 Dec",
-        "url": "https://www.anthropic.com/news/risk-report-updates",
-        "what": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-        "sort": "2026-12-15T19:04:52.121000+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "312b8767d9e1365b"
+  "content_hash": "0bdc434c519e75af"
 }
