@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:50:01.213206+00:00",
+  "generated_at": "2026-12-19T03:37:33.607692+00:00",
   "date_label": "Fri 18 Dec",
   "greeting": "Evening",
   "status": {
@@ -647,18 +647,6 @@
         "items": [
           {
             "date": "18 Dec",
-            "title": "AWS launches Z.ai's loop-transformer flagship GLM 5.4 on Amazon Bedrock",
-            "what": "Reported by MLQ.ai",
-            "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDdoajF6WTI3VHFRSER4VEd3V3FPZFFTdTQ4ZDY1SzBhUTBhR0x0OEpHcHh0SDJkMldTSzFUZE5YT1hqc3AtMW9JMFMzcElfU0NIZEoycGdoVFI3X29RUzhmck45THhFc2xhdXprZm1qWld1Q0NzdHBNeFFzUEo5dDFBbzNpd3hvQUszekhXMnhla2c?oc=5"
-          },
-          {
-            "date": "18 Dec",
-            "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services",
-            "what": "Reported by Services",
-            "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5"
-          },
-          {
-            "date": "18 Dec",
             "title": "Introducing Gemini Helium",
             "what": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
             "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
@@ -671,24 +659,12 @@
           },
           {
             "date": "18 Dec",
-            "title": "Mistral AI Releases NemoChonk Nano And Flash Open-weight Models",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk02dGotQ0Z5c19MTnJKS212OV9aVjBtNlZZU3I0TWxqai03MTdIZ1hTTTR4RDVqSnlTT05yV0dHelJWY1lGT2VMTjhaT0dMY2hEQ0FORFVRN3kwUktubXc0aGdSbWlORlY1eEdJOXFLajhNaWZnZk52STVEUC00a29fRndmaWU4UHZUYnB6bFFXd1ZGUnc?oc=5"
-          },
-          {
-            "date": "18 Dec",
-            "title": "Mistral challenges China's dominance in open AI: the company releases two new models Nano and Flash 5",
-            "what": "Reported by dev.ua",
-            "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3ZsQmJlTUpKRzJpbkZOS1hibkxZc1FVcUFZVk16bUw4Z083OGcyYlRyaVdzcWx0NzFQbXdrLWdoVjVwVzZsNHhlMUVER1VQaFMtdnlicHlUMUY4U2RYUEktSzNmbHlWNTJhMDF6T1R4THRvbld2ZHRUeWxVVmJOSzA0TUJWLTdjRnRGa1lBZjYzZXBxZVhlOTVkQlJkdDA?oc=5"
-          },
-          {
-            "date": "18 Dec",
             "title": "Introducing GPT-Live-1.2 with full-duplex video",
             "what": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
             "source": "https://openai.com/index/introducing-gpt-live-1-2"
           }
         ],
-        "count": 7
+        "count": 3
       }
     ]
   },
@@ -696,6 +672,19 @@
     "window": "Last 7 days",
     "summary": "3 incident, 10 changes",
     "days": [
+      {
+        "date": "19 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "19 Dec",
+            "published": "2026-12-19T03:31:54+00:00",
+            "title": "Introducing New Templates",
+            "what": "We are thrilled to announce our new web templates, designed to elevate your marketing efforts.",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-new-templates-118"
+          }
+        ]
+      },
       {
         "date": "18 Dec",
         "kind": "changes",
@@ -768,13 +757,6 @@
             "title": "\u2728 Style Your Website Widgets With AI or Your Own CSS [Founder&apos;s Plan Exclusive]",
             "what": "Restyle your website widgets just by describing the change! \u2728 The website widget builder now has Custom CSS under Look. Tell Style with AI what you want and it writes the CSS for you, or edit the CSS yourself. \u2728 What's New?",
             "source": "https://ideas.gohighlevel.com/announcements/style-your-website-widgets-with-ai-or-your-own-css-founders-plan-exclusive"
-          },
-          {
-            "date": "17 Dec",
-            "published": "2026-12-17T02:18:11+00:00",
-            "title": "\ud83d\udecd\ufe0f Guests Can Now Order and Browse Your Full Menu on Any Website [Founder&apos;s Plan Exclusive]",
-            "what": "Your menu and online ordering, right on your own website! \ud83d\udecd\ufe0f The Order online and Menu website widgets now show your full menu and online ordering inside the website you already have, like WordPress, Wix or Squarespace.",
-            "source": "https://ideas.gohighlevel.com/announcements/guests-can-now-order-and-browse-your-full-menu-on-any-website-founders-plan-excl"
           }
         ]
       },
@@ -857,22 +839,6 @@
         "sort": "2026-12-19T01:40:05.251000+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "AWS launches Z.ai's loop-transformer flagship GLM 5.4 on Amazon Bedrock",
-        "date": "18 Dec",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDdoajF6WTI3VHFRSER4VEd3V3FPZFFTdTQ4ZDY1SzBhUTBhR0x0OEpHcHh0SDJkMldTSzFUZE5YT1hqc3AtMW9JMFMzcElfU0NIZEoycGdoVFI3X29RUzhmck45THhFc2xhdXprZm1qWld1Q0NzdHBNeFFzUEo5dDFBbzNpd3hvQUszekhXMnhla2c?oc=5",
-        "what": "Reported by MLQ.ai",
-        "sort": "2026-12-18T19:21:04+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services",
-        "date": "18 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5",
-        "what": "Reported by Services",
-        "sort": "2026-12-18T19:10:24+00:00"
-      },
-      {
         "vendor": "google",
         "title": "Introducing Gemini Helium",
         "date": "18 Dec",
@@ -887,22 +853,6 @@
         "url": "https://openai.com/index/human-oversight-of-ai-research",
         "what": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify\u2026",
         "sort": "2026-12-18T11:30:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral AI Releases NemoChonk Nano And Flash Open-weight Models",
-        "date": "18 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk02dGotQ0Z5c19MTnJKS212OV9aVjBtNlZZU3I0TWxqai03MTdIZ1hTTTR4RDVqSnlTT05yV0dHelJWY1lGT2VMTjhaT0dMY2hEQ0FORFVRN3kwUktubXc0aGdSbWlORlY1eEdJOXFLajhNaWZnZk52STVEUC00a29fRndmaWU4UHZUYnB6bFFXd1ZGUnc?oc=5",
-        "what": "",
-        "sort": "2026-12-18T09:41:33+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral challenges China's dominance in open AI: the company releases two new models Nano and Flash 5",
-        "date": "18 Dec",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3ZsQmJlTUpKRzJpbkZOS1hibkxZc1FVcUFZVk16bUw4Z083OGcyYlRyaVdzcWx0NzFQbXdrLWdoVjVwVzZsNHhlMUVER1VQaFMtdnlicHlUMUY4U2RYUEktSzNmbHlWNTJhMDF6T1R4THRvbld2ZHRUeWxVVmJOSzA0TUJWLTdjRnRGa1lBZjYzZXBxZVhlOTVkQlJkdDA?oc=5",
-        "what": "Reported by dev.ua",
-        "sort": "2026-12-18T08:32:00+00:00"
       },
       {
         "vendor": "openai",
@@ -947,5 +897,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "0bdc434c519e75af"
+  "content_hash": "7e4384a3e06e0e75"
 }
