@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:31:32.434057+00:00",
+  "generated_at": "2026-12-19T17:26:32.336889+00:00",
   "date_label": "Sat 19 Dec",
   "greeting": "Happy Saturday",
   "status": {
@@ -853,20 +853,28 @@
         "sort": "2026-12-18T11:30:00+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "Mistral AI Releases NemoChonk Nano And Flash Open-weight Models",
+        "date": "18 Dec",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk02dGotQ0Z5c19MTnJKS212OV9aVjBtNlZZU3I0TWxqai03MTdIZ1hTTTR4RDVqSnlTT05yV0dHelJWY1lGT2VMTjhaT0dMY2hEQ0FORFVRN3kwUktubXc0aGdSbWlORlY1eEdJOXFLajhNaWZnZk52STVEUC00a29fRndmaWU4UHZUYnB6bFFXd1ZGUnc?oc=5",
+        "what": "",
+        "sort": "2026-12-18T09:41:33+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Mistral challenges China's dominance in open AI: the company releases two new models Nano and Flash 5",
+        "date": "18 Dec",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3ZsQmJlTUpKRzJpbkZOS1hibkxZc1FVcUFZVk16bUw4Z083OGcyYlRyaVdzcWx0NzFQbXdrLWdoVjVwVzZsNHhlMUVER1VQaFMtdnlicHlUMUY4U2RYUEktSzNmbHlWNTJhMDF6T1R4THRvbld2ZHRUeWxVVmJOSzA0TUJWLTdjRnRGa1lBZjYzZXBxZVhlOTVkQlJkdDA?oc=5",
+        "what": "Reported by dev.ua",
+        "sort": "2026-12-18T08:32:00+00:00"
+      },
+      {
         "vendor": "openai",
         "title": "Introducing GPT-Live-1.2 with full-duplex video",
         "date": "18 Dec",
         "url": "https://openai.com/index/introducing-gpt-live-1-2",
         "what": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
         "sort": "2026-12-18T08:00:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "DeepSeek Releases Open-weight AI Model Trained On Huawei And Nvidia Chips",
-        "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNW1YZml2THJ2aXNCVXVwYlVHNVk3b0JoSTByV0h1VVpLUXNqUDU4QWJWci1wam9ia3RWc3Z1dllXOVJ1T3ZJdEZLX21hRnRoWHVXR2xybVN6TnFaM2J2bzFHeUY2NUl1c1FpUHRPQldRTGg1TlFMcm5zdWVyaHFMUndmamE1aE9oMl9VdnNGekRLR0EzZnc?oc=5",
-        "what": "Reported by Dataconomy",
-        "sort": "2026-12-17T07:34:10+00:00"
       },
       {
         "vendor": "google",
@@ -899,17 +907,9 @@
         "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
         "what": "Muse, Meta\u2019s personal AI agent is now available in India. The post Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for\u2026",
         "sort": "2026-12-16T05:16:27+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Apple Intelligence Launches in China With Alibaba's Qwen",
-        "date": "15 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUm5DS2dRT0NfeGdPbk1QeGRPd2RtSWUzOEw5SUc2Z1dtdk42ZGhKZVJIUldxUEVSUUJySkNYT0ZkLXdlemdwdGtNTTRTYUZEYjRiN1pVaWExRkxUWXRPYzF1YThRZGdwbkR3Rk5Fam9QQmxCSU1yejdOTG82TGtfYkU1dE0xVUNtR0E?oc=5",
-        "what": "Reported by Weekly",
-        "sort": "2026-12-15T10:59:29+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "830d6f0e74d92ec3"
+  "content_hash": "d637906a3693bc0f"
 }
