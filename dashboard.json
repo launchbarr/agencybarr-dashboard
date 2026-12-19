@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T04:36:45.650328+00:00",
-  "date_label": "Fri 18 Dec",
-  "greeting": "Evening",
+  "generated_at": "2026-12-19T06:44:22.153313+00:00",
+  "date_label": "Sat 19 Dec",
+  "greeting": "Happy Saturday",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -621,19 +621,13 @@
         "label": "Platform",
         "items": [
           {
-            "date": "18 Dec",
-            "title": "Conversations: Bulk emails sent via SMTP no longer mark conversations as read",
-            "what": "When you send an email through Bulk Actions or an email campaign using SMTP, it still appears in the conversation. It no longer counts as a reply from your team.",
-            "source": "https://ideas.gohighlevel.com/announcements/conversations-bulk-emails-sent-via-smtp-no-longer-mark-conversations-as-read"
-          },
-          {
-            "date": "18 Dec",
-            "title": "Workflows API & MCP Now in Labs \u2013 Turn It On and Let AI Build Your Workflows",
-            "what": "You can now turn on the Workflows API and workflows in the LeadConnector MCP server yourself. Both are in Labs: switch them on in Settings \u2192 Labs, with no request form and no wait.",
-            "source": "https://ideas.gohighlevel.com/announcements/workflows-api-mcp-now-in-labs-turn-it-on-and-let-ai-build-your-workflows"
+            "date": "19 Dec",
+            "title": "Introducing New Templates",
+            "what": "We are thrilled to announce our new web templates, designed to elevate your marketing efforts.",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-new-templates-118"
           }
         ],
-        "count": 2
+        "count": 1
       },
       {
         "key": "client",
@@ -646,49 +640,13 @@
         "label": "Releases",
         "items": [
           {
-            "date": "18 Dec",
-            "title": "AWS launches Z.ai's loop-transformer flagship GLM 5.4 on Amazon Bedrock",
-            "what": "Reported by MLQ.ai",
-            "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDdoajF6WTI3VHFRSER4VEd3V3FPZFFTdTQ4ZDY1SzBhUTBhR0x0OEpHcHh0SDJkMldTSzFUZE5YT1hqc3AtMW9JMFMzcElfU0NIZEoycGdoVFI3X29RUzhmck45THhFc2xhdXprZm1qWld1Q0NzdHBNeFFzUEo5dDFBbzNpd3hvQUszekhXMnhla2c?oc=5"
-          },
-          {
-            "date": "18 Dec",
-            "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services",
-            "what": "Reported by Services",
-            "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5"
-          },
-          {
-            "date": "18 Dec",
-            "title": "Introducing Gemini Helium",
-            "what": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
-            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-          },
-          {
-            "date": "18 Dec",
-            "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-            "what": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify\u2026",
-            "source": "https://openai.com/index/human-oversight-of-ai-research"
-          },
-          {
-            "date": "18 Dec",
-            "title": "Mistral AI Releases NemoChonk Nano And Flash Open-weight Models",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk02dGotQ0Z5c19MTnJKS212OV9aVjBtNlZZU3I0TWxqai03MTdIZ1hTTTR4RDVqSnlTT05yV0dHelJWY1lGT2VMTjhaT0dMY2hEQ0FORFVRN3kwUktubXc0aGdSbWlORlY1eEdJOXFLajhNaWZnZk52STVEUC00a29fRndmaWU4UHZUYnB6bFFXd1ZGUnc?oc=5"
-          },
-          {
-            "date": "18 Dec",
-            "title": "Mistral challenges China's dominance in open AI: the company releases two new models Nano and Flash 5",
-            "what": "Reported by dev.ua",
-            "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3ZsQmJlTUpKRzJpbkZOS1hibkxZc1FVcUFZVk16bUw4Z083OGcyYlRyaVdzcWx0NzFQbXdrLWdoVjVwVzZsNHhlMUVER1VQaFMtdnlicHlUMUY4U2RYUEktSzNmbHlWNTJhMDF6T1R4THRvbld2ZHRUeWxVVmJOSzA0TUJWLTdjRnRGa1lBZjYzZXBxZVhlOTVkQlJkdDA?oc=5"
-          },
-          {
-            "date": "18 Dec",
-            "title": "Introducing GPT-Live-1.2 with full-duplex video",
-            "what": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-            "source": "https://openai.com/index/introducing-gpt-live-1-2"
+            "date": "19 Dec",
+            "title": "Expanding our safeguards on AI research",
+            "what": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly\u2026",
+            "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
           }
         ],
-        "count": 7
+        "count": 1
       }
     ]
   },
@@ -953,5 +911,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "82de7d53bd91aaf6"
+  "content_hash": "2441b34631ed478c"
 }
