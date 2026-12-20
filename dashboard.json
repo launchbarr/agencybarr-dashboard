@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:46:01.754882+00:00",
+  "generated_at": "2026-12-20T07:47:18.718636+00:00",
   "date_label": "Sun 20 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -812,6 +812,14 @@
       },
       {
         "vendor": "openweights",
+        "title": "Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia",
+        "date": "19 Dec",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHVBX1psbU92ZUM2UUpIVUN5dzBhcjNoTmhWTlNUdFlvQVVLeXFQZUItMFB2SlNqUWJYWktIUVRpQjRSRU1zb0xQOU82NWRpM2VCa1BJcGZFc2M4eDZPdUh0cWJCRWNRSDhaX2NKNHBHOGFmR3UzeUVMYVZFdHBwWFJTOA?oc=5",
+        "what": "Reported by CASRAI",
+        "sort": "2026-12-19T06:00:00+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "AWS launches Z.ai's loop-transformer flagship GLM 5.4 on Amazon Bedrock",
         "date": "18 Dec",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDdoajF6WTI3VHFRSER4VEd3V3FPZFFTdTQ4ZDY1SzBhUTBhR0x0OEpHcHh0SDJkMldTSzFUZE5YT1hqc3AtMW9JMFMzcElfU0NIZEoycGdoVFI3X29RUzhmck45THhFc2xhdXprZm1qWld1Q0NzdHBNeFFzUEo5dDFBbzNpd3hvQUszekhXMnhla2c?oc=5",
@@ -851,14 +859,6 @@
         "sort": "2026-12-18T08:00:00+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "DeepSeek Releases Open-weight AI Model Trained On Huawei And Nvidia Chips",
-        "date": "17 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNW1YZml2THJ2aXNCVXVwYlVHNVk3b0JoSTByV0h1VVpLUXNqUDU4QWJWci1wam9ia3RWc3Z1dllXOVJ1T3ZJdEZLX21hRnRoWHVXR2xybVN6TnFaM2J2bzFHeUY2NUl1c1FpUHRPQldRTGg1TlFMcm5zdWVyaHFMUndmamE1aE9oMl9VdnNGekRLR0EzZnc?oc=5",
-        "what": "Reported by Dataconomy",
-        "sort": "2026-12-17T07:34:10+00:00"
-      },
-      {
         "vendor": "google",
         "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
         "date": "16 Dec",
@@ -893,5 +893,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "9ad0543823d92ebc"
+  "content_hash": "59d834abb761b6ce"
 }
