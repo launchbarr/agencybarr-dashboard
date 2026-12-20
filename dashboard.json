@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:47:18.718636+00:00",
+  "generated_at": "2026-12-20T08:38:49.815501+00:00",
   "date_label": "Sun 20 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -634,12 +634,18 @@
         "items": [
           {
             "date": "20 Dec",
+            "title": "DeepSeek Releases Updated AI Model With Stronger Performance",
+            "what": "Reported by \u0622\u0646\u0627",
+            "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZXM0V3c3UVhvdTl5bGoxNnExejdVZC1ibVYxSDUzWnl5dHFqQ0QwZk03bU5qMmdmamFKd0FXNGEtSF92RVJGYklxT1BkemF2b0RaVnNfbVZSMVM4cUsyamxKaFhmN2hISmZlXzhEVldhbDhVNFpBcDE2VnpTMHFwMnBNenVIU2JLSmJ6bXlLMkd0OU0?oc=5"
+          },
+          {
+            "date": "20 Dec",
             "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
             "what": "Reported by AI",
             "source": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5"
           }
         ],
-        "count": 1
+        "count": 2
       }
     ]
   },
@@ -796,6 +802,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "DeepSeek Releases Updated AI Model With Stronger Performance",
+        "date": "20 Dec",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZXM0V3c3UVhvdTl5bGoxNnExejdVZC1ibVYxSDUzWnl5dHFqQ0QwZk03bU5qMmdmamFKd0FXNGEtSF92RVJGYklxT1BkemF2b0RaVnNfbVZSMVM4cUsyamxKaFhmN2hISmZlXzhEVldhbDhVNFpBcDE2VnpTMHFwMnBNenVIU2JLSmJ6bXlLMkd0OU0?oc=5",
+        "what": "Reported by \u0622\u0646\u0627",
+        "sort": "2026-12-20T05:30:01+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
         "date": "20 Dec",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5",
@@ -825,14 +839,6 @@
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDdoajF6WTI3VHFRSER4VEd3V3FPZFFTdTQ4ZDY1SzBhUTBhR0x0OEpHcHh0SDJkMldTSzFUZE5YT1hqc3AtMW9JMFMzcElfU0NIZEoycGdoVFI3X29RUzhmck45THhFc2xhdXprZm1qWld1Q0NzdHBNeFFzUEo5dDFBbzNpd3hvQUszekhXMnhla2c?oc=5",
         "what": "Reported by MLQ.ai",
         "sort": "2026-12-18T19:21:04+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services",
-        "date": "18 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5",
-        "what": "Reported by Services",
-        "sort": "2026-12-18T19:10:24+00:00"
       },
       {
         "vendor": "google",
@@ -893,5 +899,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "59d834abb761b6ce"
+  "content_hash": "705bc6ccf3a8780c"
 }
