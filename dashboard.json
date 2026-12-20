@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T17:26:32.336889+00:00",
+  "generated_at": "2026-12-20T01:43:24.645605+00:00",
   "date_label": "Sat 19 Dec",
   "greeting": "Happy Saturday",
   "status": {
-    "state": "ok",
-    "label": "Online",
+    "state": "degraded",
+    "label": "Degraded",
     "open_incidents": 0
   },
   "sources": [
@@ -366,18 +366,18 @@
       "name": "CoPilot",
       "status_url": "https://realwave.com",
       "logo": "logos/realwave.png",
-      "state": "ok",
+      "state": "degraded",
       "self": "Real Wave",
       "children": [
         {
           "name": "OpenAI",
-          "state": "ok",
+          "state": "degraded",
           "external": true,
           "status_url": "https://status.openai.com",
           "children": [
             {
               "name": "Chat Completions",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Responses",
@@ -413,11 +413,11 @@
             },
             {
               "name": "Moderations",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Realtime",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Files",
@@ -429,7 +429,7 @@
             },
             {
               "name": "Live",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Login",
@@ -474,18 +474,18 @@
       "name": "Directory",
       "status_url": "https://localdirectory.ai",
       "logo": "logos/directory.png",
-      "state": "ok",
+      "state": "degraded",
       "self": "Local Directory AI",
       "children": [
         {
           "name": "OpenAI",
-          "state": "ok",
+          "state": "degraded",
           "external": true,
           "status_url": "https://status.openai.com",
           "children": [
             {
               "name": "Chat Completions",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Responses",
@@ -521,11 +521,11 @@
             },
             {
               "name": "Moderations",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Realtime",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Files",
@@ -537,7 +537,7 @@
             },
             {
               "name": "Live",
-              "state": "ok"
+              "state": "degraded"
             },
             {
               "name": "Login",
@@ -813,6 +813,14 @@
     ],
     "items": [
       {
+        "vendor": "openweights",
+        "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
+        "date": "20 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5",
+        "what": "Reported by AI",
+        "sort": "2026-12-20T00:45:03+00:00"
+      },
+      {
         "vendor": "anthropic",
         "title": "Expanding our safeguards on AI research",
         "date": "19 Dec",
@@ -861,14 +869,6 @@
         "sort": "2026-12-18T09:41:33+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Mistral challenges China's dominance in open AI: the company releases two new models Nano and Flash 5",
-        "date": "18 Dec",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3ZsQmJlTUpKRzJpbkZOS1hibkxZc1FVcUFZVk16bUw4Z083OGcyYlRyaVdzcWx0NzFQbXdrLWdoVjVwVzZsNHhlMUVER1VQaFMtdnlicHlUMUY4U2RYUEktSzNmbHlWNTJhMDF6T1R4THRvbld2ZHRUeWxVVmJOSzA0TUJWLTdjRnRGa1lBZjYzZXBxZVhlOTVkQlJkdDA?oc=5",
-        "what": "Reported by dev.ua",
-        "sort": "2026-12-18T08:32:00+00:00"
-      },
-      {
         "vendor": "openai",
         "title": "Introducing GPT-Live-1.2 with full-duplex video",
         "date": "18 Dec",
@@ -911,5 +911,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "d637906a3693bc0f"
+  "content_hash": "efb49bb18bd1684f"
 }
