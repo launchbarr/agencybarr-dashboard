@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T05:31:06.960938+00:00",
-  "date_label": "Sat 19 Dec",
-  "greeting": "Happy Saturday",
+  "generated_at": "2026-12-20T06:46:01.754882+00:00",
+  "date_label": "Sun 20 Dec",
+  "greeting": "Happy Sunday",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -619,15 +619,8 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [
-          {
-            "date": "19 Dec",
-            "title": "Introducing New Templates",
-            "what": "We are thrilled to announce our new web templates, designed to elevate your marketing efforts.",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-new-templates-118"
-          }
-        ],
-        "count": 1
+        "items": [],
+        "count": 0
       },
       {
         "key": "client",
@@ -640,25 +633,19 @@
         "label": "Releases",
         "items": [
           {
-            "date": "19 Dec",
-            "title": "Expanding our safeguards on AI research",
-            "what": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly\u2026",
-            "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-          },
-          {
-            "date": "19 Dec",
-            "title": "Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia",
-            "what": "Reported by CASRAI",
-            "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHVBX1psbU92ZUM2UUpIVUN5dzBhcjNoTmhWTlNUdFlvQVVLeXFQZUItMFB2SlNqUWJYWktIUVRpQjRSRU1zb0xQOU82NWRpM2VCa1BJcGZFc2M4eDZPdUh0cWJCRWNRSDhaX2NKNHBHOGFmR3UzeUVMYVZFdHBwWFJTOA?oc=5"
+            "date": "20 Dec",
+            "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
+            "what": "Reported by AI",
+            "source": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5"
           }
         ],
-        "count": 2
+        "count": 1
       }
     ]
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "3 incident, 10 changes",
+    "summary": "2 incident, 10 changes",
     "days": [
       {
         "date": "19 Dec",
@@ -769,17 +756,6 @@
             "source": "https://status.gohighlevel.com"
           }
         ]
-      },
-      {
-        "date": "13 Dec",
-        "kind": "incident",
-        "items": [
-          {
-            "title": "Error 21408: issue with sending SMS from the US to US recipients We have identified the issue affecting calls",
-            "what": "We are continuing to monitor the situation.",
-            "source": "https://status.gohighlevel.com"
-          }
-        ]
       }
     ]
   },
@@ -819,20 +795,20 @@
     ],
     "items": [
       {
+        "vendor": "openweights",
+        "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
+        "date": "20 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5",
+        "what": "Reported by AI",
+        "sort": "2026-12-20T00:45:03+00:00"
+      },
+      {
         "vendor": "anthropic",
         "title": "Expanding our safeguards on AI research",
         "date": "19 Dec",
         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
         "what": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly\u2026",
         "sort": "2026-12-19T16:01:24.149000+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia",
-        "date": "19 Dec",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHVBX1psbU92ZUM2UUpIVUN5dzBhcjNoTmhWTlNUdFlvQVVLeXFQZUItMFB2SlNqUWJYWktIUVRpQjRSRU1zb0xQOU82NWRpM2VCa1BJcGZFc2M4eDZPdUh0cWJCRWNRSDhaX2NKNHBHOGFmR3UzeUVMYVZFdHBwWFJTOA?oc=5",
-        "what": "Reported by CASRAI",
-        "sort": "2026-12-19T06:00:00+00:00"
       },
       {
         "vendor": "openweights",
@@ -867,20 +843,20 @@
         "sort": "2026-12-18T11:30:00+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Mistral AI Releases NemoChonk Nano And Flash Open-weight Models",
-        "date": "18 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk02dGotQ0Z5c19MTnJKS212OV9aVjBtNlZZU3I0TWxqai03MTdIZ1hTTTR4RDVqSnlTT05yV0dHelJWY1lGT2VMTjhaT0dMY2hEQ0FORFVRN3kwUktubXc0aGdSbWlORlY1eEdJOXFLajhNaWZnZk52STVEUC00a29fRndmaWU4UHZUYnB6bFFXd1ZGUnc?oc=5",
-        "what": "",
-        "sort": "2026-12-18T09:41:33+00:00"
-      },
-      {
         "vendor": "openai",
         "title": "Introducing GPT-Live-1.2 with full-duplex video",
         "date": "18 Dec",
         "url": "https://openai.com/index/introducing-gpt-live-1-2",
         "what": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
         "sort": "2026-12-18T08:00:00+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "DeepSeek Releases Open-weight AI Model Trained On Huawei And Nvidia Chips",
+        "date": "17 Dec",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNW1YZml2THJ2aXNCVXVwYlVHNVk3b0JoSTByV0h1VVpLUXNqUDU4QWJWci1wam9ia3RWc3Z1dllXOVJ1T3ZJdEZLX21hRnRoWHVXR2xybVN6TnFaM2J2bzFHeUY2NUl1c1FpUHRPQldRTGg1TlFMcm5zdWVyaHFMUndmamE1aE9oMl9VdnNGekRLR0EzZnc?oc=5",
+        "what": "Reported by Dataconomy",
+        "sort": "2026-12-17T07:34:10+00:00"
       },
       {
         "vendor": "google",
@@ -917,5 +893,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "5fd03cfb05128779"
+  "content_hash": "9ad0543823d92ebc"
 }
