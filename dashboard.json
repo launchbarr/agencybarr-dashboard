@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:37:01.816421+00:00",
+  "generated_at": "2026-12-20T05:31:06.960938+00:00",
   "date_label": "Sat 19 Dec",
   "greeting": "Happy Saturday",
   "status": {
@@ -819,14 +819,6 @@
     ],
     "items": [
       {
-        "vendor": "openweights",
-        "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
-        "date": "20 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5",
-        "what": "Reported by AI",
-        "sort": "2026-12-20T00:45:03+00:00"
-      },
-      {
         "vendor": "anthropic",
         "title": "Expanding our safeguards on AI research",
         "date": "19 Dec",
@@ -875,6 +867,14 @@
         "sort": "2026-12-18T11:30:00+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "Mistral AI Releases NemoChonk Nano And Flash Open-weight Models",
+        "date": "18 Dec",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk02dGotQ0Z5c19MTnJKS212OV9aVjBtNlZZU3I0TWxqai03MTdIZ1hTTTR4RDVqSnlTT05yV0dHelJWY1lGT2VMTjhaT0dMY2hEQ0FORFVRN3kwUktubXc0aGdSbWlORlY1eEdJOXFLajhNaWZnZk52STVEUC00a29fRndmaWU4UHZUYnB6bFFXd1ZGUnc?oc=5",
+        "what": "",
+        "sort": "2026-12-18T09:41:33+00:00"
+      },
+      {
         "vendor": "openai",
         "title": "Introducing GPT-Live-1.2 with full-duplex video",
         "date": "18 Dec",
@@ -917,5 +917,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "5f647d197ee28c9f"
+  "content_hash": "5fd03cfb05128779"
 }
