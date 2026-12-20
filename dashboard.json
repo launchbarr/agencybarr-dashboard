@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:47:47.447335+00:00",
+  "generated_at": "2026-12-20T20:48:31.669788+00:00",
   "date_label": "Sun 20 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -841,14 +841,6 @@
         "sort": "2026-12-18T19:21:04+00:00"
       },
       {
-        "vendor": "google",
-        "title": "Introducing Gemini Helium",
-        "date": "18 Dec",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "what": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
-        "sort": "2026-12-18T16:00:00+00:00"
-      },
-      {
         "vendor": "openai",
         "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "date": "18 Dec",
@@ -863,14 +855,6 @@
         "url": "https://openai.com/index/introducing-gpt-live-1-2",
         "what": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
         "sort": "2026-12-18T08:00:00+00:00"
-      },
-      {
-        "vendor": "google",
-        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "date": "16 Dec",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-        "what": "Today, we\u2019re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real",
-        "sort": "2026-12-16T20:00:00+00:00"
       },
       {
         "vendor": "anthropic",
@@ -899,5 +883,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "705bc6ccf3a8780c"
+  "content_hash": "0e70482c36504fc2"
 }
