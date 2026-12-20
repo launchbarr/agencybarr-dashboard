@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:28:56.752285+00:00",
+  "generated_at": "2026-12-20T15:33:02.263266+00:00",
   "date_label": "Sun 20 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -574,7 +574,7 @@
         },
         {
           "name": "Anthropic",
-          "state": "ok",
+          "state": "down",
           "external": true
         }
       ]
@@ -586,32 +586,7 @@
       "logo": "logos/stripe.png",
       "state": "ok",
       "self": "Stripe",
-      "children": [
-        {
-          "name": "Stripe API",
-          "state": "ok"
-        },
-        {
-          "name": "Global payments",
-          "state": "ok"
-        },
-        {
-          "name": "Revenue and finance automation",
-          "state": "ok"
-        },
-        {
-          "name": "Banking-as-a-service",
-          "state": "ok"
-        },
-        {
-          "name": "Stripe core components",
-          "state": "ok"
-        },
-        {
-          "name": "Acquirers and payment methods",
-          "state": "ok"
-        }
-      ]
+      "children": []
     }
   ],
   "today": {
@@ -899,5 +874,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "705bc6ccf3a8780c"
+  "content_hash": "dea43d70aa64229e"
 }
