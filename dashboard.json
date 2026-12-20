@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:51:18.461057+00:00",
+  "generated_at": "2026-12-20T17:47:47.447335+00:00",
   "date_label": "Sun 20 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -631,8 +631,21 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "20 Dec",
+            "title": "DeepSeek Releases Updated AI Model With Stronger Performance",
+            "what": "Reported by \u0622\u0646\u0627",
+            "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZXM0V3c3UVhvdTl5bGoxNnExejdVZC1ibVYxSDUzWnl5dHFqQ0QwZk03bU5qMmdmamFKd0FXNGEtSF92RVJGYklxT1BkemF2b0RaVnNfbVZSMVM4cUsyamxKaFhmN2hISmZlXzhEVldhbDhVNFpBcDE2VnpTMHFwMnBNenVIU2JLSmJ6bXlLMkd0OU0?oc=5"
+          },
+          {
+            "date": "20 Dec",
+            "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
+            "what": "Reported by AI",
+            "source": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5"
+          }
+        ],
+        "count": 2
       }
     ]
   },
@@ -788,6 +801,22 @@
     ],
     "items": [
       {
+        "vendor": "openweights",
+        "title": "DeepSeek Releases Updated AI Model With Stronger Performance",
+        "date": "20 Dec",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZXM0V3c3UVhvdTl5bGoxNnExejdVZC1ibVYxSDUzWnl5dHFqQ0QwZk03bU5qMmdmamFKd0FXNGEtSF92RVJGYklxT1BkemF2b0RaVnNfbVZSMVM4cUsyamxKaFhmN2hISmZlXzhEVldhbDhVNFpBcDE2VnpTMHFwMnBNenVIU2JLSmJ6bXlLMkd0OU0?oc=5",
+        "what": "Reported by \u0622\u0646\u0627",
+        "sort": "2026-12-20T05:30:01+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
+        "date": "20 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5",
+        "what": "Reported by AI",
+        "sort": "2026-12-20T00:45:03+00:00"
+      },
+      {
         "vendor": "anthropic",
         "title": "Expanding our safeguards on AI research",
         "date": "19 Dec",
@@ -812,14 +841,6 @@
         "sort": "2026-12-18T19:21:04+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services",
-        "date": "18 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5",
-        "what": "Reported by Services",
-        "sort": "2026-12-18T19:10:24+00:00"
-      },
-      {
         "vendor": "google",
         "title": "Introducing Gemini Helium",
         "date": "18 Dec",
@@ -834,14 +855,6 @@
         "url": "https://openai.com/index/human-oversight-of-ai-research",
         "what": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify\u2026",
         "sort": "2026-12-18T11:30:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral AI Releases NemoChonk Nano And Flash Open-weight Models",
-        "date": "18 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk02dGotQ0Z5c19MTnJKS212OV9aVjBtNlZZU3I0TWxqai03MTdIZ1hTTTR4RDVqSnlTT05yV0dHelJWY1lGT2VMTjhaT0dMY2hEQ0FORFVRN3kwUktubXc0aGdSbWlORlY1eEdJOXFLajhNaWZnZk52STVEUC00a29fRndmaWU4UHZUYnB6bFFXd1ZGUnc?oc=5",
-        "what": "",
-        "sort": "2026-12-18T09:41:33+00:00"
       },
       {
         "vendor": "openai",
@@ -886,5 +899,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "e7ddc0645eb56f15"
+  "content_hash": "705bc6ccf3a8780c"
 }
