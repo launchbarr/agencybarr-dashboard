@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:42:26.238024+00:00",
+  "generated_at": "2026-12-21T20:36:46.573482+00:00",
   "date_label": "Mon 21 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -666,12 +666,18 @@
           },
           {
             "date": "21 Dec",
+            "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+            "what": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. Claude Opus 5.6 is the most\u2026",
+            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/"
+          },
+          {
+            "date": "21 Dec",
             "title": "Mistral releases Nano and Flash 5 open-weight models",
             "what": "",
             "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3dxRzhQenBydmZCNy11bHItejRFZHpLLUJJdjZvY3hxc0U5d3lSa2dsOXVlY3BVcm5BcG5IZHQxc1p2QnBTSjh0QzRCcExPMFp1bXBIRHRNX0h3YkM2ZEtNYTZlSTZVRnVKT3NLZkg0bEpHZ1REVmI4OGJzSWJKSXR0WUw4RU1iT2pGeHJNbw?oc=5"
           }
         ],
-        "count": 2
+        "count": 3
       }
     ]
   },
@@ -836,6 +842,14 @@
       },
       {
         "vendor": "openweights",
+        "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+        "date": "21 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+        "what": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. Claude Opus 5.6 is the most\u2026",
+        "sort": "2026-12-21T15:00:00+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Mistral releases Nano and Flash 5 open-weight models",
         "date": "21 Dec",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3dxRzhQenBydmZCNy11bHItejRFZHpLLUJJdjZvY3hxc0U5d3lSa2dsOXVlY3BVcm5BcG5IZHQxc1p2QnBTSjh0QzRCcExPMFp1bXBIRHRNX0h3YkM2ZEtNYTZlSTZVRnVKT3NLZkg0bEpHZ1REVmI4OGJzSWJKSXR0WUw4RU1iT2pGeHJNbw?oc=5",
@@ -857,14 +871,6 @@
         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
         "what": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly\u2026",
         "sort": "2026-12-19T16:01:24.149000+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia",
-        "date": "19 Dec",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHVBX1psbU92ZUM2UUpIVUN5dzBhcjNoTmhWTlNUdFlvQVVLeXFQZUItMFB2SlNqUWJYWktIUVRpQjRSRU1zb0xQOU82NWRpM2VCa1BJcGZFc2M4eDZPdUh0cWJCRWNRSDhaX2NKNHBHOGFmR3UzeUVMYVZFdHBwWFJTOA?oc=5",
-        "what": "Reported by CASRAI",
-        "sort": "2026-12-19T06:00:00+00:00"
       },
       {
         "vendor": "google",
@@ -917,5 +923,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "560f3486537b7c5f"
+  "content_hash": "15bee849f5966669"
 }
