@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:43:47.280076+00:00",
+  "generated_at": "2026-12-21T17:38:32.263238+00:00",
   "date_label": "Mon 21 Dec",
   "greeting": "Morning",
   "status": {
@@ -644,8 +644,15 @@
       {
         "key": "client",
         "label": "Incidents",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "21 Dec",
+            "title": "Custom Object Creation Temporarily Unavailable Investigating:- Custom object creation is temporarily unavailab",
+            "what": "",
+            "source": "https://status.gohighlevel.com"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "new",
@@ -653,23 +660,34 @@
         "items": [
           {
             "date": "21 Dec",
+            "title": "Google debuts Helium and Titanium, as Mistral aims at Chinese vendors",
+            "what": "Reported by TechTarget",
+            "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSllhLXJoVk1jZFF2UUxjR2psa1RydXFaRDZ6YXc1NDBXVFFWdm1zTEVFQnNISXhkUmVLZThqcTdCN3BWQzlmT25xcDJOcWtVYl9uTE5mbWtfemYySWtZYzljUXhrYzc0ZmRWYWxIZDZ0RkdZZFF1MnhqV21jTDJIcmFhVmtiX0s3U2J4bjZkQUtfMXpyNkFxMmRlbzhVVjVxS01DNEN4TzMxaEtp?oc=5"
+          },
+          {
+            "date": "21 Dec",
             "title": "Mistral releases Nano and Flash 5 open-weight models",
             "what": "",
             "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3dxRzhQenBydmZCNy11bHItejRFZHpLLUJJdjZvY3hxc0U5d3lSa2dsOXVlY3BVcm5BcG5IZHQxc1p2QnBTSjh0QzRCcExPMFp1bXBIRHRNX0h3YkM2ZEtNYTZlSTZVRnVKT3NLZkg0bEpHZ1REVmI4OGJzSWJKSXR0WUw4RU1iT2pGeHJNbw?oc=5"
           }
         ],
-        "count": 1
+        "count": 2
       }
     ]
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "1 incident, 10 changes",
+    "summary": "2 incident, 10 changes",
     "days": [
       {
         "date": "21 Dec",
-        "kind": "changes",
+        "kind": "mixed",
         "items": [
+          {
+            "title": "Custom Object Creation Temporarily Unavailable Investigating:- Custom object creation is temporarily unavailab",
+            "what": "",
+            "source": "https://status.gohighlevel.com"
+          },
           {
             "date": "21 Dec",
             "published": "2026-12-21T14:16:37+00:00",
@@ -810,6 +828,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Google debuts Helium and Titanium, as Mistral aims at Chinese vendors",
+        "date": "21 Dec",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSllhLXJoVk1jZFF2UUxjR2psa1RydXFaRDZ6YXc1NDBXVFFWdm1zTEVFQnNISXhkUmVLZThqcTdCN3BWQzlmT25xcDJOcWtVYl9uTE5mbWtfemYySWtZYzljUXhrYzc0ZmRWYWxIZDZ0RkdZZFF1MnhqV21jTDJIcmFhVmtiX0s3U2J4bjZkQUtfMXpyNkFxMmRlbzhVVjVxS01DNEN4TzMxaEtp?oc=5",
+        "what": "Reported by TechTarget",
+        "sort": "2026-12-21T17:34:36+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Mistral releases Nano and Flash 5 open-weight models",
         "date": "21 Dec",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3dxRzhQenBydmZCNy11bHItejRFZHpLLUJJdjZvY3hxc0U5d3lSa2dsOXVlY3BVcm5BcG5IZHQxc1p2QnBTSjh0QzRCcExPMFp1bXBIRHRNX0h3YkM2ZEtNYTZlSTZVRnVKT3NLZkg0bEpHZ1REVmI4OGJzSWJKSXR0WUw4RU1iT2pGeHJNbw?oc=5",
@@ -839,14 +865,6 @@
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHVBX1psbU92ZUM2UUpIVUN5dzBhcjNoTmhWTlNUdFlvQVVLeXFQZUItMFB2SlNqUWJYWktIUVRpQjRSRU1zb0xQOU82NWRpM2VCa1BJcGZFc2M4eDZPdUh0cWJCRWNRSDhaX2NKNHBHOGFmR3UzeUVMYVZFdHBwWFJTOA?oc=5",
         "what": "Reported by CASRAI",
         "sort": "2026-12-19T06:00:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "AWS launches Z.ai's loop-transformer flagship GLM 5.4 on Amazon Bedrock",
-        "date": "18 Dec",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDdoajF6WTI3VHFRSER4VEd3V3FPZFFTdTQ4ZDY1SzBhUTBhR0x0OEpHcHh0SDJkMldTSzFUZE5YT1hqc3AtMW9JMFMzcElfU0NIZEoycGdoVFI3X29RUzhmck45THhFc2xhdXprZm1qWld1Q0NzdHBNeFFzUEo5dDFBbzNpd3hvQUszekhXMnhla2c?oc=5",
-        "what": "Reported by MLQ.ai",
-        "sort": "2026-12-18T19:21:04+00:00"
       },
       {
         "vendor": "google",
@@ -907,5 +925,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "4f4c1e16810049ed"
+  "content_hash": "53b033bed75bf2c5"
 }
