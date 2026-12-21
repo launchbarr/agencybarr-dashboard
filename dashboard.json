@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:36:46.573482+00:00",
+  "generated_at": "2026-12-21T21:36:16.750085+00:00",
   "date_label": "Mon 21 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -660,6 +660,12 @@
         "items": [
           {
             "date": "21 Dec",
+            "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+            "what": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the\u2026",
+            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/"
+          },
+          {
+            "date": "21 Dec",
             "title": "Google debuts Helium and Titanium, as Mistral aims at Chinese vendors",
             "what": "Reported by TechTarget",
             "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSllhLXJoVk1jZFF2UUxjR2psa1RydXFaRDZ6YXc1NDBXVFFWdm1zTEVFQnNISXhkUmVLZThqcTdCN3BWQzlmT25xcDJOcWtVYl9uTE5mbWtfemYySWtZYzljUXhrYzc0ZmRWYWxIZDZ0RkdZZFF1MnhqV21jTDJIcmFhVmtiX0s3U2J4bjZkQUtfMXpyNkFxMmRlbzhVVjVxS01DNEN4TzMxaEtp?oc=5"
@@ -675,9 +681,15 @@
             "title": "Mistral releases Nano and Flash 5 open-weight models",
             "what": "",
             "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3dxRzhQenBydmZCNy11bHItejRFZHpLLUJJdjZvY3hxc0U5d3lSa2dsOXVlY3BVcm5BcG5IZHQxc1p2QnBTSjh0QzRCcExPMFp1bXBIRHRNX0h3YkM2ZEtNYTZlSTZVRnVKT3NLZkg0bEpHZ1REVmI4OGJzSWJKSXR0WUw4RU1iT2pGeHJNbw?oc=5"
+          },
+          {
+            "date": "21 Dec",
+            "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+            "what": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak\u2026",
+            "source": "https://openai.com/index/introducing-gpt-6-2-cyber"
           }
         ],
-        "count": 3
+        "count": 5
       }
     ]
   },
@@ -834,6 +846,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+        "date": "21 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+        "what": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the\u2026",
+        "sort": "2026-12-21T20:25:00+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Google debuts Helium and Titanium, as Mistral aims at Chinese vendors",
         "date": "21 Dec",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSllhLXJoVk1jZFF2UUxjR2psa1RydXFaRDZ6YXc1NDBXVFFWdm1zTEVFQnNISXhkUmVLZThqcTdCN3BWQzlmT25xcDJOcWtVYl9uTE5mbWtfemYySWtZYzljUXhrYzc0ZmRWYWxIZDZ0RkdZZFF1MnhqV21jTDJIcmFhVmtiX0s3U2J4bjZkQUtfMXpyNkFxMmRlbzhVVjVxS01DNEN4TzMxaEtp?oc=5",
@@ -857,12 +877,12 @@
         "sort": "2026-12-21T05:03:47+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
-        "date": "20 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5",
-        "what": "Reported by AI",
-        "sort": "2026-12-20T00:45:03+00:00"
+        "vendor": "openai",
+        "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+        "date": "21 Dec",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "what": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak\u2026",
+        "sort": "2026-12-21T00:00:00+00:00"
       },
       {
         "vendor": "anthropic",
@@ -887,14 +907,6 @@
         "url": "https://openai.com/index/human-oversight-of-ai-research",
         "what": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify\u2026",
         "sort": "2026-12-18T11:30:00+00:00"
-      },
-      {
-        "vendor": "openai",
-        "title": "Introducing GPT-Live-1.2 with full-duplex video",
-        "date": "18 Dec",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2",
-        "what": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-        "sort": "2026-12-18T08:00:00+00:00"
       },
       {
         "vendor": "google",
@@ -923,5 +935,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "15bee849f5966669"
+  "content_hash": "b56363d0286e1e99"
 }
