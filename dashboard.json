@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:14:29.824082+00:00",
+  "generated_at": "2026-12-21T08:56:01.651442+00:00",
   "date_label": "Mon 21 Dec",
   "greeting": "Morning",
   "status": {
@@ -619,8 +619,15 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "21 Dec",
+            "title": "\ud83d\ude80 Introducing Custom Object Record Triggers in Managed Agents!",
+            "what": "Managed Agents can now automatically take action whenever a Custom Object record is created or updated!",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-custom-object-record-triggers-in-managed-agents"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "client",
@@ -656,12 +663,19 @@
     "days": [
       {
         "date": "21 Dec",
-        "kind": "incident",
+        "kind": "mixed",
         "items": [
           {
             "title": "Delayed Execution of Workflow Actions Investigating:- A few customers are experiencing delays in workflow acti",
             "what": "Our team is actively working to resolve the delays.",
             "source": "https://status.gohighlevel.com"
+          },
+          {
+            "date": "21 Dec",
+            "published": "2026-12-21T07:20:46+00:00",
+            "title": "\ud83d\ude80 Introducing Custom Object Record Triggers in Managed Agents!",
+            "what": "Managed Agents can now automatically take action whenever a Custom Object record is created or updated!",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-custom-object-record-triggers-in-managed-agents"
           }
         ]
       },
@@ -743,13 +757,6 @@
             "title": "Geo Permissions: Manage Where Your Business Can Call and Text",
             "what": "Know exactly which countries your sub-accounts can communicate to, and block the rest",
             "source": "https://ideas.gohighlevel.com/announcements/geo-permissions-manage-where-your-business-can-call-and-text"
-          },
-          {
-            "date": "17 Dec",
-            "published": "2026-12-17T02:19:02+00:00",
-            "title": "\u2728 Style Your Website Widgets With AI or Your Own CSS [Founder&apos;s Plan Exclusive]",
-            "what": "Restyle your website widgets just by describing the change! \u2728 The website widget builder now has Custom CSS under Look. Tell Style with AI what you want and it writes the CSS for you, or edit the CSS yourself. \u2728 What's New?",
-            "source": "https://ideas.gohighlevel.com/announcements/style-your-website-widgets-with-ai-or-your-own-css-founders-plan-exclusive"
           }
         ]
       },
@@ -900,5 +907,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "4e46267dc4f0ee80"
+  "content_hash": "3945065da39695ac"
 }
