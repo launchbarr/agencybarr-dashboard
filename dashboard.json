@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:57:12.976823+00:00",
+  "generated_at": "2026-12-21T14:49:20.232566+00:00",
   "date_label": "Mon 21 Dec",
   "greeting": "Morning",
   "status": {
@@ -622,6 +622,12 @@
         "items": [
           {
             "date": "21 Dec",
+            "title": "\u2728 Introducing Course AI ( Labs )",
+            "what": "Course AI \u2014 From Idea to Course in Minutes! Creating a course has never been easier! With Course AI , you can turn your expertise, ideas, and existing content into a structured, professional course in minutes instead of days.",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-course-ai-labs"
+          },
+          {
+            "date": "21 Dec",
             "title": "\ud83c\udfac Instagram Trial Reels now in Social Planner",
             "what": "Experiment with Reels, reach new audiences, and discover what works before sharing content with your followers.",
             "source": "https://ideas.gohighlevel.com/announcements/instagram-trial-reels-now-in-social-planner"
@@ -633,7 +639,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/introducing-custom-object-record-triggers-in-managed-agents"
           }
         ],
-        "count": 2
+        "count": 3
       },
       {
         "key": "client",
@@ -675,6 +681,13 @@
             "title": "Delayed Execution of Workflow Actions Investigating:- A few customers are experiencing delays in workflow acti",
             "what": "Our team is actively working to resolve the delays.",
             "source": "https://status.gohighlevel.com"
+          },
+          {
+            "date": "21 Dec",
+            "published": "2026-12-21T14:16:37+00:00",
+            "title": "\u2728 Introducing Course AI ( Labs )",
+            "what": "Course AI \u2014 From Idea to Course in Minutes! Creating a course has never been easier! With Course AI , you can turn your expertise, ideas, and existing content into a structured, professional course in minutes instead of days.",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-course-ai-labs"
           },
           {
             "date": "21 Dec",
@@ -756,13 +769,6 @@
             "title": "Help desk now in Labs",
             "what": "HighLevel\u2019s own Help desk (ticketing) product, moves from private beta to Labs today.",
             "source": "https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs"
-          },
-          {
-            "date": "17 Dec",
-            "published": "2026-12-17T14:31:26+00:00",
-            "title": "Meta Conversion API: Custom Events, Event Source URL & Event ID",
-            "what": "What\u2019s New?",
-            "source": "https://ideas.gohighlevel.com/announcements/meta-conversion-api-custom-events-event-source-url-event-id"
           }
         ]
       },
@@ -913,5 +919,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "a5be80813c675236"
+  "content_hash": "c6936fa9bd08961a"
 }
