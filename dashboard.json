@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T05:55:38.111961+00:00",
-  "date_label": "Sun 20 Dec",
-  "greeting": "Happy Sunday",
+  "generated_at": "2026-12-21T07:14:29.824082+00:00",
+  "date_label": "Mon 21 Dec",
+  "greeting": "Morning",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -625,18 +625,25 @@
       {
         "key": "client",
         "label": "Incidents",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "21 Dec",
+            "title": "Delayed Execution of Workflow Actions Investigating:- A few customers are experiencing delays in workflow acti",
+            "what": "Our team is actively working to resolve the delays.",
+            "source": "https://status.gohighlevel.com"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "new",
         "label": "Releases",
         "items": [
           {
-            "date": "20 Dec",
-            "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
-            "what": "Reported by AI",
-            "source": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5"
+            "date": "21 Dec",
+            "title": "Mistral releases Nano and Flash 5 open-weight models",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3dxRzhQenBydmZCNy11bHItejRFZHpLLUJJdjZvY3hxc0U5d3lSa2dsOXVlY3BVcm5BcG5IZHQxc1p2QnBTSjh0QzRCcExPMFp1bXBIRHRNX0h3YkM2ZEtNYTZlSTZVRnVKT3NLZkg0bEpHZ1REVmI4OGJzSWJKSXR0WUw4RU1iT2pGeHJNbw?oc=5"
           }
         ],
         "count": 1
@@ -647,6 +654,17 @@
     "window": "Last 7 days",
     "summary": "2 incident, 10 changes",
     "days": [
+      {
+        "date": "21 Dec",
+        "kind": "incident",
+        "items": [
+          {
+            "title": "Delayed Execution of Workflow Actions Investigating:- A few customers are experiencing delays in workflow acti",
+            "what": "Our team is actively working to resolve the delays.",
+            "source": "https://status.gohighlevel.com"
+          }
+        ]
+      },
       {
         "date": "19 Dec",
         "kind": "changes",
@@ -742,17 +760,6 @@
           {
             "title": "AI Studio, Membership Login and Proposal PDF Download Issues",
             "what": "We are aware of an issue affecting AI Studio. Membership login and image uploads were previously unavailable in Production, but this issue has now been resolved. Proposal PDF downloads are still failing. Our team is investigating the issue.",
-            "source": "https://status.gohighlevel.com"
-          }
-        ]
-      },
-      {
-        "date": "14 Dec",
-        "kind": "incident",
-        "items": [
-          {
-            "title": "Delays in Updating Contact Data",
-            "what": "We are investigating delays in processing contact updates. New or edited contacts, tag updates, and bulk actions may take longer than usual to reflect in Contact Search and Smart Lists. Related workflow actions may also be delayed. All.",
             "source": "https://status.gohighlevel.com"
           }
         ]
@@ -893,5 +900,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "f93901587e9b5cdd"
+  "content_hash": "4e46267dc4f0ee80"
 }
