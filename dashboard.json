@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T11:43:14.923125+00:00",
+  "generated_at": "2026-12-21T13:57:12.976823+00:00",
   "date_label": "Mon 21 Dec",
   "greeting": "Morning",
   "status": {
-    "state": "ok",
-    "label": "Online",
+    "state": "degraded",
+    "label": "Degraded",
     "open_incidents": 0
   },
   "sources": [
@@ -584,7 +584,7 @@
       "name": "Stripe",
       "status_url": "https://status.stripe.com",
       "logo": "logos/stripe.png",
-      "state": "ok",
+      "state": "degraded",
       "self": "Stripe",
       "children": [
         {
@@ -609,7 +609,7 @@
         },
         {
           "name": "Acquirers and payment methods",
-          "state": "ok"
+          "state": "degraded"
         }
       ]
     }
@@ -913,5 +913,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "7bf5a74a2e85459d"
+  "content_hash": "a5be80813c675236"
 }
