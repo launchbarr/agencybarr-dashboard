@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:42:19.693735+00:00",
+  "generated_at": "2026-12-21T05:55:38.111961+00:00",
   "date_label": "Sun 20 Dec",
   "greeting": "Happy Sunday",
   "status": {
@@ -796,6 +796,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Mistral releases Nano and Flash 5 open-weight models",
+        "date": "21 Dec",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3dxRzhQenBydmZCNy11bHItejRFZHpLLUJJdjZvY3hxc0U5d3lSa2dsOXVlY3BVcm5BcG5IZHQxc1p2QnBTSjh0QzRCcExPMFp1bXBIRHRNX0h3YkM2ZEtNYTZlSTZVRnVKT3NLZkg0bEpHZ1REVmI4OGJzSWJKSXR0WUw4RU1iT2pGeHJNbw?oc=5",
+        "what": "",
+        "sort": "2026-12-21T05:03:47+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
         "date": "20 Dec",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5",
@@ -825,14 +833,6 @@
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDdoajF6WTI3VHFRSER4VEd3V3FPZFFTdTQ4ZDY1SzBhUTBhR0x0OEpHcHh0SDJkMldTSzFUZE5YT1hqc3AtMW9JMFMzcElfU0NIZEoycGdoVFI3X29RUzhmck45THhFc2xhdXprZm1qWld1Q0NzdHBNeFFzUEo5dDFBbzNpd3hvQUszekhXMnhla2c?oc=5",
         "what": "Reported by MLQ.ai",
         "sort": "2026-12-18T19:21:04+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services",
-        "date": "18 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5",
-        "what": "Reported by Services",
-        "sort": "2026-12-18T19:10:24+00:00"
       },
       {
         "vendor": "google",
@@ -893,5 +893,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "59d834abb761b6ce"
+  "content_hash": "f93901587e9b5cdd"
 }
