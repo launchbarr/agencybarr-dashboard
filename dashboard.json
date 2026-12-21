@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:45:10.941425+00:00",
+  "generated_at": "2026-12-21T16:43:47.280076+00:00",
   "date_label": "Mon 21 Dec",
   "greeting": "Morning",
   "status": {
@@ -644,15 +644,8 @@
       {
         "key": "client",
         "label": "Incidents",
-        "items": [
-          {
-            "date": "21 Dec",
-            "title": "Delayed Execution of Workflow Actions Investigating:- A few customers are experiencing delays in workflow acti",
-            "what": "Our team is actively working to resolve the delays.",
-            "source": "https://status.gohighlevel.com"
-          }
-        ],
-        "count": 1
+        "items": [],
+        "count": 0
       },
       {
         "key": "new",
@@ -671,17 +664,12 @@
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "2 incident, 10 changes",
+    "summary": "1 incident, 10 changes",
     "days": [
       {
         "date": "21 Dec",
-        "kind": "mixed",
+        "kind": "changes",
         "items": [
-          {
-            "title": "Delayed Execution of Workflow Actions Investigating:- A few customers are experiencing delays in workflow acti",
-            "what": "Our team is actively working to resolve the delays.",
-            "source": "https://status.gohighlevel.com"
-          },
           {
             "date": "21 Dec",
             "published": "2026-12-21T14:16:37+00:00",
@@ -919,5 +907,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "b1fd95126765b0c1"
+  "content_hash": "4f4c1e16810049ed"
 }
