@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T17:38:32.263238+00:00",
+  "generated_at": "2026-12-21T18:42:26.238024+00:00",
   "date_label": "Mon 21 Dec",
-  "greeting": "Morning",
+  "greeting": "Afternoon",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -899,14 +899,6 @@
         "sort": "2026-12-16T20:00:00+00:00"
       },
       {
-        "vendor": "anthropic",
-        "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-        "date": "16 Dec",
-        "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-        "what": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and\u2026",
-        "sort": "2026-12-16T10:59:36.752000+00:00"
-      },
-      {
         "vendor": "meta",
         "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
         "date": "16 Dec",
@@ -925,5 +917,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "53b033bed75bf2c5"
+  "content_hash": "560f3486537b7c5f"
 }
