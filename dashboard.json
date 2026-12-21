@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:56:01.651442+00:00",
+  "generated_at": "2026-12-21T11:43:14.923125+00:00",
   "date_label": "Mon 21 Dec",
   "greeting": "Morning",
   "status": {
@@ -622,12 +622,18 @@
         "items": [
           {
             "date": "21 Dec",
+            "title": "\ud83c\udfac Instagram Trial Reels now in Social Planner",
+            "what": "Experiment with Reels, reach new audiences, and discover what works before sharing content with your followers.",
+            "source": "https://ideas.gohighlevel.com/announcements/instagram-trial-reels-now-in-social-planner"
+          },
+          {
+            "date": "21 Dec",
             "title": "\ud83d\ude80 Introducing Custom Object Record Triggers in Managed Agents!",
             "what": "Managed Agents can now automatically take action whenever a Custom Object record is created or updated!",
             "source": "https://ideas.gohighlevel.com/announcements/introducing-custom-object-record-triggers-in-managed-agents"
           }
         ],
-        "count": 1
+        "count": 2
       },
       {
         "key": "client",
@@ -669,6 +675,13 @@
             "title": "Delayed Execution of Workflow Actions Investigating:- A few customers are experiencing delays in workflow acti",
             "what": "Our team is actively working to resolve the delays.",
             "source": "https://status.gohighlevel.com"
+          },
+          {
+            "date": "21 Dec",
+            "published": "2026-12-21T11:09:00+00:00",
+            "title": "\ud83c\udfac Instagram Trial Reels now in Social Planner",
+            "what": "Experiment with Reels, reach new audiences, and discover what works before sharing content with your followers.",
+            "source": "https://ideas.gohighlevel.com/announcements/instagram-trial-reels-now-in-social-planner"
           },
           {
             "date": "21 Dec",
@@ -750,13 +763,6 @@
             "title": "Meta Conversion API: Custom Events, Event Source URL & Event ID",
             "what": "What\u2019s New?",
             "source": "https://ideas.gohighlevel.com/announcements/meta-conversion-api-custom-events-event-source-url-event-id"
-          },
-          {
-            "date": "17 Dec",
-            "published": "2026-12-17T12:32:57+00:00",
-            "title": "Geo Permissions: Manage Where Your Business Can Call and Text",
-            "what": "Know exactly which countries your sub-accounts can communicate to, and block the rest",
-            "source": "https://ideas.gohighlevel.com/announcements/geo-permissions-manage-where-your-business-can-call-and-text"
           }
         ]
       },
@@ -907,5 +913,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "3945065da39695ac"
+  "content_hash": "7bf5a74a2e85459d"
 }
