@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:50:47.070145+00:00",
+  "generated_at": "2026-12-22T14:46:16.760190+00:00",
   "date_label": "Tue 22 Dec",
   "greeting": "Morning",
   "status": {
@@ -659,6 +659,12 @@
         "items": [
           {
             "date": "22 Dec",
+            "title": "Moonshot Launches Kimi Flash Model With Sharply Lower Prices",
+            "what": "Reported by Global",
+            "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQmVUTHRCZDhGcFVraTA0YnFwR2Z0QjBpUzlQcE1Fd1NqcWVuQXpRbkNLczRSTGFyMkstVksyZ1pxZ2tIY08yVTBrRXZKQzZESnBDLXpiVmZpSDRYMVZzdW8xQnJJdEJELTE4SENRZ0lHLVhpSXAwZkJ0TXBHaWtlZmVESTJDdkpzR05mVklBWm5meWE1NWZMeDltTDlKS1h5Y0VWc2xYU3c5WmF4c05acFQ3bWpOdw?oc=5"
+          },
+          {
+            "date": "22 Dec",
             "title": "Moonshot launches fast Kimi K3.2 Flash model",
             "what": "Reported by \u0647\u0627\u0631\u062f\u0648\u064a\u0631",
             "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQnpUbUc5OHJQOXBTTGdFenNsNnRDWmZ2bDEwOUc2T0pDN0lxcFpyR0ZNSUdBbVFDQmVGZmVtWE42elpWN3QyRnlMdDBXS0gxdkI2bk1raVBySnlRRTRZaGlJSXN0dw?oc=5"
@@ -674,12 +680,6 @@
             "title": "Moonshot AI launches Kimi K3.2 Flash with 1M context",
             "what": "Reported by News",
             "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckxLcWVpSEIxVVNoQlRmaml6cm1zS1o5SlFXTUhrRFpkcWR6aUR3ZWRrcURmTjRYc2dqMm83OS1hQlZBNXVNNk1RZWFieVZGRm9MakJBQnl5anVGRUZiczBGMWJsUUFLYkRYYmQxRkNGczVHdVJUdXZjRWVoR0hVQ0RwTVhlN2pzQ09Vcg?oc=5"
-          },
-          {
-            "date": "22 Dec",
-            "title": "Moonshot releases Kimi K3.2 Flash with 1M context at $0.30",
-            "what": "Reported by Pillitteri",
-            "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2QxSmE1QWFHRnRPSVJjZXF4aVYxU3plRjhEQW5ROVFNUW1tanpJS1FUVVIwazc3VTFybDlQSG82V1lseTRKaFZtbEpaWFZlZkxXZEVVYUhZdTJxRmZBdUlGQlZjLTl0VXJySUlUeExXNTNodDN0elFORUhhZ0hZT29rdzdpelpTMUV5QlFNWThHTVFZTkd6eA?oc=5"
           }
         ],
         "count": 4
@@ -828,6 +828,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Moonshot Launches Kimi Flash Model With Sharply Lower Prices",
+        "date": "22 Dec",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQmVUTHRCZDhGcFVraTA0YnFwR2Z0QjBpUzlQcE1Fd1NqcWVuQXpRbkNLczRSTGFyMkstVksyZ1pxZ2tIY08yVTBrRXZKQzZESnBDLXpiVmZpSDRYMVZzdW8xQnJJdEJELTE4SENRZ0lHLVhpSXAwZkJ0TXBHaWtlZmVESTJDdkpzR05mVklBWm5meWE1NWZMeDltTDlKS1h5Y0VWc2xYU3c5WmF4c05acFQ3bWpOdw?oc=5",
+        "what": "Reported by Global",
+        "sort": "2026-12-22T14:09:00+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Moonshot launches fast Kimi K3.2 Flash model",
         "date": "22 Dec",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQnpUbUc5OHJQOXBTTGdFenNsNnRDWmZ2bDEwOUc2T0pDN0lxcFpyR0ZNSUdBbVFDQmVGZmVtWE42elpWN3QyRnlMdDBXS0gxdkI2bk1raVBySnlRRTRZaGlJSXN0dw?oc=5",
@@ -849,14 +857,6 @@
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckxLcWVpSEIxVVNoQlRmaml6cm1zS1o5SlFXTUhrRFpkcWR6aUR3ZWRrcURmTjRYc2dqMm83OS1hQlZBNXVNNk1RZWFieVZGRm9MakJBQnl5anVGRUZiczBGMWJsUUFLYkRYYmQxRkNGczVHdVJUdXZjRWVoR0hVQ0RwTVhlN2pzQ09Vcg?oc=5",
         "what": "Reported by News",
         "sort": "2026-12-22T08:34:36+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Moonshot releases Kimi K3.2 Flash with 1M context at $0.30",
-        "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2QxSmE1QWFHRnRPSVJjZXF4aVYxU3plRjhEQW5ROVFNUW1tanpJS1FUVVIwazc3VTFybDlQSG82V1lseTRKaFZtbEpaWFZlZkxXZEVVYUhZdTJxRmZBdUlGQlZjLTl0VXJySUlUeExXNTNodDN0elFORUhhZ0hZT29rdzdpelpTMUV5QlFNWThHTVFZTkd6eA?oc=5",
-        "what": "Reported by Pillitteri",
-        "sort": "2026-12-22T07:36:21+00:00"
       },
       {
         "vendor": "openai",
@@ -917,5 +917,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "c35bb0c5c960b422"
+  "content_hash": "23fb11eabd47ac5c"
 }
