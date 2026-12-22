@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:46:03.148815+00:00",
+  "generated_at": "2026-12-22T04:47:10.016524+00:00",
   "date_label": "Mon 21 Dec",
   "greeting": "Evening",
   "status": {
@@ -660,24 +660,12 @@
         "items": [
           {
             "date": "21 Dec",
-            "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
-            "what": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the\u2026",
-            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/"
-          },
-          {
-            "date": "21 Dec",
-            "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
-            "what": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the\u2026",
-            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/"
-          },
-          {
-            "date": "21 Dec",
             "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
             "what": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak\u2026",
             "source": "https://openai.com/index/introducing-gpt-6-2-cyber"
           }
         ],
-        "count": 3
+        "count": 1
       }
     ]
   },
@@ -834,11 +822,27 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Moonshot AI Launches First Flash Model Kimi K3.2 Flash, With 1 Million-Token Context and Input Priced at Just CNY 2 per Million Tokens",
+        "date": "22 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zRC0za1hBeWRyeW1jQjMtbkwwT2hpZzdKakd0N2VJNkVjTjh5dk51ZU9aNEk0SjhTcnNVRWs0LXlzb3VxT2ZuaW8zSEhFbU1ockJMdmNNc0dtb0NaaGRoWEg0emVMMERpX0pxaEpuR3pMblp5RlE?oc=5",
+        "what": "Reported by Finance",
+        "sort": "2026-12-22T03:56:00+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Moonshot AI Unveils Kimi K3.2 Flash for Speed and Lower Cost",
+        "date": "22 Dec",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xcUw2aHNjY1QwLUZBeERYQjNjRkVtS0w1UjR2emlEWHhiZlphaXY5RTVpSmdKMElvUFc0OTlpbS05dlFCOThsMXZyTm1zbmJ6UHRWeFRpdkdCSFpseVlDVXZLY0pSSndFcGNqaQ?oc=5",
+        "what": "Reported by Emergent",
+        "sort": "2026-12-22T03:47:57+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
         "date": "22 Dec",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcEZwdEw5Z096N1E0dVk4bmluZEdjUDFTU2dWU3ZYWGtKaDBxSU1DbkhiZGNLTWlrWXpYazlOdkVkSkNrc1lLdERydl9tNm1oNGpsQVFHZnRzYk4zV2doRjdBaWlaZ0VUS1pLVVpMOWh4bXBpSnBYZGlTNVBSaURzQXgxeHhFRmtEcUtrMl9uM3FhQ0h0OVpuNXJlLVE4YVctSzVWSHJqWGF3Znl2d0tqOVIwTk1HUkFxSmliNUlnX2M?oc=5",
         "what": "Reported by Bloomberg.com",
-        "sort": "2026-12-22T02:21:00+00:00"
+        "sort": "2026-12-22T03:46:00+00:00"
       },
       {
         "vendor": "openweights",
@@ -847,22 +851,6 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sY3dhbHF2TFhEUFpQamczREtUcG1xTmh3M1ZHM0lQZENqMDJFTFhBSXdFQ1BiRzI2RGxWdm1hWFhRemVuclk1bXV3RTd4bFBWVmlWTUJibVFSdG94OHZvbVhtRElFUXlCVzA0MkRqcE5kUS0tX3c?oc=5",
         "what": "Reported by Finance",
         "sort": "2026-12-22T00:56:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
-        "date": "21 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
-        "what": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the\u2026",
-        "sort": "2026-12-21T20:25:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
-        "date": "21 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
-        "what": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the\u2026",
-        "sort": "2026-12-21T16:00:00+00:00"
       },
       {
         "vendor": "openai",
@@ -923,5 +911,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "b988915c056bdc1e"
+  "content_hash": "22a6726a7f96b4bc"
 }
