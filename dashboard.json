@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T21:36:16.750085+00:00",
+  "generated_at": "2026-12-22T00:52:04.218136+00:00",
   "date_label": "Mon 21 Dec",
-  "greeting": "Afternoon",
+  "greeting": "Evening",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -672,15 +672,15 @@
           },
           {
             "date": "21 Dec",
-            "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
-            "what": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. Claude Opus 5.6 is the most\u2026",
-            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/"
+            "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+            "what": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the\u2026",
+            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/"
           },
           {
             "date": "21 Dec",
-            "title": "Mistral releases Nano and Flash 5 open-weight models",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3dxRzhQenBydmZCNy11bHItejRFZHpLLUJJdjZvY3hxc0U5d3lSa2dsOXVlY3BVcm5BcG5IZHQxc1p2QnBTSjh0QzRCcExPMFp1bXBIRHRNX0h3YkM2ZEtNYTZlSTZVRnVKT3NLZkg0bEpHZ1REVmI4OGJzSWJKSXR0WUw4RU1iT2pGeHJNbw?oc=5"
+            "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+            "what": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. Claude Opus 5.6 is the most\u2026",
+            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/"
           },
           {
             "date": "21 Dec",
@@ -858,7 +858,15 @@
         "date": "21 Dec",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSllhLXJoVk1jZFF2UUxjR2psa1RydXFaRDZ6YXc1NDBXVFFWdm1zTEVFQnNISXhkUmVLZThqcTdCN3BWQzlmT25xcDJOcWtVYl9uTE5mbWtfemYySWtZYzljUXhrYzc0ZmRWYWxIZDZ0RkdZZFF1MnhqV21jTDJIcmFhVmtiX0s3U2J4bjZkQUtfMXpyNkFxMmRlbzhVVjVxS01DNEN4TzMxaEtp?oc=5",
         "what": "Reported by TechTarget",
-        "sort": "2026-12-21T17:34:36+00:00"
+        "sort": "2026-12-21T19:41:05+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+        "date": "21 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+        "what": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the\u2026",
+        "sort": "2026-12-21T16:00:00+00:00"
       },
       {
         "vendor": "openweights",
@@ -867,14 +875,6 @@
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
         "what": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. Claude Opus 5.6 is the most\u2026",
         "sort": "2026-12-21T15:00:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Mistral releases Nano and Flash 5 open-weight models",
-        "date": "21 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3dxRzhQenBydmZCNy11bHItejRFZHpLLUJJdjZvY3hxc0U5d3lSa2dsOXVlY3BVcm5BcG5IZHQxc1p2QnBTSjh0QzRCcExPMFp1bXBIRHRNX0h3YkM2ZEtNYTZlSTZVRnVKT3NLZkg0bEpHZ1REVmI4OGJzSWJKSXR0WUw4RU1iT2pGeHJNbw?oc=5",
-        "what": "",
-        "sort": "2026-12-21T05:03:47+00:00"
       },
       {
         "vendor": "openai",
@@ -935,5 +935,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "b56363d0286e1e99"
+  "content_hash": "b43d9c6cb006228e"
 }
