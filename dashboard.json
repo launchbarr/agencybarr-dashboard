@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:52:04.218136+00:00",
+  "generated_at": "2026-12-22T01:57:16.980055+00:00",
   "date_label": "Mon 21 Dec",
   "greeting": "Evening",
   "status": {
@@ -678,18 +678,12 @@
           },
           {
             "date": "21 Dec",
-            "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
-            "what": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. Claude Opus 5.6 is the most\u2026",
-            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/"
-          },
-          {
-            "date": "21 Dec",
             "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
             "what": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak\u2026",
             "source": "https://openai.com/index/introducing-gpt-6-2-cyber"
           }
         ],
-        "count": 5
+        "count": 4
       }
     ]
   },
@@ -846,6 +840,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "DeepSeek to Charge Ordinary Users for the First Time: Pay-as-You-Go Model Debuts, Users Can Switch After Free Quota Runs Out",
+        "date": "22 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sY3dhbHF2TFhEUFpQamczREtUcG1xTmh3M1ZHM0lQZENqMDJFTFhBSXdFQ1BiRzI2RGxWdm1hWFhRemVuclk1bXV3RTd4bFBWVmlWTUJibVFSdG94OHZvbVhtRElFUXlCVzA0MkRqcE5kUS0tX3c?oc=5",
+        "what": "Reported by Finance",
+        "sort": "2026-12-22T00:56:00+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
         "date": "21 Dec",
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
@@ -867,14 +869,6 @@
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
         "what": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the\u2026",
         "sort": "2026-12-21T16:00:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
-        "date": "21 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
-        "what": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. Claude Opus 5.6 is the most\u2026",
-        "sort": "2026-12-21T15:00:00+00:00"
       },
       {
         "vendor": "openai",
@@ -935,5 +929,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "b43d9c6cb006228e"
+  "content_hash": "8ecad3d0ca33fcd6"
 }
