@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:47:42.955200+00:00",
+  "generated_at": "2026-12-22T10:44:11.062922+00:00",
   "date_label": "Tue 22 Dec",
   "greeting": "Morning",
   "status": {
@@ -622,6 +622,12 @@
         "items": [
           {
             "date": "22 Dec",
+            "title": "Exclude automated sends from the Conversations list: Keep active conversations at the top",
+            "what": "You can now stop workflow, campaign, and bulk action sends from reshuffling your Conversations inbox.",
+            "source": "https://ideas.gohighlevel.com/announcements/exclude-automated-sends-from-the-conversations-list-keep-active-conversations-at"
+          },
+          {
+            "date": "22 Dec",
             "title": "Your AI Agent Can Now Start Conversations on WhatsApp",
             "what": "Until now, your Conversation AI agent could only reach out first by text message (SMS). Now it can reach out on WhatsApp too.",
             "source": "https://ideas.gohighlevel.com/announcements/your-ai-agent-can-now-start-conversations-on-whatsapp"
@@ -633,7 +639,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/7-new-ways-for-your-ai-agent-to-reach-out-plus-send-delays"
           }
         ],
-        "count": 2
+        "count": 3
       },
       {
         "key": "client",
@@ -665,7 +671,7 @@
           },
           {
             "date": "22 Dec",
-            "title": "Moonshot AI Launches First Flash Model Kimi K3.2 Flash, With 1 Million-Token Context and Input Priced at Just CNY 2 per Million Tokens",
+            "title": "Moonshot AI Debuts First Flash Model, Kimi K3.2 Flash, With 1 Million-Token Context and Input Priced at Just CNY 2 per Million Tokens",
             "what": "Reported by Finance",
             "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zRC0za1hBeWRyeW1jQjMtbkwwT2hpZzdKakd0N2VJNkVjTjh5dk51ZU9aNEk0SjhTcnNVRWs0LXlzb3VxT2ZuaW8zSEhFbU1ockJMdmNNc0dtb0NaaGRoWEg0emVMMERpX0pxaEpuR3pMblp5RlE?oc=5"
           }
@@ -682,6 +688,13 @@
         "date": "22 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "22 Dec",
+            "published": "2026-12-22T10:34:54+00:00",
+            "title": "Exclude automated sends from the Conversations list: Keep active conversations at the top",
+            "what": "You can now stop workflow, campaign, and bulk action sends from reshuffling your Conversations inbox.",
+            "source": "https://ideas.gohighlevel.com/announcements/exclude-automated-sends-from-the-conversations-list-keep-active-conversations-at"
+          },
           {
             "date": "22 Dec",
             "published": "2026-12-22T08:41:15+00:00",
@@ -773,13 +786,6 @@
             "title": "\u2328\ufe0f Conversations: Customize Enter Key Behavior For Sending Messages",
             "what": "Ever pressed Enter to start a new line and sent your reply before you were done? You can now decide whether Enter sends your message or starts a new line.",
             "source": "https://ideas.gohighlevel.com/announcements/conversations-customize-enter-key-behavior-for-sending-messages"
-          },
-          {
-            "date": "17 Dec",
-            "published": "2026-12-17T17:20:50+00:00",
-            "title": "A Simpler Way to Add Tools in the AI Agent Action",
-            "what": "Adding tools to the AI Agent Action in workflows just got a lot simpler. Tick the tools you want, let the AI decide the values, and add them all with one click. Fewer clicks, fewer forms, and every tool you add is ready to use.",
-            "source": "https://ideas.gohighlevel.com/announcements/a-simpler-way-to-add-tools-in-the-ai-agent-action"
           }
         ]
       }
@@ -846,7 +852,7 @@
       },
       {
         "vendor": "openweights",
-        "title": "Moonshot AI Launches First Flash Model Kimi K3.2 Flash, With 1 Million-Token Context and Input Priced at Just CNY 2 per Million Tokens",
+        "title": "Moonshot AI Debuts First Flash Model, Kimi K3.2 Flash, With 1 Million-Token Context and Input Priced at Just CNY 2 per Million Tokens",
         "date": "22 Dec",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zRC0za1hBeWRyeW1jQjMtbkwwT2hpZzdKakd0N2VJNkVjTjh5dk51ZU9aNEk0SjhTcnNVRWs0LXlzb3VxT2ZuaW8zSEhFbU1ockJMdmNNc0dtb0NaaGRoWEg0emVMMERpX0pxaEpuR3pMblp5RlE?oc=5",
         "what": "Reported by Finance",
@@ -911,5 +917,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "0a04042a5befdf38"
+  "content_hash": "ab4fa4f2dee687da"
 }
