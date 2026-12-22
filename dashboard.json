@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:50:20.335093+00:00",
+  "generated_at": "2026-12-22T09:47:42.955200+00:00",
   "date_label": "Tue 22 Dec",
   "greeting": "Morning",
   "status": {
@@ -647,6 +647,12 @@
         "items": [
           {
             "date": "22 Dec",
+            "title": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek",
+            "what": "Reported by Information",
+            "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmkxcHZ0VWtzYzF6RVFlYmxxMlpPcm1EMXdERDVkazREdk5MMXM5cUlxMXdpYmx1YzlHTXF0OGJXNnVjOWxnMmNLdnJyS09kS2J1bWFIOVdpZTBOalNyaE9DNXR5MUFpc3hGV0pVX2ZKelRVSG9KSGlzUGVNeU0yTDBaeUM5d3NEZXhia1ZfNUM4X0k4OU1BQnc1aw?oc=5"
+          },
+          {
+            "date": "22 Dec",
             "title": "Moonshot AI launches Kimi K3.2 Flash with 1M context",
             "what": "Reported by News",
             "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckxLcWVpSEIxVVNoQlRmaml6cm1zS1o5SlFXTUhrRFpkcWR6aUR3ZWRrcURmTjRYc2dqMm83OS1hQlZBNXVNNk1RZWFieVZGRm9MakJBQnl5anVGRUZiczBGMWJsUUFLYkRYYmQxRkNGczVHdVJUdXZjRWVoR0hVQ0RwTVhlN2pzQ09Vcg?oc=5"
@@ -662,12 +668,6 @@
             "title": "Moonshot AI Launches First Flash Model Kimi K3.2 Flash, With 1 Million-Token Context and Input Priced at Just CNY 2 per Million Tokens",
             "what": "Reported by Finance",
             "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zRC0za1hBeWRyeW1jQjMtbkwwT2hpZzdKakd0N2VJNkVjTjh5dk51ZU9aNEk0SjhTcnNVRWs0LXlzb3VxT2ZuaW8zSEhFbU1ockJMdmNNc0dtb0NaaGRoWEg0emVMMERpX0pxaEpuR3pMblp5RlE?oc=5"
-          },
-          {
-            "date": "22 Dec",
-            "title": "Moonshot AI Unveils Kimi K3.2 Flash for Speed and Lower Cost",
-            "what": "Reported by Emergent",
-            "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xcUw2aHNjY1QwLUZBeERYQjNjRkVtS0w1UjR2emlEWHhiZlphaXY5RTVpSmdKMElvUFc0OTlpbS05dlFCOThsMXZyTm1zbmJ6UHRWeFRpdkdCSFpseVlDVXZLY0pSSndFcGNqaQ?oc=5"
           }
         ],
         "count": 4
@@ -822,6 +822,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek",
+        "date": "22 Dec",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmkxcHZ0VWtzYzF6RVFlYmxxMlpPcm1EMXdERDVkazREdk5MMXM5cUlxMXdpYmx1YzlHTXF0OGJXNnVjOWxnMmNLdnJyS09kS2J1bWFIOVdpZTBOalNyaE9DNXR5MUFpc3hGV0pVX2ZKelRVSG9KSGlzUGVNeU0yTDBaeUM5d3NEZXhia1ZfNUM4X0k4OU1BQnc1aw?oc=5",
+        "what": "Reported by Information",
+        "sort": "2026-12-22T09:19:00+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Moonshot AI launches Kimi K3.2 Flash with 1M context",
         "date": "22 Dec",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckxLcWVpSEIxVVNoQlRmaml6cm1zS1o5SlFXTUhrRFpkcWR6aUR3ZWRrcURmTjRYc2dqMm83OS1hQlZBNXVNNk1RZWFieVZGRm9MakJBQnl5anVGRUZiczBGMWJsUUFLYkRYYmQxRkNGczVHdVJUdXZjRWVoR0hVQ0RwTVhlN2pzQ09Vcg?oc=5",
@@ -843,14 +851,6 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zRC0za1hBeWRyeW1jQjMtbkwwT2hpZzdKakd0N2VJNkVjTjh5dk51ZU9aNEk0SjhTcnNVRWs0LXlzb3VxT2ZuaW8zSEhFbU1ockJMdmNNc0dtb0NaaGRoWEg0emVMMERpX0pxaEpuR3pMblp5RlE?oc=5",
         "what": "Reported by Finance",
         "sort": "2026-12-22T03:56:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Moonshot AI Unveils Kimi K3.2 Flash for Speed and Lower Cost",
-        "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xcUw2aHNjY1QwLUZBeERYQjNjRkVtS0w1UjR2emlEWHhiZlphaXY5RTVpSmdKMElvUFc0OTlpbS05dlFCOThsMXZyTm1zbmJ6UHRWeFRpdkdCSFpseVlDVXZLY0pSSndFcGNqaQ?oc=5",
-        "what": "Reported by Emergent",
-        "sort": "2026-12-22T03:47:57+00:00"
       },
       {
         "vendor": "openai",
@@ -911,5 +911,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "5471e1ce81651b11"
+  "content_hash": "0a04042a5befdf38"
 }
