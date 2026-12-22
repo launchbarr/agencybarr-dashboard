@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:44:11.062922+00:00",
+  "generated_at": "2026-12-22T11:39:23.382022+00:00",
   "date_label": "Tue 22 Dec",
   "greeting": "Morning",
   "status": {
@@ -653,6 +653,12 @@
         "items": [
           {
             "date": "22 Dec",
+            "title": "Moonshot launches fast Kimi K3.2 Flash model",
+            "what": "Reported by \u0647\u0627\u0631\u062f\u0648\u064a\u0631",
+            "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQnpUbUc5OHJQOXBTTGdFenNsNnRDWmZ2bDEwOUc2T0pDN0lxcFpyR0ZNSUdBbVFDQmVGZmVtWE42elpWN3QyRnlMdDBXS0gxdkI2bk1raVBySnlRRTRZaGlJSXN0dw?oc=5"
+          },
+          {
+            "date": "22 Dec",
             "title": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek",
             "what": "Reported by Information",
             "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmkxcHZ0VWtzYzF6RVFlYmxxMlpPcm1EMXdERDVkazREdk5MMXM5cUlxMXdpYmx1YzlHTXF0OGJXNnVjOWxnMmNLdnJyS09kS2J1bWFIOVdpZTBOalNyaE9DNXR5MUFpc3hGV0pVX2ZKelRVSG9KSGlzUGVNeU0yTDBaeUM5d3NEZXhia1ZfNUM4X0k4OU1BQnc1aw?oc=5"
@@ -665,15 +671,9 @@
           },
           {
             "date": "22 Dec",
-            "title": "DeepSeek Paid Model Launch: New Users\u2019 Maximum Monthly Cost Only a Few Yuan",
-            "what": "Reported by 36Kr",
-            "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LSFZnU25SZ3NvSDFiZDVOTTNuSGdsRTk2RGk4X2VJVzlVdEJ0VWRseERSX04wd05XS2h6TDBTTVR3MFNqTS11WVlVQmlWSUQtYmRB?oc=5"
-          },
-          {
-            "date": "22 Dec",
-            "title": "Moonshot AI Debuts First Flash Model, Kimi K3.2 Flash, With 1 Million-Token Context and Input Priced at Just CNY 2 per Million Tokens",
-            "what": "Reported by Finance",
-            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zRC0za1hBeWRyeW1jQjMtbkwwT2hpZzdKakd0N2VJNkVjTjh5dk51ZU9aNEk0SjhTcnNVRWs0LXlzb3VxT2ZuaW8zSEhFbU1ockJMdmNNc0dtb0NaaGRoWEg0emVMMERpX0pxaEpuR3pMblp5RlE?oc=5"
+            "title": "Moonshot releases Kimi K3.2 Flash with 1M context at $0.30",
+            "what": "Reported by Pillitteri",
+            "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2QxSmE1QWFHRnRPSVJjZXF4aVYxU3plRjhEQW5ROVFNUW1tanpJS1FUVVIwazc3VTFybDlQSG82V1lseTRKaFZtbEpaWFZlZkxXZEVVYUhZdTJxRmZBdUlGQlZjLTl0VXJySUlUeExXNTNodDN0elFORUhhZ0hZT29rdzdpelpTMUV5QlFNWThHTVFZTkd6eA?oc=5"
           }
         ],
         "count": 4
@@ -828,6 +828,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Moonshot launches fast Kimi K3.2 Flash model",
+        "date": "22 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQnpUbUc5OHJQOXBTTGdFenNsNnRDWmZ2bDEwOUc2T0pDN0lxcFpyR0ZNSUdBbVFDQmVGZmVtWE42elpWN3QyRnlMdDBXS0gxdkI2bk1raVBySnlRRTRZaGlJSXN0dw?oc=5",
+        "what": "Reported by \u0647\u0627\u0631\u062f\u0648\u064a\u0631",
+        "sort": "2026-12-22T09:30:00+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek",
         "date": "22 Dec",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmkxcHZ0VWtzYzF6RVFlYmxxMlpPcm1EMXdERDVkazREdk5MMXM5cUlxMXdpYmx1YzlHTXF0OGJXNnVjOWxnMmNLdnJyS09kS2J1bWFIOVdpZTBOalNyaE9DNXR5MUFpc3hGV0pVX2ZKelRVSG9KSGlzUGVNeU0yTDBaeUM5d3NEZXhia1ZfNUM4X0k4OU1BQnc1aw?oc=5",
@@ -844,19 +852,11 @@
       },
       {
         "vendor": "openweights",
-        "title": "DeepSeek Paid Model Launch: New Users\u2019 Maximum Monthly Cost Only a Few Yuan",
+        "title": "Moonshot releases Kimi K3.2 Flash with 1M context at $0.30",
         "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LSFZnU25SZ3NvSDFiZDVOTTNuSGdsRTk2RGk4X2VJVzlVdEJ0VWRseERSX04wd05XS2h6TDBTTVR3MFNqTS11WVlVQmlWSUQtYmRB?oc=5",
-        "what": "Reported by 36Kr",
-        "sort": "2026-12-22T07:32:39+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Moonshot AI Debuts First Flash Model, Kimi K3.2 Flash, With 1 Million-Token Context and Input Priced at Just CNY 2 per Million Tokens",
-        "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zRC0za1hBeWRyeW1jQjMtbkwwT2hpZzdKakd0N2VJNkVjTjh5dk51ZU9aNEk0SjhTcnNVRWs0LXlzb3VxT2ZuaW8zSEhFbU1ockJMdmNNc0dtb0NaaGRoWEg0emVMMERpX0pxaEpuR3pMblp5RlE?oc=5",
-        "what": "Reported by Finance",
-        "sort": "2026-12-22T03:56:00+00:00"
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2QxSmE1QWFHRnRPSVJjZXF4aVYxU3plRjhEQW5ROVFNUW1tanpJS1FUVVIwazc3VTFybDlQSG82V1lseTRKaFZtbEpaWFZlZkxXZEVVYUhZdTJxRmZBdUlGQlZjLTl0VXJySUlUeExXNTNodDN0elFORUhhZ0hZT29rdzdpelpTMUV5QlFNWThHTVFZTkd6eA?oc=5",
+        "what": "Reported by Pillitteri",
+        "sort": "2026-12-22T07:36:21+00:00"
       },
       {
         "vendor": "openai",
@@ -917,5 +917,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "ab4fa4f2dee687da"
+  "content_hash": "c7aa52f2c396c731"
 }
