@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:44:54.918084+00:00",
+  "generated_at": "2026-12-22T17:40:51.388204+00:00",
   "date_label": "Tue 22 Dec",
   "greeting": "Morning",
   "status": {
@@ -659,30 +659,24 @@
         "items": [
           {
             "date": "22 Dec",
-            "title": "Moonshot Launches Kimi Flash Model With Sharply Lower Prices",
-            "what": "Reported by Global",
-            "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQmVUTHRCZDhGcFVraTA0YnFwR2Z0QjBpUzlQcE1Fd1NqcWVuQXpRbkNLczRSTGFyMkstVksyZ1pxZ2tIY08yVTBrRXZKQzZESnBDLXpiVmZpSDRYMVZzdW8xQnJJdEJELTE4SENRZ0lHLVhpSXAwZkJ0TXBHaWtlZmVESTJDdkpzR05mVklBWm5meWE1NWZMeDltTDlKS1h5Y0VWc2xYU3c5WmF4c05acFQ3bWpOdw?oc=5"
-          },
-          {
-            "date": "22 Dec",
-            "title": "Moonshot launches fast Kimi K3.2 Flash model",
-            "what": "Reported by \u0647\u0627\u0631\u062f\u0648\u064a\u0631",
-            "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQnpUbUc5OHJQOXBTTGdFenNsNnRDWmZ2bDEwOUc2T0pDN0lxcFpyR0ZNSUdBbVFDQmVGZmVtWE42elpWN3QyRnlMdDBXS0gxdkI2bk1raVBySnlRRTRZaGlJSXN0dw?oc=5"
-          },
-          {
-            "date": "22 Dec",
             "title": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek",
             "what": "Reported by Information",
             "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmkxcHZ0VWtzYzF6RVFlYmxxMlpPcm1EMXdERDVkazREdk5MMXM5cUlxMXdpYmx1YzlHTXF0OGJXNnVjOWxnMmNLdnJyS09kS2J1bWFIOVdpZTBOalNyaE9DNXR5MUFpc3hGV0pVX2ZKelRVSG9KSGlzUGVNeU0yTDBaeUM5d3NEZXhia1ZfNUM4X0k4OU1BQnc1aw?oc=5"
           },
           {
             "date": "22 Dec",
-            "title": "Moonshot AI launches Kimi K3.2 Flash with 1M context",
-            "what": "Reported by News",
-            "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckxLcWVpSEIxVVNoQlRmaml6cm1zS1o5SlFXTUhrRFpkcWR6aUR3ZWRrcURmTjRYc2dqMm83OS1hQlZBNXVNNk1RZWFieVZGRm9MakJBQnl5anVGRUZiczBGMWJsUUFLYkRYYmQxRkNGczVHdVJUdXZjRWVoR0hVQ0RwTVhlN2pzQ09Vcg?oc=5"
+            "title": "DeepSeek Paid Model Launch: New Users\u2019 Maximum Monthly Cost Only a Few Yuan",
+            "what": "Reported by 36Kr",
+            "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LSFZnU25SZ3NvSDFiZDVOTTNuSGdsRTk2RGk4X2VJVzlVdEJ0VWRseERSX04wd05XS2h6TDBTTVR3MFNqTS11WVlVQmlWSUQtYmRB?oc=5"
+          },
+          {
+            "date": "22 Dec",
+            "title": "DeepSeek Launching Paid Features: Why It Rejects the Monthly Subscription Model",
+            "what": "Reported by 36Kr",
+            "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XM0Z6ZWIzejdOcnNfeGltaGhyM2tyZ3FKLTAtbmFHU3hOR21jandrQjZacWwwZmtBUUNLdWJOQk9ERHFJN1I2dEZheHF6d1d2cnkw?oc=5"
           }
         ],
-        "count": 4
+        "count": 3
       }
     ]
   },
@@ -828,22 +822,6 @@
     "items": [
       {
         "vendor": "openweights",
-        "title": "Moonshot Launches Kimi Flash Model With Sharply Lower Prices",
-        "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQmVUTHRCZDhGcFVraTA0YnFwR2Z0QjBpUzlQcE1Fd1NqcWVuQXpRbkNLczRSTGFyMkstVksyZ1pxZ2tIY08yVTBrRXZKQzZESnBDLXpiVmZpSDRYMVZzdW8xQnJJdEJELTE4SENRZ0lHLVhpSXAwZkJ0TXBHaWtlZmVESTJDdkpzR05mVklBWm5meWE1NWZMeDltTDlKS1h5Y0VWc2xYU3c5WmF4c05acFQ3bWpOdw?oc=5",
-        "what": "Reported by Global",
-        "sort": "2026-12-22T14:09:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Moonshot launches fast Kimi K3.2 Flash model",
-        "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQnpUbUc5OHJQOXBTTGdFenNsNnRDWmZ2bDEwOUc2T0pDN0lxcFpyR0ZNSUdBbVFDQmVGZmVtWE42elpWN3QyRnlMdDBXS0gxdkI2bk1raVBySnlRRTRZaGlJSXN0dw?oc=5",
-        "what": "Reported by \u0647\u0627\u0631\u062f\u0648\u064a\u0631",
-        "sort": "2026-12-22T09:30:00+00:00"
-      },
-      {
-        "vendor": "openweights",
         "title": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek",
         "date": "22 Dec",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmkxcHZ0VWtzYzF6RVFlYmxxMlpPcm1EMXdERDVkazREdk5MMXM5cUlxMXdpYmx1YzlHTXF0OGJXNnVjOWxnMmNLdnJyS09kS2J1bWFIOVdpZTBOalNyaE9DNXR5MUFpc3hGV0pVX2ZKelRVSG9KSGlzUGVNeU0yTDBaeUM5d3NEZXhia1ZfNUM4X0k4OU1BQnc1aw?oc=5",
@@ -852,11 +830,27 @@
       },
       {
         "vendor": "openweights",
-        "title": "Moonshot AI launches Kimi K3.2 Flash with 1M context",
+        "title": "DeepSeek Paid Model Launch: New Users\u2019 Maximum Monthly Cost Only a Few Yuan",
         "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckxLcWVpSEIxVVNoQlRmaml6cm1zS1o5SlFXTUhrRFpkcWR6aUR3ZWRrcURmTjRYc2dqMm83OS1hQlZBNXVNNk1RZWFieVZGRm9MakJBQnl5anVGRUZiczBGMWJsUUFLYkRYYmQxRkNGczVHdVJUdXZjRWVoR0hVQ0RwTVhlN2pzQ09Vcg?oc=5",
-        "what": "Reported by News",
-        "sort": "2026-12-22T08:34:36+00:00"
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LSFZnU25SZ3NvSDFiZDVOTTNuSGdsRTk2RGk4X2VJVzlVdEJ0VWRseERSX04wd05XS2h6TDBTTVR3MFNqTS11WVlVQmlWSUQtYmRB?oc=5",
+        "what": "Reported by 36Kr",
+        "sort": "2026-12-22T07:32:39+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "DeepSeek Launching Paid Features: Why It Rejects the Monthly Subscription Model",
+        "date": "22 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XM0Z6ZWIzejdOcnNfeGltaGhyM2tyZ3FKLTAtbmFHU3hOR21jandrQjZacWwwZmtBUUNLdWJOQk9ERHFJN1I2dEZheHF6d1d2cnkw?oc=5",
+        "what": "Reported by 36Kr",
+        "sort": "2026-12-22T02:44:33+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+        "date": "21 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+        "what": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the\u2026",
+        "sort": "2026-12-21T20:25:00+00:00"
       },
       {
         "vendor": "openai",
@@ -917,5 +911,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "23fb11eabd47ac5c"
+  "content_hash": "711f3d852e1f4699"
 }
