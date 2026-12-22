@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:56:35.811143+00:00",
+  "generated_at": "2026-12-22T08:00:26.530290+00:00",
   "date_label": "Tue 22 Dec",
   "greeting": "Morning",
   "status": {
@@ -634,6 +634,12 @@
         "items": [
           {
             "date": "22 Dec",
+            "title": "DeepSeek Paid Model Launch: New Users\u2019 Maximum Monthly Cost Only a Few Yuan",
+            "what": "Reported by 36Kr",
+            "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LSFZnU25SZ3NvSDFiZDVOTTNuSGdsRTk2RGk4X2VJVzlVdEJ0VWRseERSX04wd05XS2h6TDBTTVR3MFNqTS11WVlVQmlWSUQtYmRB?oc=5"
+          },
+          {
+            "date": "22 Dec",
             "title": "Moonshot AI Launches First Flash Model Kimi K3.2 Flash, With 1 Million-Token Context and Input Priced at Just CNY 2 per Million Tokens",
             "what": "Reported by Finance",
             "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zRC0za1hBeWRyeW1jQjMtbkwwT2hpZzdKakd0N2VJNkVjTjh5dk51ZU9aNEk0SjhTcnNVRWs0LXlzb3VxT2ZuaW8zSEhFbU1ockJMdmNNc0dtb0NaaGRoWEg0emVMMERpX0pxaEpuR3pMblp5RlE?oc=5"
@@ -649,12 +655,6 @@
             "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
             "what": "Reported by Bloomberg.com",
             "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcEZwdEw5Z096N1E0dVk4bmluZEdjUDFTU2dWU3ZYWGtKaDBxSU1DbkhiZGNLTWlrWXpYazlOdkVkSkNrc1lLdERydl9tNm1oNGpsQVFHZnRzYk4zV2doRjdBaWlaZ0VUS1pLVVpMOWh4bXBpSnBYZGlTNVBSaURzQXgxeHhFRmtEcUtrMl9uM3FhQ0h0OVpuNXJlLVE4YVctSzVWSHJqWGF3Znl2d0tqOVIwTk1HUkFxSmliNUlnX2M?oc=5"
-          },
-          {
-            "date": "22 Dec",
-            "title": "DeepSeek to Charge Ordinary Users for the First Time: Pay-as-You-Go Model Debuts, Users Can Switch After Free Quota Runs Out",
-            "what": "Reported by Finance",
-            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sY3dhbHF2TFhEUFpQamczREtUcG1xTmh3M1ZHM0lQZENqMDJFTFhBSXdFQ1BiRzI2RGxWdm1hWFhRemVuclk1bXV3RTd4bFBWVmlWTUJibVFSdG94OHZvbVhtRElFUXlCVzA0MkRqcE5kUS0tX3c?oc=5"
           }
         ],
         "count": 4
@@ -803,6 +803,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "DeepSeek Paid Model Launch: New Users\u2019 Maximum Monthly Cost Only a Few Yuan",
+        "date": "22 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LSFZnU25SZ3NvSDFiZDVOTTNuSGdsRTk2RGk4X2VJVzlVdEJ0VWRseERSX04wd05XS2h6TDBTTVR3MFNqTS11WVlVQmlWSUQtYmRB?oc=5",
+        "what": "Reported by 36Kr",
+        "sort": "2026-12-22T07:32:39+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Moonshot AI Launches First Flash Model Kimi K3.2 Flash, With 1 Million-Token Context and Input Priced at Just CNY 2 per Million Tokens",
         "date": "22 Dec",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zRC0za1hBeWRyeW1jQjMtbkwwT2hpZzdKakd0N2VJNkVjTjh5dk51ZU9aNEk0SjhTcnNVRWs0LXlzb3VxT2ZuaW8zSEhFbU1ockJMdmNNc0dtb0NaaGRoWEg0emVMMERpX0pxaEpuR3pMblp5RlE?oc=5",
@@ -824,14 +832,6 @@
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcEZwdEw5Z096N1E0dVk4bmluZEdjUDFTU2dWU3ZYWGtKaDBxSU1DbkhiZGNLTWlrWXpYazlOdkVkSkNrc1lLdERydl9tNm1oNGpsQVFHZnRzYk4zV2doRjdBaWlaZ0VUS1pLVVpMOWh4bXBpSnBYZGlTNVBSaURzQXgxeHhFRmtEcUtrMl9uM3FhQ0h0OVpuNXJlLVE4YVctSzVWSHJqWGF3Znl2d0tqOVIwTk1HUkFxSmliNUlnX2M?oc=5",
         "what": "Reported by Bloomberg.com",
         "sort": "2026-12-22T03:46:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "DeepSeek to Charge Ordinary Users for the First Time: Pay-as-You-Go Model Debuts, Users Can Switch After Free Quota Runs Out",
-        "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sY3dhbHF2TFhEUFpQamczREtUcG1xTmh3M1ZHM0lQZENqMDJFTFhBSXdFQ1BiRzI2RGxWdm1hWFhRemVuclk1bXV3RTd4bFBWVmlWTUJibVFSdG94OHZvbVhtRElFUXlCVzA0MkRqcE5kUS0tX3c?oc=5",
-        "what": "Reported by Finance",
-        "sort": "2026-12-22T00:56:00+00:00"
       },
       {
         "vendor": "openai",
@@ -892,5 +892,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "cf232791a1e530d8"
+  "content_hash": "9e8402d1990fea71"
 }
