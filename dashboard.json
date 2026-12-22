@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:00:26.530290+00:00",
+  "generated_at": "2026-12-22T08:50:20.335093+00:00",
   "date_label": "Tue 22 Dec",
   "greeting": "Morning",
   "status": {
@@ -619,8 +619,21 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "22 Dec",
+            "title": "Your AI Agent Can Now Start Conversations on WhatsApp",
+            "what": "Until now, your Conversation AI agent could only reach out first by text message (SMS). Now it can reach out on WhatsApp too.",
+            "source": "https://ideas.gohighlevel.com/announcements/your-ai-agent-can-now-start-conversations-on-whatsapp"
+          },
+          {
+            "date": "22 Dec",
+            "title": "7 New Ways for Your AI Agent to Reach Out, Plus Send Delays",
+            "what": "Your Conversation AI agent can now reach out first at seven new moments, like when someone cancels an appointment, misses one, or fills out a survey.",
+            "source": "https://ideas.gohighlevel.com/announcements/7-new-ways-for-your-ai-agent-to-reach-out-plus-send-delays"
+          }
+        ],
+        "count": 2
       },
       {
         "key": "client",
@@ -632,6 +645,12 @@
         "key": "new",
         "label": "Releases",
         "items": [
+          {
+            "date": "22 Dec",
+            "title": "Moonshot AI launches Kimi K3.2 Flash with 1M context",
+            "what": "Reported by News",
+            "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckxLcWVpSEIxVVNoQlRmaml6cm1zS1o5SlFXTUhrRFpkcWR6aUR3ZWRrcURmTjRYc2dqMm83OS1hQlZBNXVNNk1RZWFieVZGRm9MakJBQnl5anVGRUZiczBGMWJsUUFLYkRYYmQxRkNGczVHdVJUdXZjRWVoR0hVQ0RwTVhlN2pzQ09Vcg?oc=5"
+          },
           {
             "date": "22 Dec",
             "title": "DeepSeek Paid Model Launch: New Users\u2019 Maximum Monthly Cost Only a Few Yuan",
@@ -649,12 +668,6 @@
             "title": "Moonshot AI Unveils Kimi K3.2 Flash for Speed and Lower Cost",
             "what": "Reported by Emergent",
             "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xcUw2aHNjY1QwLUZBeERYQjNjRkVtS0w1UjR2emlEWHhiZlphaXY5RTVpSmdKMElvUFc0OTlpbS05dlFCOThsMXZyTm1zbmJ6UHRWeFRpdkdCSFpseVlDVXZLY0pSSndFcGNqaQ?oc=5"
-          },
-          {
-            "date": "22 Dec",
-            "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
-            "what": "Reported by Bloomberg.com",
-            "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcEZwdEw5Z096N1E0dVk4bmluZEdjUDFTU2dWU3ZYWGtKaDBxSU1DbkhiZGNLTWlrWXpYazlOdkVkSkNrc1lLdERydl9tNm1oNGpsQVFHZnRzYk4zV2doRjdBaWlaZ0VUS1pLVVpMOWh4bXBpSnBYZGlTNVBSaURzQXgxeHhFRmtEcUtrMl9uM3FhQ0h0OVpuNXJlLVE4YVctSzVWSHJqWGF3Znl2d0tqOVIwTk1HUkFxSmliNUlnX2M?oc=5"
           }
         ],
         "count": 4
@@ -665,6 +678,26 @@
     "window": "Last 7 days",
     "summary": "1 incident, 10 changes",
     "days": [
+      {
+        "date": "22 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "22 Dec",
+            "published": "2026-12-22T08:41:15+00:00",
+            "title": "Your AI Agent Can Now Start Conversations on WhatsApp",
+            "what": "Until now, your Conversation AI agent could only reach out first by text message (SMS). Now it can reach out on WhatsApp too.",
+            "source": "https://ideas.gohighlevel.com/announcements/your-ai-agent-can-now-start-conversations-on-whatsapp"
+          },
+          {
+            "date": "22 Dec",
+            "published": "2026-12-22T08:40:49+00:00",
+            "title": "7 New Ways for Your AI Agent to Reach Out, Plus Send Delays",
+            "what": "Your Conversation AI agent can now reach out first at seven new moments, like when someone cancels an appointment, misses one, or fills out a survey.",
+            "source": "https://ideas.gohighlevel.com/announcements/7-new-ways-for-your-ai-agent-to-reach-out-plus-send-delays"
+          }
+        ]
+      },
       {
         "date": "21 Dec",
         "kind": "mixed",
@@ -747,20 +780,6 @@
             "title": "A Simpler Way to Add Tools in the AI Agent Action",
             "what": "Adding tools to the AI Agent Action in workflows just got a lot simpler. Tick the tools you want, let the AI decide the values, and add them all with one click. Fewer clicks, fewer forms, and every tool you add is ready to use.",
             "source": "https://ideas.gohighlevel.com/announcements/a-simpler-way-to-add-tools-in-the-ai-agent-action"
-          },
-          {
-            "date": "17 Dec",
-            "published": "2026-12-17T16:03:15+00:00",
-            "title": "WhatsApp message rates update for January 1, 2027",
-            "what": "Meta is updating its WhatsApp rate card on January 1, 2027 . Only three markets change: messages to India and Indonesia get cheaper, and utility and service messages to Colombia go up.",
-            "source": "https://ideas.gohighlevel.com/announcements/whatsapp-message-rates-update-for-january-1-2027"
-          },
-          {
-            "date": "17 Dec",
-            "published": "2026-12-17T15:03:02+00:00",
-            "title": "Help desk now in Labs",
-            "what": "HighLevel\u2019s own Help desk (ticketing) product, moves from private beta to Labs today.",
-            "source": "https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs"
           }
         ]
       }
@@ -803,6 +822,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Moonshot AI launches Kimi K3.2 Flash with 1M context",
+        "date": "22 Dec",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckxLcWVpSEIxVVNoQlRmaml6cm1zS1o5SlFXTUhrRFpkcWR6aUR3ZWRrcURmTjRYc2dqMm83OS1hQlZBNXVNNk1RZWFieVZGRm9MakJBQnl5anVGRUZiczBGMWJsUUFLYkRYYmQxRkNGczVHdVJUdXZjRWVoR0hVQ0RwTVhlN2pzQ09Vcg?oc=5",
+        "what": "Reported by News",
+        "sort": "2026-12-22T08:34:36+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "DeepSeek Paid Model Launch: New Users\u2019 Maximum Monthly Cost Only a Few Yuan",
         "date": "22 Dec",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LSFZnU25SZ3NvSDFiZDVOTTNuSGdsRTk2RGk4X2VJVzlVdEJ0VWRseERSX04wd05XS2h6TDBTTVR3MFNqTS11WVlVQmlWSUQtYmRB?oc=5",
@@ -824,14 +851,6 @@
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xcUw2aHNjY1QwLUZBeERYQjNjRkVtS0w1UjR2emlEWHhiZlphaXY5RTVpSmdKMElvUFc0OTlpbS05dlFCOThsMXZyTm1zbmJ6UHRWeFRpdkdCSFpseVlDVXZLY0pSSndFcGNqaQ?oc=5",
         "what": "Reported by Emergent",
         "sort": "2026-12-22T03:47:57+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
-        "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcEZwdEw5Z096N1E0dVk4bmluZEdjUDFTU2dWU3ZYWGtKaDBxSU1DbkhiZGNLTWlrWXpYazlOdkVkSkNrc1lLdERydl9tNm1oNGpsQVFHZnRzYk4zV2doRjdBaWlaZ0VUS1pLVVpMOWh4bXBpSnBYZGlTNVBSaURzQXgxeHhFRmtEcUtrMl9uM3FhQ0h0OVpuNXJlLVE4YVctSzVWSHJqWGF3Znl2d0tqOVIwTk1HUkFxSmliNUlnX2M?oc=5",
-        "what": "Reported by Bloomberg.com",
-        "sort": "2026-12-22T03:46:00+00:00"
       },
       {
         "vendor": "openai",
@@ -892,5 +911,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "9e8402d1990fea71"
+  "content_hash": "5471e1ce81651b11"
 }
