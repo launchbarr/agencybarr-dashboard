@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:43:54.949548+00:00",
+  "generated_at": "2026-12-22T19:46:35.301526+00:00",
   "date_label": "Tue 22 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -665,6 +665,12 @@
         "items": [
           {
             "date": "22 Dec",
+            "title": "How we got Gemini back to the frontier",
+            "what": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+          },
+          {
+            "date": "22 Dec",
             "title": "Kimi K3.2 Flash: Moonshot Unveils Cheaper AI for Chinese Chips",
             "what": "Reported by ClashReport",
             "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdHZHOFFFbWVFMTl2aGMwTUxDTVVuTzkwVWx4VTZkZnNqZnBDbWh3SUtvYkRzYUpPTk1YaXQtSENUVW1aU01FSm1wemFDTWJPNXMxTmZXay10NEw5YWJSQTVjNGhkRFJ1LWhfX2YtNlM5V2VwRW1xZHVzVHNwYUljMS1lb3BXc3VPeGV0Y3dLVUZwNUpNaUJyZllXMVprdjRqS3RPRGwxSUVOU29hT2NzMU5hTlBQNHF1U0E?oc=5"
@@ -683,12 +689,18 @@
           },
           {
             "date": "22 Dec",
+            "title": "An update on OpenAI\u2019s approach to safety cases",
+            "what": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+            "source": "https://openai.com/index/openai-safety-cases-update"
+          },
+          {
+            "date": "22 Dec",
             "title": "Moonshot launches fast Kimi K3.2 Flash model",
             "what": "Reported by \u0647\u0627\u0631\u062f\u0648\u064a\u0631",
             "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQnpUbUc5OHJQOXBTTGdFenNsNnRDWmZ2bDEwOUc2T0pDN0lxcFpyR0ZNSUdBbVFDQmVGZmVtWE42elpWN3QyRnlMdDBXS0gxdkI2bk1raVBySnlRRTRZaGlJSXN0dw?oc=5"
           }
         ],
-        "count": 4
+        "count": 6
       }
     ]
   },
@@ -833,6 +845,14 @@
     ],
     "items": [
       {
+        "vendor": "google",
+        "title": "How we got Gemini back to the frontier",
+        "date": "22 Dec",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+        "what": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+        "sort": "2026-12-22T19:20:00+00:00"
+      },
+      {
         "vendor": "openweights",
         "title": "Kimi K3.2 Flash: Moonshot Unveils Cheaper AI for Chinese Chips",
         "date": "22 Dec",
@@ -855,6 +875,14 @@
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQmVUTHRCZDhGcFVraTA0YnFwR2Z0QjBpUzlQcE1Fd1NqcWVuQXpRbkNLczRSTGFyMkstVksyZ1pxZ2tIY08yVTBrRXZKQzZESnBDLXpiVmZpSDRYMVZzdW8xQnJJdEJELTE4SENRZ0lHLVhpSXAwZkJ0TXBHaWtlZmVESTJDdkpzR05mVklBWm5meWE1NWZMeDltTDlKS1h5Y0VWc2xYU3c5WmF4c05acFQ3bWpOdw?oc=5",
         "what": "Reported by Global",
         "sort": "2026-12-22T14:09:00+00:00"
+      },
+      {
+        "vendor": "openai",
+        "title": "An update on OpenAI\u2019s approach to safety cases",
+        "date": "22 Dec",
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "what": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+        "sort": "2026-12-22T12:00:00+00:00"
       },
       {
         "vendor": "openweights",
@@ -889,22 +917,6 @@
         "sort": "2026-12-18T16:00:00+00:00"
       },
       {
-        "vendor": "openai",
-        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "date": "18 Dec",
-        "url": "https://openai.com/index/human-oversight-of-ai-research",
-        "what": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify\u2026",
-        "sort": "2026-12-18T11:30:00+00:00"
-      },
-      {
-        "vendor": "google",
-        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "date": "16 Dec",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-        "what": "Today, we\u2019re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real",
-        "sort": "2026-12-16T20:00:00+00:00"
-      },
-      {
         "vendor": "meta",
         "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
         "date": "16 Dec",
@@ -923,5 +935,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "fc89ea18dcb43ac4"
+  "content_hash": "3fe467cf0ae622a0"
 }
