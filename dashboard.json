@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:49:30.375919+00:00",
+  "generated_at": "2026-12-23T05:45:13.931753+00:00",
   "date_label": "Tue 22 Dec",
   "greeting": "Evening",
   "status": {
@@ -909,25 +909,9 @@
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
         "what": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
         "sort": "2026-12-18T16:00:00+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
-        "date": "16 Dec",
-        "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
-        "what": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily\u2026",
-        "sort": "2026-12-16T05:24:13+00:00"
-      },
-      {
-        "vendor": "meta",
-        "title": "Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for Everyone",
-        "date": "16 Dec",
-        "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
-        "what": "Muse, Meta\u2019s personal AI agent is now available in India. The post Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for\u2026",
-        "sort": "2026-12-16T05:16:27+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "d30ef6e1809acba2"
+  "content_hash": "253d5c722f99b5af"
 }
