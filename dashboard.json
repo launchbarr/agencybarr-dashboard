@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T19:46:35.301526+00:00",
+  "generated_at": "2026-12-23T04:49:30.375919+00:00",
   "date_label": "Tue 22 Dec",
-  "greeting": "Afternoon",
+  "greeting": "Evening",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -692,15 +692,9 @@
             "title": "An update on OpenAI\u2019s approach to safety cases",
             "what": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
             "source": "https://openai.com/index/openai-safety-cases-update"
-          },
-          {
-            "date": "22 Dec",
-            "title": "Moonshot launches fast Kimi K3.2 Flash model",
-            "what": "Reported by \u0647\u0627\u0631\u062f\u0648\u064a\u0631",
-            "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQnpUbUc5OHJQOXBTTGdFenNsNnRDWmZ2bDEwOUc2T0pDN0lxcFpyR0ZNSUdBbVFDQmVGZmVtWE42elpWN3QyRnlMdDBXS0gxdkI2bk1raVBySnlRRTRZaGlJSXN0dw?oc=5"
           }
         ],
-        "count": 6
+        "count": 5
       }
     ]
   },
@@ -845,6 +839,14 @@
     ],
     "items": [
       {
+        "vendor": "openweights",
+        "title": "Moonshot Launches Kimi K3.2 Flash, 0 Specs Public",
+        "date": "23 Dec",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWprdEZkT0tJWjVzMHAtbHhCSlAxVlluQWRxaWZ1VlNwXzdma2w3d2J5SnZXdFJtdEVxZDRaVHA2WnkzcGlsVm1tNG1WZGZwblYyLVJEZlBNdVlEbDZwRTB1b1BndWVHdVF4ZThnN21BelM4SjI1N25VOUp0LTZHdHVBU1F4RVBHcHZhQlNQN05wRjVwcnc?oc=5",
+        "what": "Reported by shattered.io",
+        "sort": "2026-12-23T04:38:26+00:00"
+      },
+      {
         "vendor": "google",
         "title": "How we got Gemini back to the frontier",
         "date": "22 Dec",
@@ -883,14 +885,6 @@
         "url": "https://openai.com/index/openai-safety-cases-update",
         "what": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
         "sort": "2026-12-22T12:00:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Moonshot launches fast Kimi K3.2 Flash model",
-        "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQnpUbUc5OHJQOXBTTGdFenNsNnRDWmZ2bDEwOUc2T0pDN0lxcFpyR0ZNSUdBbVFDQmVGZmVtWE42elpWN3QyRnlMdDBXS0gxdkI2bk1raVBySnlRRTRZaGlJSXN0dw?oc=5",
-        "what": "Reported by \u0647\u0627\u0631\u062f\u0648\u064a\u0631",
-        "sort": "2026-12-22T09:30:00+00:00"
       },
       {
         "vendor": "openai",
@@ -935,5 +929,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "3fe467cf0ae622a0"
+  "content_hash": "d30ef6e1809acba2"
 }
