@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:55:36.123792+00:00",
+  "generated_at": "2026-12-23T08:00:38.043762+00:00",
   "date_label": "Wed 23 Dec",
   "greeting": "Morning",
   "status": {
@@ -619,8 +619,57 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "23 Dec",
+            "title": "Reorder speakers by drag and drop",
+            "what": "Speakers used to stay in the order you added them, so a headliner confirmed late sat at the bottom of the lineup. Now you can put your speakers in any order, and the event page and Client Portal follow it.",
+            "source": "https://ideas.gohighlevel.com/announcements/reorder-speakers-by-drag-and-drop"
+          },
+          {
+            "date": "23 Dec",
+            "title": "Add event tickets to Apple Wallet and Google Wallet",
+            "what": "Attendees can now save their event ticket to Apple Wallet or Google Wallet, so it's ready at the door. Add to Wallet after checkout.",
+            "source": "https://ideas.gohighlevel.com/announcements/add-event-tickets-to-apple-wallet-and-google-wallet"
+          },
+          {
+            "date": "23 Dec",
+            "title": "Automate your event registrations with Workflows",
+            "what": "Your event journey can now run on autopilot. Events now connects with Workflows, so registrations can start automations and automations can register people for events. New trigger: Event Registration.",
+            "source": "https://ideas.gohighlevel.com/announcements/automate-your-event-registrations-with-workflows"
+          },
+          {
+            "date": "23 Dec",
+            "title": "Events now works in 13 languages",
+            "what": "Events now shows in each user's selected language, for organizers and attendees alike. For organizers. Creating and managing events, and every Events setting, are translated. For attendees.",
+            "source": "https://ideas.gohighlevel.com/announcements/events-now-works-in-13-languages"
+          },
+          {
+            "date": "23 Dec",
+            "title": "Meeting links in calendar entries and a smoother event checkout",
+            "what": "Registering for an event is now smoother, with meeting links in calendar entries, a better checkout on iOS Safari and clearer errors. Meeting links in calendar entries.",
+            "source": "https://ideas.gohighlevel.com/announcements/meeting-links-in-calendar-entries-and-a-smoother-event-checkout"
+          },
+          {
+            "date": "23 Dec",
+            "title": "Unpublish events without deleting them",
+            "what": "Publishing an event used to be a one-way step. Once it was live, the only way back to Draft was to delete it. Now you can take a live event offline, make changes and publish it again.",
+            "source": "https://ideas.gohighlevel.com/announcements/unpublish-events-without-deleting-them"
+          },
+          {
+            "date": "23 Dec",
+            "title": "Rich event link previews and faster check-in for large events",
+            "what": "Event links shared from a custom domain used to show a plain \"Event Details\" card with no image, name or date. On large events, the Registrations and Check-in screens also loaded slowly. Both are fixed. Rich link previews.",
+            "source": "https://ideas.gohighlevel.com/announcements/rich-event-link-previews-and-faster-check-in-for-large-events"
+          },
+          {
+            "date": "23 Dec",
+            "title": "Agenda by ticket type: VIP sessions for VIP tickets",
+            "what": "Your VIP Pass promises extras, like a speaker dinner. Until now, the agenda showed every session to everyone. Now you can set each session to the tickets it's for, so every attendee sees the agenda their ticket includes.",
+            "source": "https://ideas.gohighlevel.com/announcements/agenda-by-ticket-type-vip-sessions-for-vip-tickets"
+          }
+        ],
+        "count": 8
       },
       {
         "key": "client",
@@ -648,6 +697,68 @@
     "summary": "1 incident, 10 changes",
     "days": [
       {
+        "date": "23 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "23 Dec",
+            "published": "2026-12-23T07:50:10+00:00",
+            "title": "Reorder speakers by drag and drop",
+            "what": "Speakers used to stay in the order you added them, so a headliner confirmed late sat at the bottom of the lineup. Now you can put your speakers in any order, and the event page and Client Portal follow it.",
+            "source": "https://ideas.gohighlevel.com/announcements/reorder-speakers-by-drag-and-drop"
+          },
+          {
+            "date": "23 Dec",
+            "published": "2026-12-23T07:49:56+00:00",
+            "title": "Add event tickets to Apple Wallet and Google Wallet",
+            "what": "Attendees can now save their event ticket to Apple Wallet or Google Wallet, so it's ready at the door. Add to Wallet after checkout.",
+            "source": "https://ideas.gohighlevel.com/announcements/add-event-tickets-to-apple-wallet-and-google-wallet"
+          },
+          {
+            "date": "23 Dec",
+            "published": "2026-12-23T07:49:44+00:00",
+            "title": "Automate your event registrations with Workflows",
+            "what": "Your event journey can now run on autopilot. Events now connects with Workflows, so registrations can start automations and automations can register people for events. New trigger: Event Registration.",
+            "source": "https://ideas.gohighlevel.com/announcements/automate-your-event-registrations-with-workflows"
+          },
+          {
+            "date": "23 Dec",
+            "published": "2026-12-23T07:49:31+00:00",
+            "title": "Events now works in 13 languages",
+            "what": "Events now shows in each user's selected language, for organizers and attendees alike. For organizers. Creating and managing events, and every Events setting, are translated. For attendees.",
+            "source": "https://ideas.gohighlevel.com/announcements/events-now-works-in-13-languages"
+          },
+          {
+            "date": "23 Dec",
+            "published": "2026-12-23T07:49:13+00:00",
+            "title": "Meeting links in calendar entries and a smoother event checkout",
+            "what": "Registering for an event is now smoother, with meeting links in calendar entries, a better checkout on iOS Safari and clearer errors. Meeting links in calendar entries.",
+            "source": "https://ideas.gohighlevel.com/announcements/meeting-links-in-calendar-entries-and-a-smoother-event-checkout"
+          },
+          {
+            "date": "23 Dec",
+            "published": "2026-12-23T07:48:53+00:00",
+            "title": "Unpublish events without deleting them",
+            "what": "Publishing an event used to be a one-way step. Once it was live, the only way back to Draft was to delete it. Now you can take a live event offline, make changes and publish it again.",
+            "source": "https://ideas.gohighlevel.com/announcements/unpublish-events-without-deleting-them"
+          },
+          {
+            "date": "23 Dec",
+            "published": "2026-12-23T07:47:53+00:00",
+            "title": "Rich event link previews and faster check-in for large events",
+            "what": "Event links shared from a custom domain used to show a plain \"Event Details\" card with no image, name or date. On large events, the Registrations and Check-in screens also loaded slowly. Both are fixed. Rich link previews.",
+            "source": "https://ideas.gohighlevel.com/announcements/rich-event-link-previews-and-faster-check-in-for-large-events"
+          },
+          {
+            "date": "23 Dec",
+            "published": "2026-12-23T07:47:29+00:00",
+            "title": "Agenda by ticket type: VIP sessions for VIP tickets",
+            "what": "Your VIP Pass promises extras, like a speaker dinner. Until now, the agenda showed every session to everyone. Now you can set each session to the tickets it's for, so every attendee sees the agenda their ticket includes.",
+            "source": "https://ideas.gohighlevel.com/announcements/agenda-by-ticket-type-vip-sessions-for-vip-tickets"
+          }
+        ]
+      },
+      {
         "date": "22 Dec",
         "kind": "changes",
         "items": [
@@ -664,85 +775,17 @@
             "title": "\ud83c\udf19 Set Restaurant Hours That Run Past Midnight [Founder&apos;s Plan Exclusive]",
             "what": "Open until 2 AM? Now your restaurant hours can say so! \ud83c\udf19 Location hours can now run past midnight. Choose a closing time like 2:00 AM, or close right at midnight, and your restaurant website shows the right hours.",
             "source": "https://ideas.gohighlevel.com/announcements/set-restaurant-hours-that-run-past-midnight-founders-plan-exclusive"
-          },
-          {
-            "date": "22 Dec",
-            "published": "2026-12-22T10:34:54+00:00",
-            "title": "Exclude automated sends from the Conversations list: Keep active conversations at the top",
-            "what": "You can now stop workflow, campaign, and bulk action sends from reshuffling your Conversations inbox.",
-            "source": "https://ideas.gohighlevel.com/announcements/exclude-automated-sends-from-the-conversations-list-keep-active-conversations-at"
-          },
-          {
-            "date": "22 Dec",
-            "published": "2026-12-22T08:41:15+00:00",
-            "title": "Your AI Agent Can Now Start Conversations on WhatsApp",
-            "what": "Until now, your Conversation AI agent could only reach out first by text message (SMS). Now it can reach out on WhatsApp too.",
-            "source": "https://ideas.gohighlevel.com/announcements/your-ai-agent-can-now-start-conversations-on-whatsapp"
-          },
-          {
-            "date": "22 Dec",
-            "published": "2026-12-22T08:40:49+00:00",
-            "title": "7 New Ways for Your AI Agent to Reach Out, Plus Send Delays",
-            "what": "Your Conversation AI agent can now reach out first at seven new moments, like when someone cancels an appointment, misses one, or fills out a survey.",
-            "source": "https://ideas.gohighlevel.com/announcements/7-new-ways-for-your-ai-agent-to-reach-out-plus-send-delays"
           }
         ]
       },
       {
         "date": "21 Dec",
-        "kind": "mixed",
+        "kind": "incident",
         "items": [
           {
             "title": "Custom Object Creation Temporarily Unavailable Investigating:- Custom object creation is temporarily unavailab",
             "what": "",
             "source": "https://status.gohighlevel.com"
-          },
-          {
-            "date": "21 Dec",
-            "published": "2026-12-21T14:16:37+00:00",
-            "title": "\u2728 Introducing Course AI ( Labs )",
-            "what": "Course AI \u2014 From Idea to Course in Minutes! Creating a course has never been easier! With Course AI , you can turn your expertise, ideas, and existing content into a structured, professional course in minutes instead of days.",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-course-ai-labs"
-          },
-          {
-            "date": "21 Dec",
-            "published": "2026-12-21T11:09:00+00:00",
-            "title": "\ud83c\udfac Instagram Trial Reels now in Social Planner",
-            "what": "Experiment with Reels, reach new audiences, and discover what works before sharing content with your followers.",
-            "source": "https://ideas.gohighlevel.com/announcements/instagram-trial-reels-now-in-social-planner"
-          },
-          {
-            "date": "21 Dec",
-            "published": "2026-12-21T07:20:46+00:00",
-            "title": "\ud83d\ude80 Introducing Custom Object Record Triggers in Managed Agents!",
-            "what": "Managed Agents can now automatically take action whenever a Custom Object record is created or updated!",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-custom-object-record-triggers-in-managed-agents"
-          }
-        ]
-      },
-      {
-        "date": "19 Dec",
-        "kind": "changes",
-        "items": [
-          {
-            "date": "19 Dec",
-            "published": "2026-12-19T03:31:54+00:00",
-            "title": "Introducing New Templates",
-            "what": "We are thrilled to announce our new web templates, designed to elevate your marketing efforts.",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-new-templates-118"
-          }
-        ]
-      },
-      {
-        "date": "18 Dec",
-        "kind": "changes",
-        "items": [
-          {
-            "date": "18 Dec",
-            "published": "2026-12-18T15:48:04+00:00",
-            "title": "Conversations: Bulk emails sent via SMTP no longer mark conversations as read",
-            "what": "When you send an email through Bulk Actions or an email campaign using SMTP, it still appears in the conversation. It no longer counts as a reply from your team.",
-            "source": "https://ideas.gohighlevel.com/announcements/conversations-bulk-emails-sent-via-smtp-no-longer-mark-conversations-as-read"
           }
         ]
       }
@@ -858,5 +901,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "8ab3b06a504093cd"
+  "content_hash": "aa01e94b477675db"
 }
