@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:00:38.043762+00:00",
+  "generated_at": "2026-12-23T08:51:02.792854+00:00",
   "date_label": "Wed 23 Dec",
   "greeting": "Morning",
   "status": {
@@ -622,6 +622,18 @@
         "items": [
           {
             "date": "23 Dec",
+            "title": "Conversations: Edit and Delete Internal Comments",
+            "what": "Overview: We have added edit and delete capabilities to internal comments in Conversations. You can now fix a typo, update a note or remove a comment posted on the wrong contact. What\u2019s New?",
+            "source": "https://ideas.gohighlevel.com/announcements/conversations-edit-and-delete-internal-comments"
+          },
+          {
+            "date": "23 Dec",
+            "title": "Shipping for AI Studio Payments - Sell Physical Products",
+            "what": "Overview Apps built with AI Studio can now sell physical products. Set where you ship and what it costs, right in your project. Buyers enter their address at checkout, pick a shipping option, and pay for it with their order.",
+            "source": "https://ideas.gohighlevel.com/announcements/shipping-for-ai-studio-payments-sell-physical-products"
+          },
+          {
+            "date": "23 Dec",
             "title": "Reorder speakers by drag and drop",
             "what": "Speakers used to stay in the order you added them, so a headliner confirmed late sat at the bottom of the lineup. Now you can put your speakers in any order, and the event page and Client Portal follow it.",
             "source": "https://ideas.gohighlevel.com/announcements/reorder-speakers-by-drag-and-drop"
@@ -669,7 +681,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/agenda-by-ticket-type-vip-sessions-for-vip-tickets"
           }
         ],
-        "count": 8
+        "count": 10
       },
       {
         "key": "client",
@@ -700,6 +712,20 @@
         "date": "23 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "23 Dec",
+            "published": "2026-12-23T08:49:35+00:00",
+            "title": "Conversations: Edit and Delete Internal Comments",
+            "what": "Overview: We have added edit and delete capabilities to internal comments in Conversations. You can now fix a typo, update a note or remove a comment posted on the wrong contact. What\u2019s New?",
+            "source": "https://ideas.gohighlevel.com/announcements/conversations-edit-and-delete-internal-comments"
+          },
+          {
+            "date": "23 Dec",
+            "published": "2026-12-23T08:16:54+00:00",
+            "title": "Shipping for AI Studio Payments - Sell Physical Products",
+            "what": "Overview Apps built with AI Studio can now sell physical products. Set where you ship and what it costs, right in your project. Buyers enter their address at checkout, pick a shipping option, and pay for it with their order.",
+            "source": "https://ideas.gohighlevel.com/announcements/shipping-for-ai-studio-payments-sell-physical-products"
+          },
           {
             "date": "23 Dec",
             "published": "2026-12-23T07:50:10+00:00",
@@ -755,26 +781,6 @@
             "title": "Agenda by ticket type: VIP sessions for VIP tickets",
             "what": "Your VIP Pass promises extras, like a speaker dinner. Until now, the agenda showed every session to everyone. Now you can set each session to the tickets it's for, so every attendee sees the agenda their ticket includes.",
             "source": "https://ideas.gohighlevel.com/announcements/agenda-by-ticket-type-vip-sessions-for-vip-tickets"
-          }
-        ]
-      },
-      {
-        "date": "22 Dec",
-        "kind": "changes",
-        "items": [
-          {
-            "date": "22 Dec",
-            "published": "2026-12-22T17:42:16+00:00",
-            "title": "\ud83d\ude80 Field Services \u2013 Snapshot Support",
-            "what": "Setting up Field Services for multiple clients just got easier!",
-            "source": "https://ideas.gohighlevel.com/announcements/field-services-snapshot-support"
-          },
-          {
-            "date": "22 Dec",
-            "published": "2026-12-22T12:32:53+00:00",
-            "title": "\ud83c\udf19 Set Restaurant Hours That Run Past Midnight [Founder&apos;s Plan Exclusive]",
-            "what": "Open until 2 AM? Now your restaurant hours can say so! \ud83c\udf19 Location hours can now run past midnight. Choose a closing time like 2:00 AM, or close right at midnight, and your restaurant website shows the right hours.",
-            "source": "https://ideas.gohighlevel.com/announcements/set-restaurant-hours-that-run-past-midnight-founders-plan-exclusive"
           }
         ]
       },
@@ -901,5 +907,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "aa01e94b477675db"
+  "content_hash": "2fdd1afa5446c801"
 }
