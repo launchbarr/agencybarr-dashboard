@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:44:58.403619+00:00",
+  "generated_at": "2026-12-23T17:42:02.769681+00:00",
   "date_label": "Wed 23 Dec",
   "greeting": "Morning",
   "status": {
@@ -692,8 +692,21 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "23 Dec",
+            "title": "Moonshot AI launches Kimi K3.2 Flash with a focus on speed and lower costs",
+            "what": "Reported by Tips",
+            "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xY0JXNUlnbHZDaFlyejFrOGNod2xvUl9hV2ZjdXFVa0t6bElsNTU0VEl0Tm1DZ1VWLWt6Qi1mZGRPbXVhcVJrMWhkcG51ODNEcFFiVjZudkE4RHhXZHhYeWMyb0VEcjVCMXktVXRxNnpMV3I5em9Z?oc=5"
+          },
+          {
+            "date": "23 Dec",
+            "title": "Moonshot Launches Kimi K3.2 Flash, 0 Specs Public",
+            "what": "Reported by shattered.io",
+            "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWprdEZkT0tJWjVzMHAtbHhCSlAxVlluQWRxaWZ1VlNwXzdma2w3d2J5SnZXdFJtdEVxZDRaVHA2WnkzcGlsVm1tNG1WZGZwblYyLVJEZlBNdVlEbDZwRTB1b1BndWVHdVF4ZThnN21BelM4SjI1N25VOUp0LTZHdHVBU1F4RVBHcHZhQlNQN05wRjVwcnc?oc=5"
+          }
+        ],
+        "count": 2
       }
     ]
   },
@@ -826,6 +839,22 @@
     ],
     "items": [
       {
+        "vendor": "openweights",
+        "title": "Moonshot AI launches Kimi K3.2 Flash with a focus on speed and lower costs",
+        "date": "23 Dec",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xY0JXNUlnbHZDaFlyejFrOGNod2xvUl9hV2ZjdXFVa0t6bElsNTU0VEl0Tm1DZ1VWLWt6Qi1mZGRPbXVhcVJrMWhkcG51ODNEcFFiVjZudkE4RHhXZHhYeWMyb0VEcjVCMXktVXRxNnpMV3I5em9Z?oc=5",
+        "what": "Reported by Tips",
+        "sort": "2026-12-23T13:55:24+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Moonshot Launches Kimi K3.2 Flash, 0 Specs Public",
+        "date": "23 Dec",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWprdEZkT0tJWjVzMHAtbHhCSlAxVlluQWRxaWZ1VlNwXzdma2w3d2J5SnZXdFJtdEVxZDRaVHA2WnkzcGlsVm1tNG1WZGZwblYyLVJEZlBNdVlEbDZwRTB1b1BndWVHdVF4ZThnN21BelM4SjI1N25VOUp0LTZHdHVBU1F4RVBHcHZhQlNQN05wRjVwcnc?oc=5",
+        "what": "Reported by shattered.io",
+        "sort": "2026-12-23T04:38:26+00:00"
+      },
+      {
         "vendor": "google",
         "title": "How we got Gemini back to the frontier",
         "date": "22 Dec",
@@ -834,44 +863,28 @@
         "sort": "2026-12-22T19:20:00+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "Kimi K3.2 Flash: Moonshot Unveils Cheaper AI for Chinese Chips",
+        "date": "22 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdHZHOFFFbWVFMTl2aGMwTUxDTVVuTzkwVWx4VTZkZnNqZnBDbWh3SUtvYkRzYUpPTk1YaXQtSENUVW1aU01FSm1wemFDTWJPNXMxTmZXay10NEw5YWJSQTVjNGhkRFJ1LWhfX2YtNlM5V2VwRW1xZHVzVHNwYUljMS1lb3BXc3VPeGV0Y3dLVUZwNUpNaUJyZllXMVprdjRqS3RPRGwxSUVOU29hT2NzMU5hTlBQNHF1U0E?oc=5",
+        "what": "Reported by ClashReport",
+        "sort": "2026-12-22T18:34:00+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Moonshot launches Kimi K3.2 Flash, the company\u2019s first small model for everyday work",
+        "date": "22 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlc2WmdSSzlXY3Z1VFNZMlJSUnJTY1N0RGJBVGN6R2xIaFVYN0dyNkd3U3JhRW9pZ2ZLQkFpeTdHd3h0dmdET0xzNkVXSGEtdDdUU3pNNUVXdW9PcXZjX3VXTjQ0TE1BTE1ZdTBQNW1MeFR5Q1NmWUEwaUoyTWJKSUdkU0p5cW8xbzRkZ1daTWtJLUVGSDNCZ0hXVHdnUWVRRnhlanhXa3FiVlo1LUxNUGphYlFMcEZLQS1j?oc=5",
+        "what": "Reported by SiliconANGLE",
+        "sort": "2026-12-22T16:45:00+00:00"
+      },
+      {
         "vendor": "openai",
         "title": "An update on OpenAI\u2019s approach to safety cases",
         "date": "22 Dec",
         "url": "https://openai.com/index/openai-safety-cases-update",
         "what": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
         "sort": "2026-12-22T12:00:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek",
-        "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmkxcHZ0VWtzYzF6RVFlYmxxMlpPcm1EMXdERDVkazREdk5MMXM5cUlxMXdpYmx1YzlHTXF0OGJXNnVjOWxnMmNLdnJyS09kS2J1bWFIOVdpZTBOalNyaE9DNXR5MUFpc3hGV0pVX2ZKelRVSG9KSGlzUGVNeU0yTDBaeUM5d3NEZXhia1ZfNUM4X0k4OU1BQnc1aw?oc=5",
-        "what": "Reported by Information",
-        "sort": "2026-12-22T09:19:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "DeepSeek Paid Model Launch: New Users\u2019 Maximum Monthly Cost Only a Few Yuan",
-        "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LSFZnU25SZ3NvSDFiZDVOTTNuSGdsRTk2RGk4X2VJVzlVdEJ0VWRseERSX04wd05XS2h6TDBTTVR3MFNqTS11WVlVQmlWSUQtYmRB?oc=5",
-        "what": "Reported by 36Kr",
-        "sort": "2026-12-22T07:32:39+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "DeepSeek Launching Paid Features: Why It Rejects the Monthly Subscription Model",
-        "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XM0Z6ZWIzejdOcnNfeGltaGhyM2tyZ3FKLTAtbmFHU3hOR21jandrQjZacWwwZmtBUUNLdWJOQk9ERHFJN1I2dEZheHF6d1d2cnkw?oc=5",
-        "what": "Reported by 36Kr",
-        "sort": "2026-12-22T02:44:33+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
-        "date": "21 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
-        "what": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the\u2026",
-        "sort": "2026-12-21T20:25:00+00:00"
       },
       {
         "vendor": "openai",
@@ -900,5 +913,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "881111f4ce65aba0"
+  "content_hash": "04b966cd01c540ff"
 }
