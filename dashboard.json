@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T17:42:02.769681+00:00",
+  "generated_at": "2026-12-23T20:36:36.975456+00:00",
   "date_label": "Wed 23 Dec",
-  "greeting": "Morning",
+  "greeting": "Afternoon",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -695,9 +695,21 @@
         "items": [
           {
             "date": "23 Dec",
+            "title": "GLM-5.4, Z.ai releases the weights of its 750 billion loop transformer",
+            "what": "Reported by Pillitteri",
+            "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEFsR2pnblFLUTd6dlMyUERDTnRZV1gwNXc3VzlaRFI4dDZQMmN4ZDBnbUQyWXo1T0tra3BTWWJXcTNBQjlKVTVVUlhQcnRwTXlvRWhKakVyQVVSZlItdm8zdjJMNHZyYXkzUEM4eVpFS09KQ2VFeUJybmxlUEtjXzliOFkwTVpwM1o1WEdn?oc=5"
+          },
+          {
+            "date": "23 Dec",
             "title": "Moonshot AI launches Kimi K3.2 Flash with a focus on speed and lower costs",
             "what": "Reported by Tips",
             "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xY0JXNUlnbHZDaFlyejFrOGNod2xvUl9hV2ZjdXFVa0t6bElsNTU0VEl0Tm1DZ1VWLWt6Qi1mZGRPbXVhcVJrMWhkcG51ODNEcFFiVjZudkE4RHhXZHhYeWMyb0VEcjVCMXktVXRxNnpMV3I5em9Z?oc=5"
+          },
+          {
+            "date": "23 Dec",
+            "title": "Moonshot AI Unveils Low-cost Kimi K3.2 Flash With 1M-token Context",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUVhpdGhqdmM2Q1EwaEcza2gxRTZMRVc2M3RXeFhxbmR5anBkdXF1VVZvT0pmR1k1MEt4TjQ4TjM3TDB1eU9JN1ppOFVnekpSenVYMnRLNFR0RW9iUklpRW8zR1hzSXBOVlp4bWZyWV9uQjZhbGFYbFJadEdqSmZMUkloVWViX2hyQ21ob0ZPdjRtdjN6Nmxv?oc=5"
           },
           {
             "date": "23 Dec",
@@ -706,7 +718,7 @@
             "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWprdEZkT0tJWjVzMHAtbHhCSlAxVlluQWRxaWZ1VlNwXzdma2w3d2J5SnZXdFJtdEVxZDRaVHA2WnkzcGlsVm1tNG1WZGZwblYyLVJEZlBNdVlEbDZwRTB1b1BndWVHdVF4ZThnN21BelM4SjI1N25VOUp0LTZHdHVBU1F4RVBHcHZhQlNQN05wRjVwcnc?oc=5"
           }
         ],
-        "count": 2
+        "count": 4
       }
     ]
   },
@@ -840,11 +852,27 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "GLM-5.4, Z.ai releases the weights of its 750 billion loop transformer",
+        "date": "23 Dec",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEFsR2pnblFLUTd6dlMyUERDTnRZV1gwNXc3VzlaRFI4dDZQMmN4ZDBnbUQyWXo1T0tra3BTWWJXcTNBQjlKVTVVUlhQcnRwTXlvRWhKakVyQVVSZlItdm8zdjJMNHZyYXkzUEM4eVpFS09KQ2VFeUJybmxlUEtjXzliOFkwTVpwM1o1WEdn?oc=5",
+        "what": "Reported by Pillitteri",
+        "sort": "2026-12-23T20:19:49+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Moonshot AI launches Kimi K3.2 Flash with a focus on speed and lower costs",
         "date": "23 Dec",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xY0JXNUlnbHZDaFlyejFrOGNod2xvUl9hV2ZjdXFVa0t6bElsNTU0VEl0Tm1DZ1VWLWt6Qi1mZGRPbXVhcVJrMWhkcG51ODNEcFFiVjZudkE4RHhXZHhYeWMyb0VEcjVCMXktVXRxNnpMV3I5em9Z?oc=5",
         "what": "Reported by Tips",
         "sort": "2026-12-23T13:55:24+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Moonshot AI Unveils Low-cost Kimi K3.2 Flash With 1M-token Context",
+        "date": "23 Dec",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUVhpdGhqdmM2Q1EwaEcza2gxRTZMRVc2M3RXeFhxbmR5anBkdXF1VVZvT0pmR1k1MEt4TjQ4TjM3TDB1eU9JN1ppOFVnekpSenVYMnRLNFR0RW9iUklpRW8zR1hzSXBOVlp4bWZyWV9uQjZhbGFYbFJadEdqSmZMUkloVWViX2hyQ21ob0ZPdjRtdjN6Nmxv?oc=5",
+        "what": "",
+        "sort": "2026-12-23T12:22:37+00:00"
       },
       {
         "vendor": "openweights",
@@ -861,22 +889,6 @@
         "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
         "what": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
         "sort": "2026-12-22T19:20:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Kimi K3.2 Flash: Moonshot Unveils Cheaper AI for Chinese Chips",
-        "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdHZHOFFFbWVFMTl2aGMwTUxDTVVuTzkwVWx4VTZkZnNqZnBDbWh3SUtvYkRzYUpPTk1YaXQtSENUVW1aU01FSm1wemFDTWJPNXMxTmZXay10NEw5YWJSQTVjNGhkRFJ1LWhfX2YtNlM5V2VwRW1xZHVzVHNwYUljMS1lb3BXc3VPeGV0Y3dLVUZwNUpNaUJyZllXMVprdjRqS3RPRGwxSUVOU29hT2NzMU5hTlBQNHF1U0E?oc=5",
-        "what": "Reported by ClashReport",
-        "sort": "2026-12-22T18:34:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Moonshot launches Kimi K3.2 Flash, the company\u2019s first small model for everyday work",
-        "date": "22 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlc2WmdSSzlXY3Z1VFNZMlJSUnJTY1N0RGJBVGN6R2xIaFVYN0dyNkd3U3JhRW9pZ2ZLQkFpeTdHd3h0dmdET0xzNkVXSGEtdDdUU3pNNUVXdW9PcXZjX3VXTjQ0TE1BTE1ZdTBQNW1MeFR5Q1NmWUEwaUoyTWJKSUdkU0p5cW8xbzRkZ1daTWtJLUVGSDNCZ0hXVHdnUWVRRnhlanhXa3FiVlo1LUxNUGphYlFMcEZLQS1j?oc=5",
-        "what": "Reported by SiliconANGLE",
-        "sort": "2026-12-22T16:45:00+00:00"
       },
       {
         "vendor": "openai",
@@ -913,5 +925,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "04b966cd01c540ff"
+  "content_hash": "3ce375d12dafbbd5"
 }
