@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:48:37.770997+00:00",
+  "generated_at": "2026-12-23T15:44:14.860673+00:00",
   "date_label": "Wed 23 Dec",
   "greeting": "Morning",
   "status": {
@@ -622,6 +622,24 @@
         "items": [
           {
             "date": "23 Dec",
+            "title": "Introducing Real-Time Typing Indicators in Conversations",
+            "what": "Ever had two teammates answer the same customer at the same time? You can now see when someone else is typing a reply in your shared inbox.",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-real-time-typing-indicators-in-conversations"
+          },
+          {
+            "date": "23 Dec",
+            "title": "\ud83e\uddfe Restaurant Orders and Reservations Now Show in Contact Activity [Founder&apos;s Plan Exclusive]",
+            "what": "See what a guest ordered or booked, right on their contact! \ud83e\uddfe When a guest places an order or books a table, it now shows in their contact's activity.",
+            "source": "https://ideas.gohighlevel.com/announcements/restaurant-orders-and-reservations-now-show-in-contact-activity-founders-plan-ex"
+          },
+          {
+            "date": "23 Dec",
+            "title": "Phone Number OTP (SMS) Verification on Meta Lead Forms",
+            "what": "",
+            "source": "https://ideas.gohighlevel.com/announcements/phone-number-otp-sms-verification-on-meta-lead-forms"
+          },
+          {
+            "date": "23 Dec",
             "title": "Conversations: Edit and Delete Internal Comments",
             "what": "Overview: We have added edit and delete capabilities to internal comments in Conversations. You can now fix a typo, update a note or remove a comment posted on the wrong contact. What\u2019s New?",
             "source": "https://ideas.gohighlevel.com/announcements/conversations-edit-and-delete-internal-comments"
@@ -661,24 +679,6 @@
             "title": "Meeting links in calendar entries and a smoother event checkout",
             "what": "Registering for an event is now smoother, with meeting links in calendar entries, a better checkout on iOS Safari and clearer errors. Meeting links in calendar entries.",
             "source": "https://ideas.gohighlevel.com/announcements/meeting-links-in-calendar-entries-and-a-smoother-event-checkout"
-          },
-          {
-            "date": "23 Dec",
-            "title": "Unpublish events without deleting them",
-            "what": "Publishing an event used to be a one-way step. Once it was live, the only way back to Draft was to delete it. Now you can take a live event offline, make changes and publish it again.",
-            "source": "https://ideas.gohighlevel.com/announcements/unpublish-events-without-deleting-them"
-          },
-          {
-            "date": "23 Dec",
-            "title": "Rich event link previews and faster check-in for large events",
-            "what": "Event links shared from a custom domain used to show a plain \"Event Details\" card with no image, name or date. On large events, the Registrations and Check-in screens also loaded slowly. Both are fixed. Rich link previews.",
-            "source": "https://ideas.gohighlevel.com/announcements/rich-event-link-previews-and-faster-check-in-for-large-events"
-          },
-          {
-            "date": "23 Dec",
-            "title": "Agenda by ticket type: VIP sessions for VIP tickets",
-            "what": "Your VIP Pass promises extras, like a speaker dinner. Until now, the agenda showed every session to everyone. Now you can set each session to the tickets it's for, so every attendee sees the agenda their ticket includes.",
-            "source": "https://ideas.gohighlevel.com/announcements/agenda-by-ticket-type-vip-sessions-for-vip-tickets"
           }
         ],
         "count": 10
@@ -718,6 +718,27 @@
         "date": "23 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "23 Dec",
+            "published": "2026-12-23T15:43:53+00:00",
+            "title": "Introducing Real-Time Typing Indicators in Conversations",
+            "what": "Ever had two teammates answer the same customer at the same time? You can now see when someone else is typing a reply in your shared inbox.",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-real-time-typing-indicators-in-conversations"
+          },
+          {
+            "date": "23 Dec",
+            "published": "2026-12-23T15:32:25+00:00",
+            "title": "\ud83e\uddfe Restaurant Orders and Reservations Now Show in Contact Activity [Founder&apos;s Plan Exclusive]",
+            "what": "See what a guest ordered or booked, right on their contact! \ud83e\uddfe When a guest places an order or books a table, it now shows in their contact's activity.",
+            "source": "https://ideas.gohighlevel.com/announcements/restaurant-orders-and-reservations-now-show-in-contact-activity-founders-plan-ex"
+          },
+          {
+            "date": "23 Dec",
+            "published": "2026-12-23T14:54:12+00:00",
+            "title": "Phone Number OTP (SMS) Verification on Meta Lead Forms",
+            "what": "",
+            "source": "https://ideas.gohighlevel.com/announcements/phone-number-otp-sms-verification-on-meta-lead-forms"
+          },
           {
             "date": "23 Dec",
             "published": "2026-12-23T08:49:35+00:00",
@@ -766,27 +787,6 @@
             "title": "Meeting links in calendar entries and a smoother event checkout",
             "what": "Registering for an event is now smoother, with meeting links in calendar entries, a better checkout on iOS Safari and clearer errors. Meeting links in calendar entries.",
             "source": "https://ideas.gohighlevel.com/announcements/meeting-links-in-calendar-entries-and-a-smoother-event-checkout"
-          },
-          {
-            "date": "23 Dec",
-            "published": "2026-12-23T07:48:53+00:00",
-            "title": "Unpublish events without deleting them",
-            "what": "Publishing an event used to be a one-way step. Once it was live, the only way back to Draft was to delete it. Now you can take a live event offline, make changes and publish it again.",
-            "source": "https://ideas.gohighlevel.com/announcements/unpublish-events-without-deleting-them"
-          },
-          {
-            "date": "23 Dec",
-            "published": "2026-12-23T07:47:53+00:00",
-            "title": "Rich event link previews and faster check-in for large events",
-            "what": "Event links shared from a custom domain used to show a plain \"Event Details\" card with no image, name or date. On large events, the Registrations and Check-in screens also loaded slowly. Both are fixed. Rich link previews.",
-            "source": "https://ideas.gohighlevel.com/announcements/rich-event-link-previews-and-faster-check-in-for-large-events"
-          },
-          {
-            "date": "23 Dec",
-            "published": "2026-12-23T07:47:29+00:00",
-            "title": "Agenda by ticket type: VIP sessions for VIP tickets",
-            "what": "Your VIP Pass promises extras, like a speaker dinner. Until now, the agenda showed every session to everyone. Now you can set each session to the tickets it's for, so every attendee sees the agenda their ticket includes.",
-            "source": "https://ideas.gohighlevel.com/announcements/agenda-by-ticket-type-vip-sessions-for-vip-tickets"
           }
         ]
       },
@@ -913,5 +913,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "6cd8bd94298800a9"
+  "content_hash": "04b966cd01c540ff"
 }
