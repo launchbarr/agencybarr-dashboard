@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:56:29.759237+00:00",
+  "generated_at": "2026-12-24T11:43:09.669511+00:00",
   "date_label": "Thu 24 Dec",
   "greeting": "Morning",
   "status": {
@@ -345,6 +345,10 @@
             {
               "name": "Knowledge Base",
               "state": "ok"
+            },
+            {
+              "name": "AI Studio",
+              "state": "ok"
             }
           ]
         },
@@ -651,7 +655,7 @@
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "1 incident, 10 changes",
+    "summary": "2 incident, 10 changes",
     "days": [
       {
         "date": "23 Dec",
@@ -726,6 +730,17 @@
             "title": "Meeting links in calendar entries and a smoother event checkout",
             "what": "Registering for an event is now smoother, with meeting links in calendar entries, a better checkout on iOS Safari and clearer errors. Meeting links in calendar entries.",
             "source": "https://ideas.gohighlevel.com/announcements/meeting-links-in-calendar-entries-and-a-smoother-event-checkout"
+          }
+        ]
+      },
+      {
+        "date": "22 Dec",
+        "kind": "incident",
+        "items": [
+          {
+            "title": "AI Studio Chat and Integrations Unavailable",
+            "what": "We are aware of an issue affecting AI Studio chat. Users may have been unable to answer questions or approve actions in chat, and connecting integrations such as CRM tracking, calendars, and payments may have failed. Our team has restored.",
+            "source": "https://status.gohighlevel.com"
           }
         ]
       },
@@ -852,5 +867,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "9b20ec5aaf79306b"
+  "content_hash": "e50fc743f82a1ec6"
 }
