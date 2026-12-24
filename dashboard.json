@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:50:50.126266+00:00",
+  "generated_at": "2026-12-24T04:49:38.016642+00:00",
   "date_label": "Wed 23 Dec",
   "greeting": "Evening",
   "status": {
@@ -704,21 +704,9 @@
             "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
             "what": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic\u2026",
             "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/"
-          },
-          {
-            "date": "23 Dec",
-            "title": "Moonshot AI launches Kimi K3.2 Flash with a focus on speed and lower costs",
-            "what": "Reported by Tips",
-            "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xY0JXNUlnbHZDaFlyejFrOGNod2xvUl9hV2ZjdXFVa0t6bElsNTU0VEl0Tm1DZ1VWLWt6Qi1mZGRPbXVhcVJrMWhkcG51ODNEcFFiVjZudkE4RHhXZHhYeWMyb0VEcjVCMXktVXRxNnpMV3I5em9Z?oc=5"
-          },
-          {
-            "date": "23 Dec",
-            "title": "Moonshot AI Unveils Low-cost Kimi K3.2 Flash With 1M-token Context",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUVhpdGhqdmM2Q1EwaEcza2gxRTZMRVc2M3RXeFhxbmR5anBkdXF1VVZvT0pmR1k1MEt4TjQ4TjM3TDB1eU9JN1ppOFVnekpSenVYMnRLNFR0RW9iUklpRW8zR1hzSXBOVlp4bWZyWV9uQjZhbGFYbFJadEdqSmZMUkloVWViX2hyQ21ob0ZPdjRtdjN6Nmxv?oc=5"
           }
         ],
-        "count": 4
+        "count": 2
       }
     ]
   },
@@ -852,6 +840,22 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Z.ai Releases GLM-5.4 Open Weights",
+        "date": "24 Dec",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83dkU3Q3JXQXRXYUg4T0pMc0RPZzVZbXB6TUR3ajJrRkpBcXBhVkp0UGFvcDZzclNlTU9QSVpBTDJ3RXQ5NE1BNGk4cHFvTS03V1JGdmRsT2hyMjFrbGZNUkVuQWRIQnVfRnFtSHBOTGZidw?oc=5",
+        "what": "",
+        "sort": "2026-12-24T04:15:00+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "The high-performance AI model 'GLM-5.4' made in China will be released free of charge as an open-weight model.",
+        "date": "24 Dec",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYQ1BZSFpjbjQ4UDQxSko2WDZWNUdsVl9tc0hHZVExaENVNHdBN0NIZGM4ZkxMaWwzRmU5NE84SXcwQlc3WFVoX2tFeDhRbmIxVlpMY0I5NVNXU3dkNjlTYzAyTjc1WmVfaW9BVGd1Zw?oc=5",
+        "what": "Reported by open",
+        "sort": "2026-12-24T01:30:00+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "GLM-5.4, Z.ai releases the weights of its 750 billion loop transformer",
         "date": "23 Dec",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEFsR2pnblFLUTd6dlMyUERDTnRZV1gwNXc3VzlaRFI4dDZQMmN4ZDBnbUQyWXo1T0tra3BTWWJXcTNBQjlKVTVVUlhQcnRwTXlvRWhKakVyQVVSZlItdm8zdjJMNHZyYXkzUEM4eVpFS09KQ2VFeUJybmxlUEtjXzliOFkwTVpwM1o1WEdn?oc=5",
@@ -865,22 +869,6 @@
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
         "what": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic\u2026",
         "sort": "2026-12-23T16:00:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Moonshot AI launches Kimi K3.2 Flash with a focus on speed and lower costs",
-        "date": "23 Dec",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xY0JXNUlnbHZDaFlyejFrOGNod2xvUl9hV2ZjdXFVa0t6bElsNTU0VEl0Tm1DZ1VWLWt6Qi1mZGRPbXVhcVJrMWhkcG51ODNEcFFiVjZudkE4RHhXZHhYeWMyb0VEcjVCMXktVXRxNnpMV3I5em9Z?oc=5",
-        "what": "Reported by Tips",
-        "sort": "2026-12-23T13:55:24+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Moonshot AI Unveils Low-cost Kimi K3.2 Flash With 1M-token Context",
-        "date": "23 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUVhpdGhqdmM2Q1EwaEcza2gxRTZMRVc2M3RXeFhxbmR5anBkdXF1VVZvT0pmR1k1MEt4TjQ4TjM3TDB1eU9JN1ppOFVnekpSenVYMnRLNFR0RW9iUklpRW8zR1hzSXBOVlp4bWZyWV9uQjZhbGFYbFJadEdqSmZMUkloVWViX2hyQ21ob0ZPdjRtdjN6Nmxv?oc=5",
-        "what": "",
-        "sort": "2026-12-23T12:22:37+00:00"
       },
       {
         "vendor": "google",
@@ -925,5 +913,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "d1762cffc02fd4a8"
+  "content_hash": "c99ef7ecb11a0bd5"
 }
