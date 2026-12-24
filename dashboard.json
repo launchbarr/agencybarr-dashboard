@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T04:49:38.016642+00:00",
-  "date_label": "Wed 23 Dec",
-  "greeting": "Evening",
+  "generated_at": "2026-12-24T06:56:29.759237+00:00",
+  "date_label": "Thu 24 Dec",
+  "greeting": "Morning",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -619,69 +619,8 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [
-          {
-            "date": "23 Dec",
-            "title": "Introducing Real-Time Typing Indicators in Conversations",
-            "what": "Ever had two teammates answer the same customer at the same time? You can now see when someone else is typing a reply in your shared inbox.",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-real-time-typing-indicators-in-conversations"
-          },
-          {
-            "date": "23 Dec",
-            "title": "\ud83e\uddfe Restaurant Orders and Reservations Now Show in Contact Activity [Founder&apos;s Plan Exclusive]",
-            "what": "See what a guest ordered or booked, right on their contact! \ud83e\uddfe When a guest places an order or books a table, it now shows in their contact's activity.",
-            "source": "https://ideas.gohighlevel.com/announcements/restaurant-orders-and-reservations-now-show-in-contact-activity-founders-plan-ex"
-          },
-          {
-            "date": "23 Dec",
-            "title": "Phone Number OTP (SMS) Verification on Meta Lead Forms",
-            "what": "",
-            "source": "https://ideas.gohighlevel.com/announcements/phone-number-otp-sms-verification-on-meta-lead-forms"
-          },
-          {
-            "date": "23 Dec",
-            "title": "Conversations: Edit and Delete Internal Comments",
-            "what": "Overview: We have added edit and delete capabilities to internal comments in Conversations. You can now fix a typo, update a note or remove a comment posted on the wrong contact. What\u2019s New?",
-            "source": "https://ideas.gohighlevel.com/announcements/conversations-edit-and-delete-internal-comments"
-          },
-          {
-            "date": "23 Dec",
-            "title": "Shipping for AI Studio Payments - Sell Physical Products",
-            "what": "Overview Apps built with AI Studio can now sell physical products. Set where you ship and what it costs, right in your project. Buyers enter their address at checkout, pick a shipping option, and pay for it with their order.",
-            "source": "https://ideas.gohighlevel.com/announcements/shipping-for-ai-studio-payments-sell-physical-products"
-          },
-          {
-            "date": "23 Dec",
-            "title": "Reorder speakers by drag and drop",
-            "what": "Speakers used to stay in the order you added them, so a headliner confirmed late sat at the bottom of the lineup. Now you can put your speakers in any order, and the event page and Client Portal follow it.",
-            "source": "https://ideas.gohighlevel.com/announcements/reorder-speakers-by-drag-and-drop"
-          },
-          {
-            "date": "23 Dec",
-            "title": "Add event tickets to Apple Wallet and Google Wallet",
-            "what": "Attendees can now save their event ticket to Apple Wallet or Google Wallet, so it's ready at the door. Add to Wallet after checkout.",
-            "source": "https://ideas.gohighlevel.com/announcements/add-event-tickets-to-apple-wallet-and-google-wallet"
-          },
-          {
-            "date": "23 Dec",
-            "title": "Automate your event registrations with Workflows",
-            "what": "Your event journey can now run on autopilot. Events now connects with Workflows, so registrations can start automations and automations can register people for events. New trigger: Event Registration.",
-            "source": "https://ideas.gohighlevel.com/announcements/automate-your-event-registrations-with-workflows"
-          },
-          {
-            "date": "23 Dec",
-            "title": "Events now works in 13 languages",
-            "what": "Events now shows in each user's selected language, for organizers and attendees alike. For organizers. Creating and managing events, and every Events setting, are translated. For attendees.",
-            "source": "https://ideas.gohighlevel.com/announcements/events-now-works-in-13-languages"
-          },
-          {
-            "date": "23 Dec",
-            "title": "Meeting links in calendar entries and a smoother event checkout",
-            "what": "Registering for an event is now smoother, with meeting links in calendar entries, a better checkout on iOS Safari and clearer errors. Meeting links in calendar entries.",
-            "source": "https://ideas.gohighlevel.com/announcements/meeting-links-in-calendar-entries-and-a-smoother-event-checkout"
-          }
-        ],
-        "count": 10
+        "items": [],
+        "count": 0
       },
       {
         "key": "client",
@@ -694,16 +633,16 @@
         "label": "Releases",
         "items": [
           {
-            "date": "23 Dec",
-            "title": "GLM-5.4, Z.ai releases the weights of its 750 billion loop transformer",
-            "what": "Reported by Pillitteri",
-            "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEFsR2pnblFLUTd6dlMyUERDTnRZV1gwNXc3VzlaRFI4dDZQMmN4ZDBnbUQyWXo1T0tra3BTWWJXcTNBQjlKVTVVUlhQcnRwTXlvRWhKakVyQVVSZlItdm8zdjJMNHZyYXkzUEM4eVpFS09KQ2VFeUJybmxlUEtjXzliOFkwTVpwM1o1WEdn?oc=5"
+            "date": "24 Dec",
+            "title": "Z.ai Releases GLM-5.4 Open Weights",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE83dkU3Q3JXQXRXYUg4T0pMc0RPZzVZbXB6TUR3ajJrRkpBcXBhVkp0UGFvcDZzclNlTU9QSVpBTDJ3RXQ5NE1BNGk4cHFvTS03V1JGdmRsT2hyMjFrbGZNUkVuQWRIQnVfRnFtSHBOTGZidw?oc=5"
           },
           {
-            "date": "23 Dec",
-            "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
-            "what": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic\u2026",
-            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/"
+            "date": "24 Dec",
+            "title": "The high-performance AI model 'GLM-5.4' made in China will be released free of charge as an open-weight model.",
+            "what": "Reported by open",
+            "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYQ1BZSFpjbjQ4UDQxSko2WDZWNUdsVl9tc0hHZVExaENVNHdBN0NIZGM4ZkxMaWwzRmU5NE84SXcwQlc3WFVoX2tFeDhRbmIxVlpMY0I5NVNXU3dkNjlTYzAyTjc1WmVfaW9BVGd1Zw?oc=5"
           }
         ],
         "count": 2
@@ -913,5 +852,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "c99ef7ecb11a0bd5"
+  "content_hash": "9b20ec5aaf79306b"
 }
