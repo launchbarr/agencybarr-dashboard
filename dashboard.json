@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:50:24.938125+00:00",
+  "generated_at": "2026-12-24T14:46:06.845924+00:00",
   "date_label": "Thu 24 Dec",
   "greeting": "Morning",
   "status": {
@@ -645,7 +645,7 @@
         "items": [
           {
             "date": "24 Dec",
-            "title": "Z.ai Releases GLM-5.4 Open Weights",
+            "title": "Z.ai Releases GLM-5.4 Weights",
             "what": "",
             "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE83dkU3Q3JXQXRXYUg4T0pMc0RPZzVZbXB6TUR3ajJrRkpBcXBhVkp0UGFvcDZzclNlTU9QSVpBTDJ3RXQ5NE1BNGk4cHFvTS03V1JGdmRsT2hyMjFrbGZNUkVuQWRIQnVfRnFtSHBOTGZidw?oc=5"
           },
@@ -812,7 +812,7 @@
     "items": [
       {
         "vendor": "openweights",
-        "title": "Z.ai Releases GLM-5.4 Open Weights",
+        "title": "Z.ai Releases GLM-5.4 Weights",
         "date": "24 Dec",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83dkU3Q3JXQXRXYUg4T0pMc0RPZzVZbXB6TUR3ajJrRkpBcXBhVkp0UGFvcDZzclNlTU9QSVpBTDJ3RXQ5NE1BNGk4cHFvTS03V1JGdmRsT2hyMjFrbGZNUkVuQWRIQnVfRnFtSHBOTGZidw?oc=5",
         "what": "",
@@ -885,5 +885,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "f98c61cdbe1781de"
+  "content_hash": "bc0486423bec4350"
 }
