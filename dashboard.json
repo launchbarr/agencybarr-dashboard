@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:43:09.669511+00:00",
+  "generated_at": "2026-12-24T12:50:24.938125+00:00",
   "date_label": "Thu 24 Dec",
   "greeting": "Morning",
   "status": {
@@ -629,8 +629,15 @@
       {
         "key": "client",
         "label": "Incidents",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "24 Dec",
+            "title": "AI Studio Uploads & Chat Failures",
+            "what": "We are aware of an issue affecting that customers are unable to upload media or publish new versions of their sites. Existing published sites remained available.",
+            "source": "https://status.gohighlevel.com"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "new",
@@ -655,8 +662,19 @@
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "2 incident, 10 changes",
+    "summary": "3 incident, 10 changes",
     "days": [
+      {
+        "date": "24 Dec",
+        "kind": "incident",
+        "items": [
+          {
+            "title": "AI Studio Uploads & Chat Failures",
+            "what": "We are aware of an issue affecting that customers are unable to upload media or publish new versions of their sites. Existing published sites remained available.",
+            "source": "https://status.gohighlevel.com"
+          }
+        ]
+      },
       {
         "date": "23 Dec",
         "kind": "changes",
@@ -867,5 +885,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "e50fc743f82a1ec6"
+  "content_hash": "f98c61cdbe1781de"
 }
