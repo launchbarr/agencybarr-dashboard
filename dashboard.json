@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:50:06.730049+00:00",
+  "generated_at": "2026-12-25T10:41:50.147492+00:00",
   "date_label": "Fri 25 Dec",
   "greeting": "Morning",
   "status": {
@@ -835,11 +835,11 @@
       },
       {
         "vendor": "openweights",
-        "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+        "title": "Kimi K3.2 Flash Launches",
         "date": "24 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEdkcHBIZjY2bHdJQXBHUGhpMzNtVVRWSXBnS2FzNjI3RUxwLWZiZmtrbVVtVVVaZE5PaTRPNmlpZmJ1aWlJaXVlWHB2RkJFWUtMYXJFOUNkeG96TllXRUJkREthS2dqcVlBWkx2TGcxc0FtSVNMR2o3em9MWG4yNFQ1cmpjRWlGa1BRZA?oc=5",
-        "what": "Reported by Vercel",
-        "sort": "2026-12-24T19:00:00+00:00"
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYU2JxT3UtMmtnaExNNjUwSU8xb192cy00QnM4YkhzeW9GSjl1eGNaOXI3WFVhX1VOQ0h2RG5SZ2NrUEJLVVJDYy1IeC1JUjBIa1lCZjZhWDd6XzZ1TVgtcGtKaVVwUGFraUE?oc=5",
+        "what": "Reported by Magazine",
+        "sort": "2026-12-24T22:30:55+00:00"
       },
       {
         "vendor": "google",
@@ -884,5 +884,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "be784952d6b757d3"
+  "content_hash": "c8d1ef9e08d4a4bd"
 }
