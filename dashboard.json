@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:45:39.592834+00:00",
+  "generated_at": "2026-12-25T16:39:34.644790+00:00",
   "date_label": "Fri 25 Dec",
   "greeting": "Morning",
   "status": {
@@ -878,17 +878,9 @@
         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
         "what": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly\u2026",
         "sort": "2026-12-19T16:01:24.149000+00:00"
-      },
-      {
-        "vendor": "google",
-        "title": "Introducing Gemini Helium",
-        "date": "18 Dec",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "what": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
-        "sort": "2026-12-18T16:00:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "b32716dcc8b92ad3"
+  "content_hash": "161de012626fe0f7"
 }
