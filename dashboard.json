@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T22:35:23.423269+00:00",
-  "date_label": "Thu 24 Dec",
-  "greeting": "Afternoon",
+  "generated_at": "2026-12-25T06:57:59.978805+00:00",
+  "date_label": "Fri 25 Dec",
+  "greeting": "Morning",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -629,40 +629,14 @@
       {
         "key": "client",
         "label": "Incidents",
-        "items": [
-          {
-            "date": "24 Dec",
-            "title": "AI Studio Uploads & Chat Failures",
-            "what": "We are aware of an issue affecting that customers are unable to upload media or publish new versions of their sites. Existing published sites remained available.",
-            "source": "https://status.gohighlevel.com"
-          }
-        ],
-        "count": 1
+        "items": [],
+        "count": 0
       },
       {
         "key": "new",
         "label": "Releases",
-        "items": [
-          {
-            "date": "24 Dec",
-            "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
-            "what": "Reported by Vercel",
-            "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEdkcHBIZjY2bHdJQXBHUGhpMzNtVVRWSXBnS2FzNjI3RUxwLWZiZmtrbVVtVVVaZE5PaTRPNmlpZmJ1aWlJaXVlWHB2RkJFWUtMYXJFOUNkeG96TllXRUJkREthS2dqcVlBWkx2TGcxc0FtSVNMR2o3em9MWG4yNFQ1cmpjRWlGa1BRZA?oc=5"
-          },
-          {
-            "date": "24 Dec",
-            "title": "Z.ai Releases GLM-5.4 Weights",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE83dkU3Q3JXQXRXYUg4T0pMc0RPZzVZbXB6TUR3ajJrRkpBcXBhVkp0UGFvcDZzclNlTU9QSVpBTDJ3RXQ5NE1BNGk4cHFvTS03V1JGdmRsT2hyMjFrbGZNUkVuQWRIQnVfRnFtSHBOTGZidw?oc=5"
-          },
-          {
-            "date": "24 Dec",
-            "title": "The high-performance AI model 'GLM-5.4' made in China will be released free of charge as an open-weight model.",
-            "what": "Reported by open",
-            "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYQ1BZSFpjbjQ4UDQxSko2WDZWNUdsVl9tc0hHZVExaENVNHdBN0NIZGM4ZkxMaWwzRmU5NE84SXcwQlc3WFVoX2tFeDhRbmIxVlpMY0I5NVNXU3dkNjlTYzAyTjc1WmVfaW9BVGd1Zw?oc=5"
-          }
-        ],
-        "count": 3
+        "items": [],
+        "count": 0
       }
     ]
   },
@@ -891,5 +865,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "809c5d85b15f80e8"
+  "content_hash": "430fcf16036ca4b7"
 }
