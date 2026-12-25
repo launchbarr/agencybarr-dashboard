@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:41:50.147492+00:00",
+  "generated_at": "2026-12-25T11:37:18.683011+00:00",
   "date_label": "Fri 25 Dec",
   "greeting": "Morning",
   "status": {
@@ -870,7 +870,7 @@
         "title": "Expanding our safeguards on AI research",
         "date": "19 Dec",
         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-        "what": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly\u2026",
+        "what": "",
         "sort": "2026-12-19T16:01:24.149000+00:00"
       },
       {
@@ -884,5 +884,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "c8d1ef9e08d4a4bd"
+  "content_hash": "aa2dbeeaf09b2375"
 }
