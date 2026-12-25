@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:57:59.978805+00:00",
+  "generated_at": "2026-12-25T08:50:06.730049+00:00",
   "date_label": "Fri 25 Dec",
   "greeting": "Morning",
   "status": {
@@ -635,8 +635,27 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "25 Dec",
+            "title": "Z.ai releases GLM-5.4 weights, giving developers a 780 GB self-hosting option",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUtuSkswcktYUEdNa2dtYUdHdzVGekswNHBpZXp2emptOXl0Y2luZEZrNFBCcG54RjR3MndpUnByNUcyNEdmTnBzNVBWaDBqZl9FN3dGQndTRXhVUk1VSW10WElLR1RzZkZTVGY4djNmT3FES25YSzlnRC13S1JKLU9aRll0bWVGWm5tMXByVjZuUjlqVFkzbEt0VVU4VUJuc25LSHNwUlp2NUpsYTkw?oc=5"
+          },
+          {
+            "date": "25 Dec",
+            "title": "DeepSeek Whale: Does a Harness rc.2 Predict a Launch?",
+            "what": "Reported by OrcaRouter",
+            "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaN0JldWZGWWRrTUhNVDNCNGU1V0hmbXZDNmNBcV91M1pweDZhX0NTTzJ0S0Q2R0NObVlxM0l5YVl2UkMtejg3ZTRZVW12cWFaSWFUeWdqX3JvQnZ6a3kxVUZDVFV0LTItZHRpX0pQdw?oc=5"
+          },
+          {
+            "date": "25 Dec",
+            "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
+            "what": "Reported by AI",
+            "source": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5"
+          }
+        ],
+        "count": 3
       }
     ]
   },
@@ -792,35 +811,35 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Z.ai releases GLM-5.4 weights, giving developers a 780 GB self-hosting option",
+        "date": "25 Dec",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUtuSkswcktYUEdNa2dtYUdHdzVGekswNHBpZXp2emptOXl0Y2luZEZrNFBCcG54RjR3MndpUnByNUcyNEdmTnBzNVBWaDBqZl9FN3dGQndTRXhVUk1VSW10WElLR1RzZkZTVGY4djNmT3FES25YSzlnRC13S1JKLU9aRll0bWVGWm5tMXByVjZuUjlqVFkzbEt0VVU4VUJuc25LSHNwUlp2NUpsYTkw?oc=5",
+        "what": "",
+        "sort": "2026-12-25T08:20:59+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "DeepSeek Whale: Does a Harness rc.2 Predict a Launch?",
+        "date": "25 Dec",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaN0JldWZGWWRrTUhNVDNCNGU1V0hmbXZDNmNBcV91M1pweDZhX0NTTzJ0S0Q2R0NObVlxM0l5YVl2UkMtejg3ZTRZVW12cWFaSWFUeWdqX3JvQnZ6a3kxVUZDVFV0LTItZHRpX0pQdw?oc=5",
+        "what": "Reported by OrcaRouter",
+        "sort": "2026-12-25T08:07:25+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
+        "date": "25 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5",
+        "what": "Reported by AI",
+        "sort": "2026-12-25T07:21:46+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
         "date": "24 Dec",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEdkcHBIZjY2bHdJQXBHUGhpMzNtVVRWSXBnS2FzNjI3RUxwLWZiZmtrbVVtVVVaZE5PaTRPNmlpZmJ1aWlJaXVlWHB2RkJFWUtMYXJFOUNkeG96TllXRUJkREthS2dqcVlBWkx2TGcxc0FtSVNMR2o3em9MWG4yNFQ1cmpjRWlGa1BRZA?oc=5",
         "what": "Reported by Vercel",
         "sort": "2026-12-24T19:00:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Z.ai Releases GLM-5.4 Weights",
-        "date": "24 Dec",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83dkU3Q3JXQXRXYUg4T0pMc0RPZzVZbXB6TUR3ajJrRkpBcXBhVkp0UGFvcDZzclNlTU9QSVpBTDJ3RXQ5NE1BNGk4cHFvTS03V1JGdmRsT2hyMjFrbGZNUkVuQWRIQnVfRnFtSHBOTGZidw?oc=5",
-        "what": "",
-        "sort": "2026-12-24T04:15:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "The high-performance AI model 'GLM-5.4' made in China will be released free of charge as an open-weight model.",
-        "date": "24 Dec",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYQ1BZSFpjbjQ4UDQxSko2WDZWNUdsVl9tc0hHZVExaENVNHdBN0NIZGM4ZkxMaWwzRmU5NE84SXcwQlc3WFVoX2tFeDhRbmIxVlpMY0I5NVNXU3dkNjlTYzAyTjc1WmVfaW9BVGd1Zw?oc=5",
-        "what": "Reported by open",
-        "sort": "2026-12-24T01:30:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "GLM-5.4, Z.ai releases the weights of its 750 billion loop transformer",
-        "date": "23 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEFsR2pnblFLUTd6dlMyUERDTnRZV1gwNXc3VzlaRFI4dDZQMmN4ZDBnbUQyWXo1T0tra3BTWWJXcTNBQjlKVTVVUlhQcnRwTXlvRWhKakVyQVVSZlItdm8zdjJMNHZyYXkzUEM4eVpFS09KQ2VFeUJybmxlUEtjXzliOFkwTVpwM1o1WEdn?oc=5",
-        "what": "Reported by Pillitteri",
-        "sort": "2026-12-23T20:19:49+00:00"
       },
       {
         "vendor": "google",
@@ -865,5 +884,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "430fcf16036ca4b7"
+  "content_hash": "be784952d6b757d3"
 }
