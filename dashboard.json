@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:37:18.683011+00:00",
+  "generated_at": "2026-12-25T12:45:39.592834+00:00",
   "date_label": "Fri 25 Dec",
   "greeting": "Morning",
   "status": {
@@ -650,12 +650,18 @@
           },
           {
             "date": "25 Dec",
+            "title": "Zhipu AI Releases Open Weights for GLM-5.4, a 754B Loop Transformer Flagship",
+            "what": "Reported by Pandaily",
+            "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zaW5kRVNJeFVuLWl2QlVGNkpjVm5icEpybnFad3V5N1I1OUpCb2llRWQwR3NqOW1hMVZKWjZRMHdlWkd1LVNyZHlRcXpnVDZtcXlxd3l6dkpXTk1KUF9FZlJVcHFhZGpzUFFGUXFtTExqb2Mwc2R2Ry1Xb3E?oc=5"
+          },
+          {
+            "date": "25 Dec",
             "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
             "what": "Reported by AI",
             "source": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5"
           }
         ],
-        "count": 3
+        "count": 4
       }
     ]
   },
@@ -827,19 +833,19 @@
       },
       {
         "vendor": "openweights",
+        "title": "Zhipu AI Releases Open Weights for GLM-5.4, a 754B Loop Transformer Flagship",
+        "date": "25 Dec",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zaW5kRVNJeFVuLWl2QlVGNkpjVm5icEpybnFad3V5N1I1OUpCb2llRWQwR3NqOW1hMVZKWjZRMHdlWkd1LVNyZHlRcXpnVDZtcXlxd3l6dkpXTk1KUF9FZlJVcHFhZGpzUFFGUXFtTExqb2Mwc2R2Ry1Xb3E?oc=5",
+        "what": "Reported by Pandaily",
+        "sort": "2026-12-25T08:03:32+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
         "date": "25 Dec",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5",
         "what": "Reported by AI",
         "sort": "2026-12-25T07:21:46+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Kimi K3.2 Flash Launches",
-        "date": "24 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYU2JxT3UtMmtnaExNNjUwSU8xb192cy00QnM4YkhzeW9GSjl1eGNaOXI3WFVhX1VOQ0h2RG5SZ2NrUEJLVVJDYy1IeC1JUjBIa1lCZjZhWDd6XzZ1TVgtcGtKaVVwUGFraUE?oc=5",
-        "what": "Reported by Magazine",
-        "sort": "2026-12-24T22:30:55+00:00"
       },
       {
         "vendor": "google",
@@ -870,7 +876,7 @@
         "title": "Expanding our safeguards on AI research",
         "date": "19 Dec",
         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-        "what": "",
+        "what": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly\u2026",
         "sort": "2026-12-19T16:01:24.149000+00:00"
       },
       {
@@ -884,5 +890,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "aa2dbeeaf09b2375"
+  "content_hash": "b32716dcc8b92ad3"
 }
