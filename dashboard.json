@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T16:39:34.644790+00:00",
-  "date_label": "Fri 25 Dec",
-  "greeting": "Morning",
+  "generated_at": "2026-12-26T06:47:15.813041+00:00",
+  "date_label": "Sat 26 Dec",
+  "greeting": "Happy Saturday",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -635,33 +635,8 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [
-          {
-            "date": "25 Dec",
-            "title": "Z.ai releases GLM-5.4 weights, giving developers a 780 GB self-hosting option",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUtuSkswcktYUEdNa2dtYUdHdzVGekswNHBpZXp2emptOXl0Y2luZEZrNFBCcG54RjR3MndpUnByNUcyNEdmTnBzNVBWaDBqZl9FN3dGQndTRXhVUk1VSW10WElLR1RzZkZTVGY4djNmT3FES25YSzlnRC13S1JKLU9aRll0bWVGWm5tMXByVjZuUjlqVFkzbEt0VVU4VUJuc25LSHNwUlp2NUpsYTkw?oc=5"
-          },
-          {
-            "date": "25 Dec",
-            "title": "DeepSeek Whale: Does a Harness rc.2 Predict a Launch?",
-            "what": "Reported by OrcaRouter",
-            "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaN0JldWZGWWRrTUhNVDNCNGU1V0hmbXZDNmNBcV91M1pweDZhX0NTTzJ0S0Q2R0NObVlxM0l5YVl2UkMtejg3ZTRZVW12cWFaSWFUeWdqX3JvQnZ6a3kxVUZDVFV0LTItZHRpX0pQdw?oc=5"
-          },
-          {
-            "date": "25 Dec",
-            "title": "Zhipu AI Releases Open Weights for GLM-5.4, a 754B Loop Transformer Flagship",
-            "what": "Reported by Pandaily",
-            "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zaW5kRVNJeFVuLWl2QlVGNkpjVm5icEpybnFad3V5N1I1OUpCb2llRWQwR3NqOW1hMVZKWjZRMHdlWkd1LVNyZHlRcXpnVDZtcXlxd3l6dkpXTk1KUF9FZlJVcHFhZGpzUFFGUXFtTExqb2Mwc2R2Ry1Xb3E?oc=5"
-          },
-          {
-            "date": "25 Dec",
-            "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
-            "what": "Reported by AI",
-            "source": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5"
-          }
-        ],
-        "count": 4
+        "items": [],
+        "count": 0
       }
     ]
   },
@@ -882,5 +857,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "161de012626fe0f7"
+  "content_hash": "31ee54e81c82d095"
 }
