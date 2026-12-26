@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:30:53.394350+00:00",
+  "generated_at": "2026-12-26T18:35:59.136975+00:00",
   "date_label": "Sat 26 Dec",
   "greeting": "Happy Saturday",
   "status": {
@@ -815,19 +815,19 @@
       },
       {
         "vendor": "openweights",
-        "title": "DeepSeek Whale: Does a Harness rc.2 Predict a Launch?",
-        "date": "25 Dec",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaN0JldWZGWWRrTUhNVDNCNGU1V0hmbXZDNmNBcV91M1pweDZhX0NTTzJ0S0Q2R0NObVlxM0l5YVl2UkMtejg3ZTRZVW12cWFaSWFUeWdqX3JvQnZ6a3kxVUZDVFV0LTItZHRpX0pQdw?oc=5",
-        "what": "Reported by OrcaRouter",
-        "sort": "2026-12-25T08:07:25+00:00"
-      },
-      {
-        "vendor": "openweights",
         "title": "Zhipu AI Releases Open Weights for GLM-5.4, a 754B Loop Transformer Flagship",
         "date": "25 Dec",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zaW5kRVNJeFVuLWl2QlVGNkpjVm5icEpybnFad3V5N1I1OUpCb2llRWQwR3NqOW1hMVZKWjZRMHdlWkd1LVNyZHlRcXpnVDZtcXlxd3l6dkpXTk1KUF9FZlJVcHFhZGpzUFFGUXFtTExqb2Mwc2R2Ry1Xb3E?oc=5",
         "what": "Reported by Pandaily",
         "sort": "2026-12-25T08:03:32+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Kimi K3.2 Flash Launches",
+        "date": "24 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYU2JxT3UtMmtnaExNNjUwSU8xb192cy00QnM4YkhzeW9GSjl1eGNaOXI3WFVhX1VOQ0h2RG5SZ2NrUEJLVVJDYy1IeC1JUjBIa1lCZjZhWDd6XzZ1TVgtcGtKaVVwUGFraUE?oc=5",
+        "what": "Reported by Magazine",
+        "sort": "2026-12-24T22:30:55+00:00"
       },
       {
         "vendor": "google",
@@ -856,5 +856,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "245a2e9a7cfdcc70"
+  "content_hash": "46ea77dab71da3d3"
 }
