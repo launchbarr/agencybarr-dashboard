@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:47:15.813041+00:00",
+  "generated_at": "2026-12-26T14:29:31.397274+00:00",
   "date_label": "Sat 26 Dec",
   "greeting": "Happy Saturday",
   "status": {
@@ -635,8 +635,15 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "26 Dec",
+            "title": "GLM 5.4 Open Weights Released",
+            "what": "Reported by Magazine",
+            "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90S2JhajR3NE9INGpERzMxVHc3NFA5eGNKOTlDTTVhQkk4YnVwWlh5UUM2Z2VSSkxPdGd5RzhJVDdTVjF5VzVhaXZlRUthX2tqenVSWXV5WDRydUdZdmoyZlVGQlg1UEI2UkVRZ0M4U1g?oc=5"
+          }
+        ],
+        "count": 1
       }
     ]
   },
@@ -792,6 +799,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "GLM 5.4 Open Weights Released",
+        "date": "26 Dec",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90S2JhajR3NE9INGpERzMxVHc3NFA5eGNKOTlDTTVhQkk4YnVwWlh5UUM2Z2VSSkxPdGd5RzhJVDdTVjF5VzVhaXZlRUthX2tqenVSWXV5WDRydUdZdmoyZlVGQlg1UEI2UkVRZ0M4U1g?oc=5",
+        "what": "Reported by Magazine",
+        "sort": "2026-12-26T14:00:57+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Z.ai releases GLM-5.4 weights, giving developers a 780 GB self-hosting option",
         "date": "25 Dec",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUtuSkswcktYUEdNa2dtYUdHdzVGekswNHBpZXp2emptOXl0Y2luZEZrNFBCcG54RjR3MndpUnByNUcyNEdmTnBzNVBWaDBqZl9FN3dGQndTRXhVUk1VSW10WElLR1RzZkZTVGY4djNmT3FES25YSzlnRC13S1JKLU9aRll0bWVGWm5tMXByVjZuUjlqVFkzbEt0VVU4VUJuc25LSHNwUlp2NUpsYTkw?oc=5",
@@ -813,14 +828,6 @@
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zaW5kRVNJeFVuLWl2QlVGNkpjVm5icEpybnFad3V5N1I1OUpCb2llRWQwR3NqOW1hMVZKWjZRMHdlWkd1LVNyZHlRcXpnVDZtcXlxd3l6dkpXTk1KUF9FZlJVcHFhZGpzUFFGUXFtTExqb2Mwc2R2Ry1Xb3E?oc=5",
         "what": "Reported by Pandaily",
         "sort": "2026-12-25T08:03:32+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
-        "date": "25 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5",
-        "what": "Reported by AI",
-        "sort": "2026-12-25T07:21:46+00:00"
       },
       {
         "vendor": "google",
@@ -857,5 +864,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "31ee54e81c82d095"
+  "content_hash": "3c937bad248a9877"
 }
