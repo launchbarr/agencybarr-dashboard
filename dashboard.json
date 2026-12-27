@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:52:08.313834+00:00",
+  "generated_at": "2026-12-27T02:44:18.267831+00:00",
   "date_label": "Sat 26 Dec",
   "greeting": "Happy Saturday",
   "status": {
@@ -658,6 +658,19 @@
     "summary": "3 incident, 10 changes",
     "days": [
       {
+        "date": "27 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "27 Dec",
+            "published": "2026-12-27T02:26:18+00:00",
+            "title": "Introducing New Template",
+            "what": "We are thrilled to announce our new web templates, designed to elevate your marketing efforts.",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-new-template-1"
+          }
+        ]
+      },
+      {
         "date": "24 Dec",
         "kind": "incident",
         "items": [
@@ -734,13 +747,6 @@
             "title": "Events now works in 13 languages",
             "what": "Events now shows in each user's selected language, for organizers and attendees alike. For organizers. Creating and managing events, and every Events setting, are translated. For attendees.",
             "source": "https://ideas.gohighlevel.com/announcements/events-now-works-in-13-languages"
-          },
-          {
-            "date": "23 Dec",
-            "published": "2026-12-23T07:49:13+00:00",
-            "title": "Meeting links in calendar entries and a smoother event checkout",
-            "what": "Registering for an event is now smoother, with meeting links in calendar entries, a better checkout on iOS Safari and clearer errors. Meeting links in calendar entries.",
-            "source": "https://ideas.gohighlevel.com/announcements/meeting-links-in-calendar-entries-and-a-smoother-event-checkout"
           }
         ]
       },
@@ -862,5 +868,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "70da4d5da046c101"
+  "content_hash": "8bc787e18030c628"
 }
