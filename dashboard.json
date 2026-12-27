@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T02:44:18.267831+00:00",
-  "date_label": "Sat 26 Dec",
-  "greeting": "Happy Saturday",
+  "generated_at": "2026-12-27T06:48:15.963802+00:00",
+  "date_label": "Sun 27 Dec",
+  "greeting": "Happy Sunday",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -623,8 +623,15 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "27 Dec",
+            "title": "Introducing New Template",
+            "what": "We are thrilled to announce our new web templates, designed to elevate your marketing efforts.",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-new-template-1"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "client",
@@ -635,21 +642,8 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [
-          {
-            "date": "26 Dec",
-            "title": "GLM-5.4 SiliconFlow Launch Adds Visual Coding",
-            "what": "Reported by remio",
-            "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmJ0dkE5S3BSMng2WHZ4anVyRG1iZ2xFVHZvWllOVHJuVnlObUs5UWZIY1BTbGF1Z1ZWc0hHNlFKZzlwQ0daWEtSZjJFRmthS3F2U0RjeUw2N1BkOXhQTlFkZC1ncGxHal9uZFF1bXBnaGo0LTU4U3ZLRXVOQkFhSw?oc=5"
-          },
-          {
-            "date": "26 Dec",
-            "title": "GLM 5.4 Open Weights Released",
-            "what": "Reported by Magazine",
-            "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90S2JhajR3NE9INGpERzMxVHc3NFA5eGNKOTlDTTVhQkk4YnVwWlh5UUM2Z2VSSkxPdGd5RzhJVDdTVjF5VzVhaXZlRUthX2tqenVSWXV5WDRydUdZdmoyZlVGQlg1UEI2UkVRZ0M4U1g?oc=5"
-          }
-        ],
-        "count": 2
+        "items": [],
+        "count": 0
       }
     ]
   },
@@ -868,5 +862,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "8bc787e18030c628"
+  "content_hash": "9728cc5301b3123c"
 }
