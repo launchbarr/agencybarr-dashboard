@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:46:26.756807+00:00",
+  "generated_at": "2026-12-28T16:47:41.222339+00:00",
   "date_label": "Mon 28 Dec",
   "greeting": "Morning",
   "status": {
@@ -806,14 +806,6 @@
     "items": [
       {
         "vendor": "openweights",
-        "title": "GLM-5.4 SiliconFlow Launch Adds Visual Coding",
-        "date": "26 Dec",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmJ0dkE5S3BSMng2WHZ4anVyRG1iZ2xFVHZvWllOVHJuVnlObUs5UWZIY1BTbGF1Z1ZWc0hHNlFKZzlwQ0daWEtSZjJFRmthS3F2U0RjeUw2N1BkOXhQTlFkZC1ncGxHal9uZFF1bXBnaGo0LTU4U3ZLRXVOQkFhSw?oc=5",
-        "what": "Reported by remio",
-        "sort": "2026-12-26T18:59:40+00:00"
-      },
-      {
-        "vendor": "openweights",
         "title": "GLM 5.4 Open Weights Released",
         "date": "26 Dec",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90S2JhajR3NE9INGpERzMxVHc3NFA5eGNKOTlDTTVhQkk4YnVwWlh5UUM2Z2VSSkxPdGd5RzhJVDdTVjF5VzVhaXZlRUthX2tqenVSWXV5WDRydUdZdmoyZlVGQlg1UEI2UkVRZ0M4U1g?oc=5",
@@ -837,6 +829,14 @@
         "sort": "2026-12-25T08:03:32+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status",
+        "date": "25 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5",
+        "what": "Reported by AI",
+        "sort": "2026-12-25T07:21:46+00:00"
+      },
+      {
         "vendor": "google",
         "title": "How we got Gemini back to the frontier",
         "date": "22 Dec",
@@ -855,5 +855,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "3000ec9d7150d1b9"
+  "content_hash": "073e3eea4bd706ea"
 }
