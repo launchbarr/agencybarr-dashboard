@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T00:52:27.976530+00:00",
-  "date_label": "Sun 27 Dec",
-  "greeting": "Happy Sunday",
+  "generated_at": "2026-12-28T07:16:20.452724+00:00",
+  "date_label": "Mon 28 Dec",
+  "greeting": "Morning",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -623,15 +623,8 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [
-          {
-            "date": "27 Dec",
-            "title": "Introducing New Template",
-            "what": "We are thrilled to announce our new web templates, designed to elevate your marketing efforts.",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-new-template-1"
-          }
-        ],
-        "count": 1
+        "items": [],
+        "count": 0
       },
       {
         "key": "client",
@@ -649,7 +642,7 @@
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "3 incident, 10 changes",
+    "summary": "2 incident, 10 changes",
     "days": [
       {
         "date": "27 Dec",
@@ -754,17 +747,6 @@
             "source": "https://status.gohighlevel.com"
           }
         ]
-      },
-      {
-        "date": "21 Dec",
-        "kind": "incident",
-        "items": [
-          {
-            "title": "Custom Object Creation Temporarily Unavailable Investigating:- Custom object creation is temporarily unavailab",
-            "what": "",
-            "source": "https://status.gohighlevel.com"
-          }
-        ]
       }
     ]
   },
@@ -854,5 +836,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "1b8314dfa651fd3a"
+  "content_hash": "ad2cc505678c242a"
 }
