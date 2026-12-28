@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:52:42.928826+00:00",
+  "generated_at": "2026-12-28T13:59:41.403854+00:00",
   "date_label": "Mon 28 Dec",
   "greeting": "Morning",
   "status": {
@@ -626,12 +626,18 @@
         "items": [
           {
             "date": "28 Dec",
+            "title": "\ud83d\udcc5 Introducing Scheduled Orders for Restaurants [Founder&apos;s Plan Exclusive]",
+            "what": "Let your guests order today and eat whenever they like! \ud83d\udcc5 Guests can now order ahead for pickup and delivery.",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-scheduled-orders-for-restaurants-founders-plan-exclusive"
+          },
+          {
+            "date": "28 Dec",
             "title": "\ud83d\ude80 Managed Agents: Computer Now Supports Trigger-Based Automation!",
             "what": "Managed Agents can now use Computer during trigger-based executions, enabling powerful website automation without manual intervention!",
             "source": "https://ideas.gohighlevel.com/announcements/managed-agents-computer-now-supports-trigger-based-automation"
           }
         ],
-        "count": 1
+        "count": 2
       },
       {
         "key": "client",
@@ -655,6 +661,13 @@
         "date": "28 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "28 Dec",
+            "published": "2026-12-28T13:47:51+00:00",
+            "title": "\ud83d\udcc5 Introducing Scheduled Orders for Restaurants [Founder&apos;s Plan Exclusive]",
+            "what": "Let your guests order today and eat whenever they like! \ud83d\udcc5 Guests can now order ahead for pickup and delivery.",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-scheduled-orders-for-restaurants-founders-plan-exclusive"
+          },
           {
             "date": "28 Dec",
             "published": "2026-12-28T12:51:11+00:00",
@@ -740,13 +753,6 @@
             "title": "Add event tickets to Apple Wallet and Google Wallet",
             "what": "Attendees can now save their event ticket to Apple Wallet or Google Wallet, so it's ready at the door. Add to Wallet after checkout.",
             "source": "https://ideas.gohighlevel.com/announcements/add-event-tickets-to-apple-wallet-and-google-wallet"
-          },
-          {
-            "date": "23 Dec",
-            "published": "2026-12-23T07:49:44+00:00",
-            "title": "Automate your event registrations with Workflows",
-            "what": "Your event journey can now run on autopilot. Events now connects with Workflows, so registrations can start automations and automations can register people for events. New trigger: Event Registration.",
-            "source": "https://ideas.gohighlevel.com/announcements/automate-your-event-registrations-with-workflows"
           }
         ]
       },
@@ -849,5 +855,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "1b6a46c4549e350f"
+  "content_hash": "767dbbf9562cdbf1"
 }
