@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-28T07:16:20.452724+00:00",
+  "generated_at": "2026-12-28T12:52:42.928826+00:00",
   "date_label": "Mon 28 Dec",
   "greeting": "Morning",
   "status": {
-    "state": "ok",
-    "label": "Online",
+    "state": "degraded",
+    "label": "Degraded",
     "open_incidents": 0
   },
   "sources": [
@@ -588,7 +588,7 @@
       "name": "Stripe",
       "status_url": "https://status.stripe.com",
       "logo": "logos/stripe.png",
-      "state": "ok",
+      "state": "degraded",
       "self": "Stripe",
       "children": [
         {
@@ -613,7 +613,7 @@
         },
         {
           "name": "Acquirers and payment methods",
-          "state": "ok"
+          "state": "degraded"
         }
       ]
     }
@@ -623,8 +623,15 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "28 Dec",
+            "title": "\ud83d\ude80 Managed Agents: Computer Now Supports Trigger-Based Automation!",
+            "what": "Managed Agents can now use Computer during trigger-based executions, enabling powerful website automation without manual intervention!",
+            "source": "https://ideas.gohighlevel.com/announcements/managed-agents-computer-now-supports-trigger-based-automation"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "client",
@@ -644,6 +651,19 @@
     "window": "Last 7 days",
     "summary": "2 incident, 10 changes",
     "days": [
+      {
+        "date": "28 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "28 Dec",
+            "published": "2026-12-28T12:51:11+00:00",
+            "title": "\ud83d\ude80 Managed Agents: Computer Now Supports Trigger-Based Automation!",
+            "what": "Managed Agents can now use Computer during trigger-based executions, enabling powerful website automation without manual intervention!",
+            "source": "https://ideas.gohighlevel.com/announcements/managed-agents-computer-now-supports-trigger-based-automation"
+          }
+        ]
+      },
       {
         "date": "27 Dec",
         "kind": "changes",
@@ -727,13 +747,6 @@
             "title": "Automate your event registrations with Workflows",
             "what": "Your event journey can now run on autopilot. Events now connects with Workflows, so registrations can start automations and automations can register people for events. New trigger: Event Registration.",
             "source": "https://ideas.gohighlevel.com/announcements/automate-your-event-registrations-with-workflows"
-          },
-          {
-            "date": "23 Dec",
-            "published": "2026-12-23T07:49:31+00:00",
-            "title": "Events now works in 13 languages",
-            "what": "Events now shows in each user's selected language, for organizers and attendees alike. For organizers. Creating and managing events, and every Events setting, are translated. For attendees.",
-            "source": "https://ideas.gohighlevel.com/announcements/events-now-works-in-13-languages"
           }
         ]
       },
@@ -836,5 +849,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "ad2cc505678c242a"
+  "content_hash": "1b6a46c4549e350f"
 }
