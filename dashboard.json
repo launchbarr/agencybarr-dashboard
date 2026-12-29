@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:50:30.535962+00:00",
+  "generated_at": "2026-12-29T13:55:57.476213+00:00",
   "date_label": "Tue 29 Dec",
   "greeting": "Morning",
   "status": {
@@ -626,6 +626,18 @@
         "items": [
           {
             "date": "29 Dec",
+            "title": "\u26a1 Introducing AI Studio Form Submission Triggers in Managed Agents!",
+            "what": "Managed Agents can now automatically take action whenever someone submits a form on your AI Studio website or app!",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-ai-studio-form-submission-triggers-in-managed-agents"
+          },
+          {
+            "date": "29 Dec",
+            "title": "Ad Manager: Run a social post as Ad for OpenAI",
+            "what": "of the Release We\u2019ve extended Run as Ad to OpenAI in HighLevel Ad Manager. Users can now turn a published social post into an OpenAI ad without rebuilding the creative.",
+            "source": "https://ideas.gohighlevel.com/announcements/ad-manager-run-a-social-post-as-ad-for-openai"
+          },
+          {
+            "date": "29 Dec",
             "title": "\ud83d\udd04 Unified Calendar Setup: One Calendar That Changes With Your Business",
             "what": "Overview Businesses rarely stay the shape they started in. A solo coach hires a second coach, a one-on-one call becomes a team consultation, and a popular session turns into a group class.",
             "source": "https://ideas.gohighlevel.com/announcements/unified-calendar-setup-one-calendar-that-changes-with-your-business"
@@ -649,7 +661,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/connecting-whatsapp-just-got-a-whole-lot-easier"
           }
         ],
-        "count": 4
+        "count": 6
       },
       {
         "key": "client",
@@ -686,6 +698,20 @@
         "date": "29 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "29 Dec",
+            "published": "2026-12-29T13:18:19+00:00",
+            "title": "\u26a1 Introducing AI Studio Form Submission Triggers in Managed Agents!",
+            "what": "Managed Agents can now automatically take action whenever someone submits a form on your AI Studio website or app!",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-ai-studio-form-submission-triggers-in-managed-agents"
+          },
+          {
+            "date": "29 Dec",
+            "published": "2026-12-29T13:02:23+00:00",
+            "title": "Ad Manager: Run a social post as Ad for OpenAI",
+            "what": "of the Release We\u2019ve extended Run as Ad to OpenAI in HighLevel Ad Manager. Users can now turn a published social post into an OpenAI ad without rebuilding the creative.",
+            "source": "https://ideas.gohighlevel.com/announcements/ad-manager-run-a-social-post-as-ad-for-openai"
+          },
           {
             "date": "29 Dec",
             "published": "2026-12-29T12:15:37+00:00",
@@ -770,20 +796,6 @@
             "title": "Introducing Real-Time Typing Indicators in Conversations",
             "what": "Ever had two teammates answer the same customer at the same time? You can now see when someone else is typing a reply in your shared inbox.",
             "source": "https://ideas.gohighlevel.com/announcements/introducing-real-time-typing-indicators-in-conversations"
-          },
-          {
-            "date": "23 Dec",
-            "published": "2026-12-23T15:32:25+00:00",
-            "title": "\ud83e\uddfe Restaurant Orders and Reservations Now Show in Contact Activity [Founder&apos;s Plan Exclusive]",
-            "what": "See what a guest ordered or booked, right on their contact! \ud83e\uddfe When a guest places an order or books a table, it now shows in their contact's activity.",
-            "source": "https://ideas.gohighlevel.com/announcements/restaurant-orders-and-reservations-now-show-in-contact-activity-founders-plan-ex"
-          },
-          {
-            "date": "23 Dec",
-            "published": "2026-12-23T14:54:12+00:00",
-            "title": "Phone Number OTP (SMS) Verification on Meta Lead Forms",
-            "what": "",
-            "source": "https://ideas.gohighlevel.com/announcements/phone-number-otp-sms-verification-on-meta-lead-forms"
           }
         ]
       }
@@ -867,5 +879,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "bf25d5f75a70d21f"
+  "content_hash": "59280bf61afe1a44"
 }
