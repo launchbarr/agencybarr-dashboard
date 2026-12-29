@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T23:36:50.897652+00:00",
-  "date_label": "Mon 28 Dec",
-  "greeting": "Evening",
+  "generated_at": "2026-12-29T07:12:28.389818+00:00",
+  "date_label": "Tue 29 Dec",
+  "greeting": "Morning",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -625,19 +625,13 @@
         "label": "Platform",
         "items": [
           {
-            "date": "28 Dec",
-            "title": "\ud83d\udcc5 Introducing Scheduled Orders for Restaurants [Founder&apos;s Plan Exclusive]",
-            "what": "Let your guests order today and eat whenever they like! \ud83d\udcc5 Guests can now order ahead for pickup and delivery.",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-scheduled-orders-for-restaurants-founders-plan-exclusive"
-          },
-          {
-            "date": "28 Dec",
-            "title": "\ud83d\ude80 Managed Agents: Computer Now Supports Trigger-Based Automation!",
-            "what": "Managed Agents can now use Computer during trigger-based executions, enabling powerful website automation without manual intervention!",
-            "source": "https://ideas.gohighlevel.com/announcements/managed-agents-computer-now-supports-trigger-based-automation"
+            "date": "29 Dec",
+            "title": "\ud83c\udf89 Connecting WhatsApp just got a whole lot easier",
+            "what": "Say hello to a simpler way to get started on WhatsApp! Answer one easy question, \"Which number do you want to use?\", and find everything you need on a single page.",
+            "source": "https://ideas.gohighlevel.com/announcements/connecting-whatsapp-just-got-a-whole-lot-easier"
           }
         ],
-        "count": 2
+        "count": 1
       },
       {
         "key": "client",
@@ -648,22 +642,28 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [
-          {
-            "date": "28 Dec",
-            "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
-            "what": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards,\u2026",
-            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/"
-          }
-        ],
-        "count": 1
+        "items": [],
+        "count": 0
       }
     ]
   },
   "history": {
     "window": "Last 7 days",
-    "summary": "2 incident, 10 changes",
+    "summary": "1 incident, 10 changes",
     "days": [
+      {
+        "date": "29 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "29 Dec",
+            "published": "2026-12-29T06:47:30+00:00",
+            "title": "\ud83c\udf89 Connecting WhatsApp just got a whole lot easier",
+            "what": "Say hello to a simpler way to get started on WhatsApp! Answer one easy question, \"Which number do you want to use?\", and find everything you need on a single page.",
+            "source": "https://ideas.gohighlevel.com/announcements/connecting-whatsapp-just-got-a-whole-lot-easier"
+          }
+        ]
+      },
       {
         "date": "28 Dec",
         "kind": "changes",
@@ -753,24 +753,6 @@
             "title": "Reorder speakers by drag and drop",
             "what": "Speakers used to stay in the order you added them, so a headliner confirmed late sat at the bottom of the lineup. Now you can put your speakers in any order, and the event page and Client Portal follow it.",
             "source": "https://ideas.gohighlevel.com/announcements/reorder-speakers-by-drag-and-drop"
-          },
-          {
-            "date": "23 Dec",
-            "published": "2026-12-23T07:49:56+00:00",
-            "title": "Add event tickets to Apple Wallet and Google Wallet",
-            "what": "Attendees can now save their event ticket to Apple Wallet or Google Wallet, so it's ready at the door. Add to Wallet after checkout.",
-            "source": "https://ideas.gohighlevel.com/announcements/add-event-tickets-to-apple-wallet-and-google-wallet"
-          }
-        ]
-      },
-      {
-        "date": "22 Dec",
-        "kind": "incident",
-        "items": [
-          {
-            "title": "AI Studio Chat and Integrations Unavailable",
-            "what": "We are aware of an issue affecting AI Studio chat. Users may have been unable to answer questions or approve actions in chat, and connecting integrations such as CRM tracking, calendars, and payments may have failed. Our team has restored.",
-            "source": "https://status.gohighlevel.com"
           }
         ]
       }
@@ -862,5 +844,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "937cfab10d535f9c"
+  "content_hash": "049017bc78858cb2"
 }
