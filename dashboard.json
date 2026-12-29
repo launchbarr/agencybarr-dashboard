@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:12:28.389818+00:00",
+  "generated_at": "2026-12-29T08:52:10.513229+00:00",
   "date_label": "Tue 29 Dec",
   "greeting": "Morning",
   "status": {
@@ -642,8 +642,15 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "29 Dec",
+            "title": "DeepSeek Harness Official Linux Desktop Client Released \u2013 No Environment Setup, Multi-Model Division of Labor Support After 3-Month Anticipation",
+            "what": "Reported by 3",
+            "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oLWRPN011V1NQN09FdmdRemhiVW9sMlZJbEY5bnNxMHZ4TzNSZEtmMDlHT01LX2RkZ3NPckZLNjdrbHhTRXl0cm9wbnpuNmplZ3pN?oc=5"
+          }
+        ],
+        "count": 1
       }
     ]
   },
@@ -795,6 +802,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "DeepSeek Harness Official Linux Desktop Client Released \u2013 No Environment Setup, Multi-Model Division of Labor Support After 3-Month Anticipation",
+        "date": "29 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oLWRPN011V1NQN09FdmdRemhiVW9sMlZJbEY5bnNxMHZ4TzNSZEtmMDlHT01LX2RkZ3NPckZLNjdrbHhTRXl0cm9wbnpuNmplZ3pN?oc=5",
+        "what": "Reported by 3",
+        "sort": "2026-12-29T07:23:09+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
         "date": "28 Dec",
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
@@ -818,14 +833,6 @@
         "sort": "2026-12-25T08:20:59+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "Zhipu AI Releases Open Weights for GLM-5.4, a 754B Loop Transformer Flagship",
-        "date": "25 Dec",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zaW5kRVNJeFVuLWl2QlVGNkpjVm5icEpybnFad3V5N1I1OUpCb2llRWQwR3NqOW1hMVZKWjZRMHdlWkd1LVNyZHlRcXpnVDZtcXlxd3l6dkpXTk1KUF9FZlJVcHFhZGpzUFFGUXFtTExqb2Mwc2R2Ry1Xb3E?oc=5",
-        "what": "Reported by Pandaily",
-        "sort": "2026-12-25T08:03:32+00:00"
-      },
-      {
         "vendor": "google",
         "title": "How we got Gemini back to the frontier",
         "date": "22 Dec",
@@ -844,5 +851,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "049017bc78858cb2"
+  "content_hash": "fc761bd3c3fd54e5"
 }
