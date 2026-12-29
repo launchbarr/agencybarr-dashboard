@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:44:41.817168+00:00",
+  "generated_at": "2026-12-29T16:44:48.224926+00:00",
   "date_label": "Tue 29 Dec",
   "greeting": "Morning",
   "status": {
@@ -626,6 +626,12 @@
         "items": [
           {
             "date": "29 Dec",
+            "title": "When your A2P brand is rejected, Trust Center now tells you what went wrong and how to fix it, in plain language.",
+            "what": "Clear reasons: see what each recognized rejection reason means, without decoding carrier error messages Specific fixes: see which details to correct and, where relevant, which document to check, such as your IRS EIN letter When to contact Support: if resubmitting won't help, the guidance tells you so and lists what to send us How to use it In your sub-account, go to Trust Center > A2P Messaging (SMS) Click the Rejected tag next to your brand status Read the reason and the correction needed Update your details and click Re-Submit , or contact Support if the guidance says so Good to know Resubmissions are limited to three attempts, so check the guidance first If your EIN is new, official records may take time to update.",
+            "source": "https://ideas.gohighlevel.com/announcements/when-your-a2p-brand-is-rejected-trust-center-now-tells-you-what-went-wrong-and-h"
+          },
+          {
+            "date": "29 Dec",
             "title": "Move to LC Phone without retyping your A2P registration",
             "what": "When you switch a sub-account from your own Twilio account to LC Phone, we now copy its approved A2P brand and campaign details into Trust Center.",
             "source": "https://ideas.gohighlevel.com/announcements/move-to-lc-phone-without-retyping-your-a2p-registration"
@@ -677,12 +683,6 @@
             "title": "\ud83d\udcde Introducing Voice AI Call Transcript Triggers in Managed Agents!",
             "what": "Managed Agents can now automatically take action after every Voice AI call \u2014 turning conversations into meaningful follow-ups!",
             "source": "https://ideas.gohighlevel.com/announcements/introducing-voice-ai-call-transcript-triggers-in-managed-agents"
-          },
-          {
-            "date": "29 Dec",
-            "title": "\ud83c\udf89 Connecting WhatsApp just got a whole lot easier",
-            "what": "Say hello to a simpler way to get started on WhatsApp! Answer one easy question, \"Which number do you want to use?\", and find everything you need on a single page.",
-            "source": "https://ideas.gohighlevel.com/announcements/connecting-whatsapp-just-got-a-whole-lot-easier"
           }
         ],
         "count": 10
@@ -699,6 +699,12 @@
         "items": [
           {
             "date": "29 Dec",
+            "title": "Alibaba Launches New Qwen AI Model With 1 Million Token Context Window: What It Can Do",
+            "what": "Reported by News18",
+            "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbm1XdkgyQ2dVVGNCYmp5ZzVSa1haNWtwMlFuLU5QcVoxR3JOZnJCSWkyWGs3a213VTl3eDlPejhDaVZGMmY0VFdYTEFLS2NPSWFsNVlSUmZBTUZWeUNQZGpiekRyVjBDX3NvUlBxWXFtQ0pVcnNNZUFDdDg4WWpiN1ozc3hrdExPSW9RY25lckJNb2daekxBSGZuRmRYT1Y2T0ZVSkMyR1ZtNXJrSXAtWmx6bjZQZzVaRVVTN2NUYzg4d0cxY1HSAcsBQVVfeXFMTTNERzRiQlNVOUVlTkN5ZzJPeHVmdlVLOUtRMnV0Y1VCSWYxaXF4eU11WFQ0eHhMMXRTOWh1a1VPUUF3UFpCVDBfNWZaNmRKWXZ3WVVnWkk2N2dYRTZaaFVJUWJMWFdQbWE3NGN2dGxjZVNjZThxNFM4bDgycUxreFEzQ2x2U1ZyZzlSX29LS28wTnd6a3dqbGxmTlROUXlrdi1hMVd5UlV2a1NIeGRsZjhGMzVULWlLbWRjTEJVTGdYMll0TWY1bmJVNUk?oc=5"
+          },
+          {
+            "date": "29 Dec",
             "title": "DeepSeek Unveils RSI Roadmap, Explores Next-Gen Model Development",
             "what": "",
             "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0lMSUtHX0U3bHNRWVdPTGdxaUJQcXVNM3gyeXdrUzRCU0QtQjRobEhVQTlGQzJjUjEzdkNmSkhoYUllQkVhZllCVWhHLVBIR0VWaklCQU9xTlB6YzhEcndDd28tekg3V1pQcHpwSllxVWRSaFNVWjVrb083bUZRdDU1ZDNfSEN5SjlYd3p1eEhPVG1obFNuYWo1cmVRM28?oc=5"
@@ -710,7 +716,7 @@
             "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oLWRPN011V1NQN09FdmdRemhiVW9sMlZJbEY5bnNxMHZ4TzNSZEtmMDlHT01LX2RkZ3NPckZLNjdrbHhTRXl0cm9wbnpuNmplZ3pN?oc=5"
           }
         ],
-        "count": 2
+        "count": 3
       }
     ]
   },
@@ -722,6 +728,13 @@
         "date": "29 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "29 Dec",
+            "published": "2026-12-29T16:40:10+00:00",
+            "title": "When your A2P brand is rejected, Trust Center now tells you what went wrong and how to fix it, in plain language.",
+            "what": "Clear reasons: see what each recognized rejection reason means, without decoding carrier error messages Specific fixes: see which details to correct and, where relevant, which document to check, such as your IRS EIN letter When to contact Support: if resubmitting won't help, the guidance tells you so and lists what to send us How to use it In your sub-account, go to Trust Center > A2P Messaging (SMS) Click the Rejected tag next to your brand status Read the reason and the correction needed Update your details and click Re-Submit , or contact Support if the guidance says so Good to know Resubmissions are limited to three attempts, so check the guidance first If your EIN is new, official records may take time to update.",
+            "source": "https://ideas.gohighlevel.com/announcements/when-your-a2p-brand-is-rejected-trust-center-now-tells-you-what-went-wrong-and-h"
+          },
           {
             "date": "29 Dec",
             "published": "2026-12-29T15:39:25+00:00",
@@ -784,13 +797,6 @@
             "title": "\ud83d\udcde Introducing Voice AI Call Transcript Triggers in Managed Agents!",
             "what": "Managed Agents can now automatically take action after every Voice AI call \u2014 turning conversations into meaningful follow-ups!",
             "source": "https://ideas.gohighlevel.com/announcements/introducing-voice-ai-call-transcript-triggers-in-managed-agents"
-          },
-          {
-            "date": "29 Dec",
-            "published": "2026-12-29T06:47:30+00:00",
-            "title": "\ud83c\udf89 Connecting WhatsApp just got a whole lot easier",
-            "what": "Say hello to a simpler way to get started on WhatsApp! Answer one easy question, \"Which number do you want to use?\", and find everything you need on a single page.",
-            "source": "https://ideas.gohighlevel.com/announcements/connecting-whatsapp-just-got-a-whole-lot-easier"
           }
         ]
       },
@@ -844,6 +850,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Alibaba Launches New Qwen AI Model With 1 Million Token Context Window: What It Can Do",
+        "date": "29 Dec",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbm1XdkgyQ2dVVGNCYmp5ZzVSa1haNWtwMlFuLU5QcVoxR3JOZnJCSWkyWGs3a213VTl3eDlPejhDaVZGMmY0VFdYTEFLS2NPSWFsNVlSUmZBTUZWeUNQZGpiekRyVjBDX3NvUlBxWXFtQ0pVcnNNZUFDdDg4WWpiN1ozc3hrdExPSW9RY25lckJNb2daekxBSGZuRmRYT1Y2T0ZVSkMyR1ZtNXJrSXAtWmx6bjZQZzVaRVVTN2NUYzg4d0cxY1HSAcsBQVVfeXFMTTNERzRiQlNVOUVlTkN5ZzJPeHVmdlVLOUtRMnV0Y1VCSWYxaXF4eU11WFQ0eHhMMXRTOWh1a1VPUUF3UFpCVDBfNWZaNmRKWXZ3WVVnWkk2N2dYRTZaaFVJUWJMWFdQbWE3NGN2dGxjZVNjZThxNFM4bDgycUxreFEzQ2x2U1ZyZzlSX29LS28wTnd6a3dqbGxmTlROUXlrdi1hMVd5UlV2a1NIeGRsZjhGMzVULWlLbWRjTEJVTGdYMll0TWY1bmJVNUk?oc=5",
+        "what": "Reported by News18",
+        "sort": "2026-12-29T16:31:17+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "DeepSeek Unveils RSI Roadmap, Explores Next-Gen Model Development",
         "date": "29 Dec",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0lMSUtHX0U3bHNRWVdPTGdxaUJQcXVNM3gyeXdrUzRCU0QtQjRobEhVQTlGQzJjUjEzdkNmSkhoYUllQkVhZllCVWhHLVBIR0VWaklCQU9xTlB6YzhEcndDd28tekg3V1pQcHpwSllxVWRSaFNVWjVrb083bUZRdDU1ZDNfSEN5SjlYd3p1eEhPVG1obFNuYWo1cmVRM28?oc=5",
@@ -867,14 +881,6 @@
         "sort": "2026-12-28T15:00:00+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "GLM 5.4 Open Weights Released",
-        "date": "26 Dec",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90S2JhajR3NE9INGpERzMxVHc3NFA5eGNKOTlDTTVhQkk4YnVwWlh5UUM2Z2VSSkxPdGd5RzhJVDdTVjF5VzVhaXZlRUthX2tqenVSWXV5WDRydUdZdmoyZlVGQlg1UEI2UkVRZ0M4U1g?oc=5",
-        "what": "Reported by Magazine",
-        "sort": "2026-12-26T14:00:57+00:00"
-      },
-      {
         "vendor": "google",
         "title": "How we got Gemini back to the frontier",
         "date": "22 Dec",
@@ -885,5 +891,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "e1d35bcdd5e5e9ea"
+  "content_hash": "09dd64243ac85c63"
 }
