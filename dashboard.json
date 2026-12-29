@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T22:32:12.560496+00:00",
+  "generated_at": "2026-12-29T23:31:43.677907+00:00",
   "date_label": "Tue 29 Dec",
-  "greeting": "Afternoon",
+  "greeting": "Evening",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -696,8 +696,15 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "29 Dec",
+            "title": "Qwen Glasses Are Coming to CES With Alibaba's 2026 Global Launch Still Missing",
+            "what": "Reported by https://vr.org/",
+            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQXdDLUFLWUw1NzcwaFFvQWZlbWc0cWFCRmQ2cmRPZDJ6Tm51NmlwSTlCSDJkY1F4b1lDT3F2eVlWaUdMemt6SlVLTWNDYTd6TGtENkJ3S3VBTTlOZjRZdFVlWjM5SW9Cb2hzMkVSOW1DVmJJQVE?oc=5"
+          }
+        ],
+        "count": 1
       }
     ]
   },
@@ -831,6 +838,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Qwen Glasses Are Coming to CES With Alibaba's 2026 Global Launch Still Missing",
+        "date": "29 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQXdDLUFLWUw1NzcwaFFvQWZlbWc0cWFCRmQ2cmRPZDJ6Tm51NmlwSTlCSDJkY1F4b1lDT3F2eVlWaUdMemt6SlVLTWNDYTd6TGtENkJ3S3VBTTlOZjRZdFVlWjM5SW9Cb2hzMkVSOW1DVmJJQVE?oc=5",
+        "what": "Reported by https://vr.org/",
+        "sort": "2026-12-29T18:09:10+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
         "date": "28 Dec",
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
@@ -839,14 +854,22 @@
       },
       {
         "vendor": "openweights",
-        "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
-        "date": "23 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
-        "what": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic\u2026",
-        "sort": "2026-12-23T16:00:00+00:00"
+        "title": "GLM 5.4 Open Weights Released",
+        "date": "26 Dec",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90S2JhajR3NE9INGpERzMxVHc3NFA5eGNKOTlDTTVhQkk4YnVwWlh5UUM2Z2VSSkxPdGd5RzhJVDdTVjF5VzVhaXZlRUthX2tqenVSWXV5WDRydUdZdmoyZlVGQlg1UEI2UkVRZ0M4U1g?oc=5",
+        "what": "Reported by Magazine",
+        "sort": "2026-12-26T14:00:57+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Z.ai releases GLM-5.4 weights, giving developers a 780 GB self-hosting option",
+        "date": "25 Dec",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUtuSkswcktYUEdNa2dtYUdHdzVGekswNHBpZXp2emptOXl0Y2luZEZrNFBCcG54RjR3MndpUnByNUcyNEdmTnBzNVBWaDBqZl9FN3dGQndTRXhVUk1VSW10WElLR1RzZkZTVGY4djNmT3FES25YSzlnRC13S1JKLU9aRll0bWVGWm5tMXByVjZuUjlqVFkzbEt0VVU4VUJuc25LSHNwUlp2NUpsYTkw?oc=5",
+        "what": "",
+        "sort": "2026-12-25T08:20:59+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "667e3d401b1625ae"
+  "content_hash": "05b647cbcf861859"
 }
