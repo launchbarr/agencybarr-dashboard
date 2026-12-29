@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:45:57.657090+00:00",
+  "generated_at": "2026-12-29T19:46:42.345755+00:00",
   "date_label": "Tue 29 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -879,17 +879,9 @@
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
         "what": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards,\u2026",
         "sort": "2026-12-28T15:00:00+00:00"
-      },
-      {
-        "vendor": "google",
-        "title": "How we got Gemini back to the frontier",
-        "date": "22 Dec",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-        "what": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
-        "sort": "2026-12-22T19:20:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "427d630842c14e51"
+  "content_hash": "cfcad9586ae46469"
 }
