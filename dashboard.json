@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T17:41:13.790840+00:00",
+  "generated_at": "2026-12-29T18:45:57.657090+00:00",
   "date_label": "Tue 29 Dec",
-  "greeting": "Morning",
+  "greeting": "Afternoon",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -626,6 +626,18 @@
         "items": [
           {
             "date": "29 Dec",
+            "title": "Trust Center: See your A2P Trust Score and sending limits \ud83d\udcc8",
+            "what": "Know your brand's score and the sending capacity that comes with it! \u2728 What's New? Approved Standard A2P brands can now see their Trust Score in Trust Center. Your score: Shown out of 100 as High, Medium, or Low.",
+            "source": "https://ideas.gohighlevel.com/announcements/trust-center-see-your-a2p-trust-score-and-sending-limits"
+          },
+          {
+            "date": "29 Dec",
+            "title": "Trust Center: A2P emails that tell you what to do next \ud83d\udcec",
+            "what": "Know what happened to your registration, why, and your next step, right from your inbox! \u2728 What\u2019s New?",
+            "source": "https://ideas.gohighlevel.com/announcements/trust-center-a2p-emails-that-tell-you-what-to-do-next"
+          },
+          {
+            "date": "29 Dec",
             "title": "When your A2P brand is rejected, Trust Center now tells you what went wrong and how to fix it, in plain language.",
             "what": "Clear reasons: see what each recognized rejection reason means, without decoding carrier error messages Specific fixes: see which details to correct and, where relevant, which document to check, such as your IRS EIN letter When to contact Support: if resubmitting won't help, the guidance tells you so and lists what to send us How to use it In your sub-account, go to Trust Center > A2P Messaging (SMS) Click the Rejected tag next to your brand status Read the reason and the correction needed Update your details and click Re-Submit , or contact Support if the guidance says so Good to know Resubmissions are limited to three attempts, so check the guidance first If your EIN is new, official records may take time to update.",
             "source": "https://ideas.gohighlevel.com/announcements/when-your-a2p-brand-is-rejected-trust-center-now-tells-you-what-went-wrong-and-h"
@@ -671,18 +683,6 @@
             "title": "\ud83d\udd04 Unified Calendar Setup: One Calendar That Changes With Your Business",
             "what": "Overview Businesses rarely stay the shape they started in. A solo coach hires a second coach, a one-on-one call becomes a team consultation, and a popular session turns into a group class.",
             "source": "https://ideas.gohighlevel.com/announcements/unified-calendar-setup-one-calendar-that-changes-with-your-business"
-          },
-          {
-            "date": "29 Dec",
-            "title": "Call your whole list and ring up to 3 contacts at once",
-            "what": "Available to everyone on the LeadConnector phone system \u00b7 Web app \u00b7 On by default Your team can now call a whole list from the dialer and ring up to 3 contacts at once. The first person who answers is connected to your rep.",
-            "source": "https://ideas.gohighlevel.com/announcements/call-your-whole-list-and-ring-up-to-3-contacts-at-once"
-          },
-          {
-            "date": "29 Dec",
-            "title": "\ud83d\udcde Introducing Voice AI Call Transcript Triggers in Managed Agents!",
-            "what": "Managed Agents can now automatically take action after every Voice AI call \u2014 turning conversations into meaningful follow-ups!",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-voice-ai-call-transcript-triggers-in-managed-agents"
           }
         ],
         "count": 10
@@ -699,6 +699,12 @@
         "items": [
           {
             "date": "29 Dec",
+            "title": "Qwen Glasses Are Coming to CES With Alibaba's 2026 Global Launch Still Missing",
+            "what": "Reported by https://vr.org/",
+            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQXdDLUFLWUw1NzcwaFFvQWZlbWc0cWFCRmQ2cmRPZDJ6Tm51NmlwSTlCSDJkY1F4b1lDT3F2eVlWaUdMemt6SlVLTWNDYTd6TGtENkJ3S3VBTTlOZjRZdFVlWjM5SW9Cb2hzMkVSOW1DVmJJQVE?oc=5"
+          },
+          {
+            "date": "29 Dec",
             "title": "DeepSeek Unveils RSI Roadmap, Explores Next-Gen Model Development",
             "what": "",
             "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0lMSUtHX0U3bHNRWVdPTGdxaUJQcXVNM3gyeXdrUzRCU0QtQjRobEhVQTlGQzJjUjEzdkNmSkhoYUllQkVhZllCVWhHLVBIR0VWaklCQU9xTlB6YzhEcndDd28tekg3V1pQcHpwSllxVWRSaFNVWjVrb083bUZRdDU1ZDNfSEN5SjlYd3p1eEhPVG1obFNuYWo1cmVRM28?oc=5"
@@ -710,7 +716,7 @@
             "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oLWRPN011V1NQN09FdmdRemhiVW9sMlZJbEY5bnNxMHZ4TzNSZEtmMDlHT01LX2RkZ3NPckZLNjdrbHhTRXl0cm9wbnpuNmplZ3pN?oc=5"
           }
         ],
-        "count": 2
+        "count": 3
       }
     ]
   },
@@ -722,6 +728,20 @@
         "date": "29 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "29 Dec",
+            "published": "2026-12-29T18:10:17+00:00",
+            "title": "Trust Center: See your A2P Trust Score and sending limits \ud83d\udcc8",
+            "what": "Know your brand's score and the sending capacity that comes with it! \u2728 What's New? Approved Standard A2P brands can now see their Trust Score in Trust Center. Your score: Shown out of 100 as High, Medium, or Low.",
+            "source": "https://ideas.gohighlevel.com/announcements/trust-center-see-your-a2p-trust-score-and-sending-limits"
+          },
+          {
+            "date": "29 Dec",
+            "published": "2026-12-29T17:47:09+00:00",
+            "title": "Trust Center: A2P emails that tell you what to do next \ud83d\udcec",
+            "what": "Know what happened to your registration, why, and your next step, right from your inbox! \u2728 What\u2019s New?",
+            "source": "https://ideas.gohighlevel.com/announcements/trust-center-a2p-emails-that-tell-you-what-to-do-next"
+          },
           {
             "date": "29 Dec",
             "published": "2026-12-29T16:40:10+00:00",
@@ -777,20 +797,6 @@
             "title": "\ud83d\udd04 Unified Calendar Setup: One Calendar That Changes With Your Business",
             "what": "Overview Businesses rarely stay the shape they started in. A solo coach hires a second coach, a one-on-one call becomes a team consultation, and a popular session turns into a group class.",
             "source": "https://ideas.gohighlevel.com/announcements/unified-calendar-setup-one-calendar-that-changes-with-your-business"
-          },
-          {
-            "date": "29 Dec",
-            "published": "2026-12-29T10:37:18+00:00",
-            "title": "Call your whole list and ring up to 3 contacts at once",
-            "what": "Available to everyone on the LeadConnector phone system \u00b7 Web app \u00b7 On by default Your team can now call a whole list from the dialer and ring up to 3 contacts at once. The first person who answers is connected to your rep.",
-            "source": "https://ideas.gohighlevel.com/announcements/call-your-whole-list-and-ring-up-to-3-contacts-at-once"
-          },
-          {
-            "date": "29 Dec",
-            "published": "2026-12-29T09:50:14+00:00",
-            "title": "\ud83d\udcde Introducing Voice AI Call Transcript Triggers in Managed Agents!",
-            "what": "Managed Agents can now automatically take action after every Voice AI call \u2014 turning conversations into meaningful follow-ups!",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-voice-ai-call-transcript-triggers-in-managed-agents"
           }
         ]
       },
@@ -844,6 +850,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Qwen Glasses Are Coming to CES With Alibaba's 2026 Global Launch Still Missing",
+        "date": "29 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQXdDLUFLWUw1NzcwaFFvQWZlbWc0cWFCRmQ2cmRPZDJ6Tm51NmlwSTlCSDJkY1F4b1lDT3F2eVlWaUdMemt6SlVLTWNDYTd6TGtENkJ3S3VBTTlOZjRZdFVlWjM5SW9Cb2hzMkVSOW1DVmJJQVE?oc=5",
+        "what": "Reported by https://vr.org/",
+        "sort": "2026-12-29T18:09:10+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "DeepSeek Unveils RSI Roadmap, Explores Next-Gen Model Development",
         "date": "29 Dec",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0lMSUtHX0U3bHNRWVdPTGdxaUJQcXVNM3gyeXdrUzRCU0QtQjRobEhVQTlGQzJjUjEzdkNmSkhoYUllQkVhZllCVWhHLVBIR0VWaklCQU9xTlB6YzhEcndDd28tekg3V1pQcHpwSllxVWRSaFNVWjVrb083bUZRdDU1ZDNfSEN5SjlYd3p1eEhPVG1obFNuYWo1cmVRM28?oc=5",
@@ -867,14 +881,6 @@
         "sort": "2026-12-28T15:00:00+00:00"
       },
       {
-        "vendor": "openweights",
-        "title": "GLM 5.4 Open Weights Released",
-        "date": "26 Dec",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90S2JhajR3NE9INGpERzMxVHc3NFA5eGNKOTlDTTVhQkk4YnVwWlh5UUM2Z2VSSkxPdGd5RzhJVDdTVjF5VzVhaXZlRUthX2tqenVSWXV5WDRydUdZdmoyZlVGQlg1UEI2UkVRZ0M4U1g?oc=5",
-        "what": "Reported by Magazine",
-        "sort": "2026-12-26T14:00:57+00:00"
-      },
-      {
         "vendor": "google",
         "title": "How we got Gemini back to the frontier",
         "date": "22 Dec",
@@ -885,5 +891,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "b25709148c05e927"
+  "content_hash": "427d630842c14e51"
 }
