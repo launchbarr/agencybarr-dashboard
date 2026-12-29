@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:45:59.891873+00:00",
+  "generated_at": "2026-12-29T15:44:41.817168+00:00",
   "date_label": "Tue 29 Dec",
   "greeting": "Morning",
   "status": {
@@ -626,6 +626,12 @@
         "items": [
           {
             "date": "29 Dec",
+            "title": "Move to LC Phone without retyping your A2P registration",
+            "what": "When you switch a sub-account from your own Twilio account to LC Phone, we now copy its approved A2P brand and campaign details into Trust Center.",
+            "source": "https://ideas.gohighlevel.com/announcements/move-to-lc-phone-without-retyping-your-a2p-registration"
+          },
+          {
+            "date": "29 Dec",
             "title": "Ad Manager: Campaign start and end dates for Meta Daily budgets",
             "what": "of the Release We've extended campaign scheduling to Daily budgets in Meta campaigns.",
             "source": "https://ideas.gohighlevel.com/announcements/ad-manager-campaign-start-and-end-dates-for-meta-daily-budgets"
@@ -679,7 +685,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/connecting-whatsapp-just-got-a-whole-lot-easier"
           }
         ],
-        "count": 9
+        "count": 10
       },
       {
         "key": "client",
@@ -716,6 +722,13 @@
         "date": "29 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "29 Dec",
+            "published": "2026-12-29T15:39:25+00:00",
+            "title": "Move to LC Phone without retyping your A2P registration",
+            "what": "When you switch a sub-account from your own Twilio account to LC Phone, we now copy its approved A2P brand and campaign details into Trust Center.",
+            "source": "https://ideas.gohighlevel.com/announcements/move-to-lc-phone-without-retyping-your-a2p-registration"
+          },
           {
             "date": "29 Dec",
             "published": "2026-12-29T14:34:08+00:00",
@@ -778,19 +791,6 @@
             "title": "\ud83c\udf89 Connecting WhatsApp just got a whole lot easier",
             "what": "Say hello to a simpler way to get started on WhatsApp! Answer one easy question, \"Which number do you want to use?\", and find everything you need on a single page.",
             "source": "https://ideas.gohighlevel.com/announcements/connecting-whatsapp-just-got-a-whole-lot-easier"
-          }
-        ]
-      },
-      {
-        "date": "28 Dec",
-        "kind": "changes",
-        "items": [
-          {
-            "date": "28 Dec",
-            "published": "2026-12-28T13:47:51+00:00",
-            "title": "\ud83d\udcc5 Introducing Scheduled Orders for Restaurants [Founder&apos;s Plan Exclusive]",
-            "what": "Let your guests order today and eat whenever they like! \ud83d\udcc5 Guests can now order ahead for pickup and delivery.",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-scheduled-orders-for-restaurants-founders-plan-exclusive"
           }
         ]
       },
@@ -885,5 +885,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "69b7ba1255eada24"
+  "content_hash": "e1d35bcdd5e5e9ea"
 }
