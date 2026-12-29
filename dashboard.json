@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:55:57.476213+00:00",
+  "generated_at": "2026-12-29T14:45:59.891873+00:00",
   "date_label": "Tue 29 Dec",
   "greeting": "Morning",
   "status": {
@@ -626,6 +626,24 @@
         "items": [
           {
             "date": "29 Dec",
+            "title": "Ad Manager: Campaign start and end dates for Meta Daily budgets",
+            "what": "of the Release We've extended campaign scheduling to Daily budgets in Meta campaigns.",
+            "source": "https://ideas.gohighlevel.com/announcements/ad-manager-campaign-start-and-end-dates-for-meta-daily-budgets"
+          },
+          {
+            "date": "29 Dec",
+            "title": "\ud83d\udda8\ufe0f Introducing Kitchen and Receipt Printing for Restaurants [Founder&apos;s Plan Exclusive]",
+            "what": "Every new order, on paper, right where your team needs it! \ud83d\udda8\ufe0f Restaurants now prints kitchen tickets, receipts and bills on your own receipt printer.",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-kitchen-and-receipt-printing-for-restaurants-founders-plan-exclusive"
+          },
+          {
+            "date": "29 Dec",
+            "title": "\ud83c\udf99\ufe0f Introducing Voice Mode in Managed Agents!",
+            "what": "You can now talk to your Managed Agents and get answers out loud \u2014 making AI interactions more natural, faster, and hands-free!",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-voice-mode-in-managed-agents"
+          },
+          {
+            "date": "29 Dec",
             "title": "\u26a1 Introducing AI Studio Form Submission Triggers in Managed Agents!",
             "what": "Managed Agents can now automatically take action whenever someone submits a form on your AI Studio website or app!",
             "source": "https://ideas.gohighlevel.com/announcements/introducing-ai-studio-form-submission-triggers-in-managed-agents"
@@ -661,7 +679,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/connecting-whatsapp-just-got-a-whole-lot-easier"
           }
         ],
-        "count": 6
+        "count": 9
       },
       {
         "key": "client",
@@ -698,6 +716,27 @@
         "date": "29 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "29 Dec",
+            "published": "2026-12-29T14:34:08+00:00",
+            "title": "Ad Manager: Campaign start and end dates for Meta Daily budgets",
+            "what": "of the Release We've extended campaign scheduling to Daily budgets in Meta campaigns.",
+            "source": "https://ideas.gohighlevel.com/announcements/ad-manager-campaign-start-and-end-dates-for-meta-daily-budgets"
+          },
+          {
+            "date": "29 Dec",
+            "published": "2026-12-29T14:26:21+00:00",
+            "title": "\ud83d\udda8\ufe0f Introducing Kitchen and Receipt Printing for Restaurants [Founder&apos;s Plan Exclusive]",
+            "what": "Every new order, on paper, right where your team needs it! \ud83d\udda8\ufe0f Restaurants now prints kitchen tickets, receipts and bills on your own receipt printer.",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-kitchen-and-receipt-printing-for-restaurants-founders-plan-exclusive"
+          },
+          {
+            "date": "29 Dec",
+            "published": "2026-12-29T14:20:18+00:00",
+            "title": "\ud83c\udf99\ufe0f Introducing Voice Mode in Managed Agents!",
+            "what": "You can now talk to your Managed Agents and get answers out loud \u2014 making AI interactions more natural, faster, and hands-free!",
+            "source": "https://ideas.gohighlevel.com/announcements/introducing-voice-mode-in-managed-agents"
+          },
           {
             "date": "29 Dec",
             "published": "2026-12-29T13:18:19+00:00",
@@ -752,26 +791,6 @@
             "title": "\ud83d\udcc5 Introducing Scheduled Orders for Restaurants [Founder&apos;s Plan Exclusive]",
             "what": "Let your guests order today and eat whenever they like! \ud83d\udcc5 Guests can now order ahead for pickup and delivery.",
             "source": "https://ideas.gohighlevel.com/announcements/introducing-scheduled-orders-for-restaurants-founders-plan-exclusive"
-          },
-          {
-            "date": "28 Dec",
-            "published": "2026-12-28T12:51:11+00:00",
-            "title": "\ud83d\ude80 Managed Agents: Computer Now Supports Trigger-Based Automation!",
-            "what": "Managed Agents can now use Computer during trigger-based executions, enabling powerful website automation without manual intervention!",
-            "source": "https://ideas.gohighlevel.com/announcements/managed-agents-computer-now-supports-trigger-based-automation"
-          }
-        ]
-      },
-      {
-        "date": "27 Dec",
-        "kind": "changes",
-        "items": [
-          {
-            "date": "27 Dec",
-            "published": "2026-12-27T02:26:18+00:00",
-            "title": "Introducing New Template",
-            "what": "We are thrilled to announce our new web templates, designed to elevate your marketing efforts.",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-new-template-1"
           }
         ]
       },
@@ -783,19 +802,6 @@
             "title": "AI Studio Uploads & Chat Failures",
             "what": "We are aware of an issue affecting that customers are unable to upload media or publish new versions of their sites. Existing published sites remained available.",
             "source": "https://status.gohighlevel.com"
-          }
-        ]
-      },
-      {
-        "date": "23 Dec",
-        "kind": "changes",
-        "items": [
-          {
-            "date": "23 Dec",
-            "published": "2026-12-23T15:43:53+00:00",
-            "title": "Introducing Real-Time Typing Indicators in Conversations",
-            "what": "Ever had two teammates answer the same customer at the same time? You can now see when someone else is typing a reply in your shared inbox.",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-real-time-typing-indicators-in-conversations"
           }
         ]
       }
@@ -879,5 +885,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "59280bf61afe1a44"
+  "content_hash": "69b7ba1255eada24"
 }
