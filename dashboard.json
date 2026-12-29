@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:42:19.547505+00:00",
+  "generated_at": "2026-12-29T12:50:30.535962+00:00",
   "date_label": "Tue 29 Dec",
   "greeting": "Morning",
   "status": {
@@ -626,6 +626,12 @@
         "items": [
           {
             "date": "29 Dec",
+            "title": "\ud83d\udd04 Unified Calendar Setup: One Calendar That Changes With Your Business",
+            "what": "Overview Businesses rarely stay the shape they started in. A solo coach hires a second coach, a one-on-one call becomes a team consultation, and a popular session turns into a group class.",
+            "source": "https://ideas.gohighlevel.com/announcements/unified-calendar-setup-one-calendar-that-changes-with-your-business"
+          },
+          {
+            "date": "29 Dec",
             "title": "Call your whole list and ring up to 3 contacts at once",
             "what": "Available to everyone on the LeadConnector phone system \u00b7 Web app \u00b7 On by default Your team can now call a whole list from the dialer and ring up to 3 contacts at once. The first person who answers is connected to your rep.",
             "source": "https://ideas.gohighlevel.com/announcements/call-your-whole-list-and-ring-up-to-3-contacts-at-once"
@@ -643,7 +649,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/connecting-whatsapp-just-got-a-whole-lot-easier"
           }
         ],
-        "count": 3
+        "count": 4
       },
       {
         "key": "client",
@@ -680,6 +686,13 @@
         "date": "29 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "29 Dec",
+            "published": "2026-12-29T12:15:37+00:00",
+            "title": "\ud83d\udd04 Unified Calendar Setup: One Calendar That Changes With Your Business",
+            "what": "Overview Businesses rarely stay the shape they started in. A solo coach hires a second coach, a one-on-one call becomes a team consultation, and a popular session turns into a group class.",
+            "source": "https://ideas.gohighlevel.com/announcements/unified-calendar-setup-one-calendar-that-changes-with-your-business"
+          },
           {
             "date": "29 Dec",
             "published": "2026-12-29T10:37:18+00:00",
@@ -771,13 +784,6 @@
             "title": "Phone Number OTP (SMS) Verification on Meta Lead Forms",
             "what": "",
             "source": "https://ideas.gohighlevel.com/announcements/phone-number-otp-sms-verification-on-meta-lead-forms"
-          },
-          {
-            "date": "23 Dec",
-            "published": "2026-12-23T08:49:35+00:00",
-            "title": "Conversations: Edit and Delete Internal Comments",
-            "what": "Overview: We have added edit and delete capabilities to internal comments in Conversations. You can now fix a typo, update a note or remove a comment posted on the wrong contact. What\u2019s New?",
-            "source": "https://ideas.gohighlevel.com/announcements/conversations-edit-and-delete-internal-comments"
           }
         ]
       }
@@ -857,17 +863,9 @@
         "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
         "what": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
         "sort": "2026-12-22T19:20:00+00:00"
-      },
-      {
-        "vendor": "openai",
-        "title": "An update on OpenAI\u2019s approach to safety cases",
-        "date": "22 Dec",
-        "url": "https://openai.com/index/openai-safety-cases-update",
-        "what": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-        "sort": "2026-12-22T12:00:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "e15d2999ab595ca1"
+  "content_hash": "bf25d5f75a70d21f"
 }
