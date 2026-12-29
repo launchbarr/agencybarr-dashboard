@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:44:48.224926+00:00",
+  "generated_at": "2026-12-29T17:41:13.790840+00:00",
   "date_label": "Tue 29 Dec",
   "greeting": "Morning",
   "status": {
@@ -699,12 +699,6 @@
         "items": [
           {
             "date": "29 Dec",
-            "title": "Alibaba Launches New Qwen AI Model With 1 Million Token Context Window: What It Can Do",
-            "what": "Reported by News18",
-            "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbm1XdkgyQ2dVVGNCYmp5ZzVSa1haNWtwMlFuLU5QcVoxR3JOZnJCSWkyWGs3a213VTl3eDlPejhDaVZGMmY0VFdYTEFLS2NPSWFsNVlSUmZBTUZWeUNQZGpiekRyVjBDX3NvUlBxWXFtQ0pVcnNNZUFDdDg4WWpiN1ozc3hrdExPSW9RY25lckJNb2daekxBSGZuRmRYT1Y2T0ZVSkMyR1ZtNXJrSXAtWmx6bjZQZzVaRVVTN2NUYzg4d0cxY1HSAcsBQVVfeXFMTTNERzRiQlNVOUVlTkN5ZzJPeHVmdlVLOUtRMnV0Y1VCSWYxaXF4eU11WFQ0eHhMMXRTOWh1a1VPUUF3UFpCVDBfNWZaNmRKWXZ3WVVnWkk2N2dYRTZaaFVJUWJMWFdQbWE3NGN2dGxjZVNjZThxNFM4bDgycUxreFEzQ2x2U1ZyZzlSX29LS28wTnd6a3dqbGxmTlROUXlrdi1hMVd5UlV2a1NIeGRsZjhGMzVULWlLbWRjTEJVTGdYMll0TWY1bmJVNUk?oc=5"
-          },
-          {
-            "date": "29 Dec",
             "title": "DeepSeek Unveils RSI Roadmap, Explores Next-Gen Model Development",
             "what": "",
             "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0lMSUtHX0U3bHNRWVdPTGdxaUJQcXVNM3gyeXdrUzRCU0QtQjRobEhVQTlGQzJjUjEzdkNmSkhoYUllQkVhZllCVWhHLVBIR0VWaklCQU9xTlB6YzhEcndDd28tekg3V1pQcHpwSllxVWRSaFNVWjVrb083bUZRdDU1ZDNfSEN5SjlYd3p1eEhPVG1obFNuYWo1cmVRM28?oc=5"
@@ -716,7 +710,7 @@
             "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oLWRPN011V1NQN09FdmdRemhiVW9sMlZJbEY5bnNxMHZ4TzNSZEtmMDlHT01LX2RkZ3NPckZLNjdrbHhTRXl0cm9wbnpuNmplZ3pN?oc=5"
           }
         ],
-        "count": 3
+        "count": 2
       }
     ]
   },
@@ -850,14 +844,6 @@
     "items": [
       {
         "vendor": "openweights",
-        "title": "Alibaba Launches New Qwen AI Model With 1 Million Token Context Window: What It Can Do",
-        "date": "29 Dec",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbm1XdkgyQ2dVVGNCYmp5ZzVSa1haNWtwMlFuLU5QcVoxR3JOZnJCSWkyWGs3a213VTl3eDlPejhDaVZGMmY0VFdYTEFLS2NPSWFsNVlSUmZBTUZWeUNQZGpiekRyVjBDX3NvUlBxWXFtQ0pVcnNNZUFDdDg4WWpiN1ozc3hrdExPSW9RY25lckJNb2daekxBSGZuRmRYT1Y2T0ZVSkMyR1ZtNXJrSXAtWmx6bjZQZzVaRVVTN2NUYzg4d0cxY1HSAcsBQVVfeXFMTTNERzRiQlNVOUVlTkN5ZzJPeHVmdlVLOUtRMnV0Y1VCSWYxaXF4eU11WFQ0eHhMMXRTOWh1a1VPUUF3UFpCVDBfNWZaNmRKWXZ3WVVnWkk2N2dYRTZaaFVJUWJMWFdQbWE3NGN2dGxjZVNjZThxNFM4bDgycUxreFEzQ2x2U1ZyZzlSX29LS28wTnd6a3dqbGxmTlROUXlrdi1hMVd5UlV2a1NIeGRsZjhGMzVULWlLbWRjTEJVTGdYMll0TWY1bmJVNUk?oc=5",
-        "what": "Reported by News18",
-        "sort": "2026-12-29T16:31:17+00:00"
-      },
-      {
-        "vendor": "openweights",
         "title": "DeepSeek Unveils RSI Roadmap, Explores Next-Gen Model Development",
         "date": "29 Dec",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0lMSUtHX0U3bHNRWVdPTGdxaUJQcXVNM3gyeXdrUzRCU0QtQjRobEhVQTlGQzJjUjEzdkNmSkhoYUllQkVhZllCVWhHLVBIR0VWaklCQU9xTlB6YzhEcndDd28tekg3V1pQcHpwSllxVWRSaFNVWjVrb083bUZRdDU1ZDNfSEN5SjlYd3p1eEhPVG1obFNuYWo1cmVRM28?oc=5",
@@ -881,6 +867,14 @@
         "sort": "2026-12-28T15:00:00+00:00"
       },
       {
+        "vendor": "openweights",
+        "title": "GLM 5.4 Open Weights Released",
+        "date": "26 Dec",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90S2JhajR3NE9INGpERzMxVHc3NFA5eGNKOTlDTTVhQkk4YnVwWlh5UUM2Z2VSSkxPdGd5RzhJVDdTVjF5VzVhaXZlRUthX2tqenVSWXV5WDRydUdZdmoyZlVGQlg1UEI2UkVRZ0M4U1g?oc=5",
+        "what": "Reported by Magazine",
+        "sort": "2026-12-26T14:00:57+00:00"
+      },
+      {
         "vendor": "google",
         "title": "How we got Gemini back to the frontier",
         "date": "22 Dec",
@@ -891,5 +885,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "09dd64243ac85c63"
+  "content_hash": "b25709148c05e927"
 }
