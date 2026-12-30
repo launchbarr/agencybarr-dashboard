@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:43:28.570999+00:00",
+  "generated_at": "2026-12-30T11:39:08.501519+00:00",
   "date_label": "Wed 30 Dec",
   "greeting": "Morning",
   "status": {
@@ -626,6 +626,18 @@
         "items": [
           {
             "date": "30 Dec",
+            "title": "Manage & Respond to Google and Facebook Reviews within Conversation \ud83d\ude80",
+            "what": "Your customer reviews, conversations and responses - all in one inbox!",
+            "source": "https://ideas.gohighlevel.com/announcements/manage-respond-to-google-and-facebook-reviews-within-conversation"
+          },
+          {
+            "date": "30 Dec",
+            "title": "Project Management: Fine-tuning the everyday experience",
+            "what": "Overview This release brings several refinements and fixes that make everyday task management smoother and more predictable.",
+            "source": "https://ideas.gohighlevel.com/announcements/project-management-fine-tuning-the-everyday-experience"
+          },
+          {
+            "date": "30 Dec",
             "title": "Automations: Authentication for the Inbound Webhook Trigger",
             "what": "",
             "source": "https://ideas.gohighlevel.com/announcements/automations-authentication-for-the-inbound-webhook-trigger"
@@ -637,7 +649,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/ai-search-visibility-audit-is-now-available-to-everyone-in-prospecting"
           }
         ],
-        "count": 2
+        "count": 4
       },
       {
         "key": "client",
@@ -649,6 +661,12 @@
         "key": "new",
         "label": "Releases",
         "items": [
+          {
+            "date": "30 Dec",
+            "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+            "what": "Reported by MarkTechPost",
+            "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTN5TDJfem15OEI2N3dZeHJRY1RrWFdsUU05U0ZvOGhOWDJmVDlrdkhjWVFfZ1VfWW5wV2pJUWE4ak9Gb0Zwanp5LUJqUDVWNkczX21SVGJiaGdMSlRnY1NMT0czZ3IxR1FWWDFtUFZTQzJXRmc1WndrSEwxVm5pNG1jU0tuakdRWHQ00gGLAUFVX3lxTE0tM3lMMl96bXk4QjY3d1l4clFjVGtYV2xRTTlTRm84aE5YMmZUOWt2SGNZUV9nVV9ZbnBXaklRYThqT0ZvRnBqenktQmpQNVY2RzNfbVJUYmJoZ0xKVGdjU0xPRzNncjFHUVZYMW1QVlNDMldGZzVad2tITDFWbmk0bWNTS25qR1FYdDQ?oc=5"
+          },
           {
             "date": "30 Dec",
             "title": "Alibaba's Qwen-Image-3.5 Debuts: CNY 0.08 per Image, 100-Round Edits Without Distortion",
@@ -666,12 +684,6 @@
             "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits",
             "what": "",
             "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5"
-          },
-          {
-            "date": "30 Dec",
-            "title": "Alibaba Launches Three Qwen-Audio-4 Speech Models, Tops Real-Time Dialogue and Speech Synthesis Rankings",
-            "what": "Reported by Finance",
-            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5"
           }
         ],
         "count": 4
@@ -686,6 +698,20 @@
         "date": "30 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "30 Dec",
+            "published": "2026-12-30T11:29:57+00:00",
+            "title": "Manage & Respond to Google and Facebook Reviews within Conversation \ud83d\ude80",
+            "what": "Your customer reviews, conversations and responses - all in one inbox!",
+            "source": "https://ideas.gohighlevel.com/announcements/manage-respond-to-google-and-facebook-reviews-within-conversation"
+          },
+          {
+            "date": "30 Dec",
+            "published": "2026-12-30T11:11:38+00:00",
+            "title": "Project Management: Fine-tuning the everyday experience",
+            "what": "Overview This release brings several refinements and fixes that make everyday task management smoother and more predictable.",
+            "source": "https://ideas.gohighlevel.com/announcements/project-management-fine-tuning-the-everyday-experience"
+          },
           {
             "date": "30 Dec",
             "published": "2026-12-30T10:14:59+00:00",
@@ -747,20 +773,6 @@
             "title": "\ud83d\udda8\ufe0f Introducing Kitchen and Receipt Printing for Restaurants [Founder&apos;s Plan Exclusive]",
             "what": "Every new order, on paper, right where your team needs it! \ud83d\udda8\ufe0f Restaurants now prints kitchen tickets, receipts and bills on your own receipt printer.",
             "source": "https://ideas.gohighlevel.com/announcements/introducing-kitchen-and-receipt-printing-for-restaurants-founders-plan-exclusive"
-          },
-          {
-            "date": "29 Dec",
-            "published": "2026-12-29T14:20:18+00:00",
-            "title": "\ud83c\udf99\ufe0f Introducing Voice Mode in Managed Agents!",
-            "what": "You can now talk to your Managed Agents and get answers out loud \u2014 making AI interactions more natural, faster, and hands-free!",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-voice-mode-in-managed-agents"
-          },
-          {
-            "date": "29 Dec",
-            "published": "2026-12-29T13:18:19+00:00",
-            "title": "\u26a1 Introducing AI Studio Form Submission Triggers in Managed Agents!",
-            "what": "Managed Agents can now automatically take action whenever someone submits a form on your AI Studio website or app!",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-ai-studio-form-submission-triggers-in-managed-agents"
           }
         ]
       },
@@ -814,6 +826,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+        "date": "30 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTN5TDJfem15OEI2N3dZeHJRY1RrWFdsUU05U0ZvOGhOWDJmVDlrdkhjWVFfZ1VfWW5wV2pJUWE4ak9Gb0Zwanp5LUJqUDVWNkczX21SVGJiaGdMSlRnY1NMT0czZ3IxR1FWWDFtUFZTQzJXRmc1WndrSEwxVm5pNG1jU0tuakdRWHQ00gGLAUFVX3lxTE0tM3lMMl96bXk4QjY3d1l4clFjVGtYV2xRTTlTRm84aE5YMmZUOWt2SGNZUV9nVV9ZbnBXaklRYThqT0ZvRnBqenktQmpQNVY2RzNfbVJUYmJoZ0xKVGdjU0xPRzNncjFHUVZYMW1QVlNDMldGZzVad2tITDFWbmk0bWNTS25qR1FYdDQ?oc=5",
+        "what": "Reported by MarkTechPost",
+        "sort": "2026-12-30T10:43:15+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Alibaba's Qwen-Image-3.5 Debuts: CNY 0.08 per Image, 100-Round Edits Without Distortion",
         "date": "30 Dec",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwOHRtT3MxUjB1TWNhSFF0cVltZGRxOTRWaFlZVk9qOHRtUXF2OTEzMm5LemdQTUg5TkUwRk8xMk52aXRGWHBxbmNpV1o2RnoyUVQ2eDV6eGU3V2ZOVENEaFY3N3BEcWRleFowSXA4N3g3ZnZYQ1E?oc=5",
@@ -835,17 +855,9 @@
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5",
         "what": "",
         "sort": "2026-12-30T08:13:42+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Alibaba Launches Three Qwen-Audio-4 Speech Models, Tops Real-Time Dialogue and Speech Synthesis Rankings",
-        "date": "30 Dec",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5",
-        "what": "Reported by Finance",
-        "sort": "2026-12-30T06:25:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "cfa2e602154a0556"
+  "content_hash": "b26d81dcf826f1e9"
 }
