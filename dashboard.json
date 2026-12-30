@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:31:43.677907+00:00",
+  "generated_at": "2026-12-30T00:49:21.039334+00:00",
   "date_label": "Tue 29 Dec",
   "greeting": "Evening",
   "status": {
@@ -702,9 +702,21 @@
             "title": "Qwen Glasses Are Coming to CES With Alibaba's 2026 Global Launch Still Missing",
             "what": "Reported by https://vr.org/",
             "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQXdDLUFLWUw1NzcwaFFvQWZlbWc0cWFCRmQ2cmRPZDJ6Tm51NmlwSTlCSDJkY1F4b1lDT3F2eVlWaUdMemt6SlVLTWNDYTd6TGtENkJ3S3VBTTlOZjRZdFVlWjM5SW9Cb2hzMkVSOW1DVmJJQVE?oc=5"
+          },
+          {
+            "date": "29 Dec",
+            "title": "DeepSeek Unveils RSI Roadmap, Explores Next-Gen Model Development",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0lMSUtHX0U3bHNRWVdPTGdxaUJQcXVNM3gyeXdrUzRCU0QtQjRobEhVQTlGQzJjUjEzdkNmSkhoYUllQkVhZllCVWhHLVBIR0VWaklCQU9xTlB6YzhEcndDd28tekg3V1pQcHpwSllxVWRSaFNVWjVrb083bUZRdDU1ZDNfSEN5SjlYd3p1eEhPVG1obFNuYWo1cmVRM28?oc=5"
+          },
+          {
+            "date": "29 Dec",
+            "title": "DeepSeek Harness Official Linux Desktop Client Released \u2013 No Environment Setup, Multi-Model Division of Labor Support After 3-Month Anticipation",
+            "what": "Reported by 3",
+            "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oLWRPN011V1NQN09FdmdRemhiVW9sMlZJbEY5bnNxMHZ4TzNSZEtmMDlHT01LX2RkZ3NPckZLNjdrbHhTRXl0cm9wbnpuNmplZ3pN?oc=5"
           }
         ],
-        "count": 1
+        "count": 3
       }
     ]
   },
@@ -846,30 +858,30 @@
       },
       {
         "vendor": "openweights",
+        "title": "DeepSeek Unveils RSI Roadmap, Explores Next-Gen Model Development",
+        "date": "29 Dec",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0lMSUtHX0U3bHNRWVdPTGdxaUJQcXVNM3gyeXdrUzRCU0QtQjRobEhVQTlGQzJjUjEzdkNmSkhoYUllQkVhZllCVWhHLVBIR0VWaklCQU9xTlB6YzhEcndDd28tekg3V1pQcHpwSllxVWRSaFNVWjVrb083bUZRdDU1ZDNfSEN5SjlYd3p1eEhPVG1obFNuYWo1cmVRM28?oc=5",
+        "what": "",
+        "sort": "2026-12-29T09:56:55+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "DeepSeek Harness Official Linux Desktop Client Released \u2013 No Environment Setup, Multi-Model Division of Labor Support After 3-Month Anticipation",
+        "date": "29 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oLWRPN011V1NQN09FdmdRemhiVW9sMlZJbEY5bnNxMHZ4TzNSZEtmMDlHT01LX2RkZ3NPckZLNjdrbHhTRXl0cm9wbnpuNmplZ3pN?oc=5",
+        "what": "Reported by 3",
+        "sort": "2026-12-29T07:23:09+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
         "date": "28 Dec",
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
         "what": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards,\u2026",
         "sort": "2026-12-28T15:00:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "GLM 5.4 Open Weights Released",
-        "date": "26 Dec",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90S2JhajR3NE9INGpERzMxVHc3NFA5eGNKOTlDTTVhQkk4YnVwWlh5UUM2Z2VSSkxPdGd5RzhJVDdTVjF5VzVhaXZlRUthX2tqenVSWXV5WDRydUdZdmoyZlVGQlg1UEI2UkVRZ0M4U1g?oc=5",
-        "what": "Reported by Magazine",
-        "sort": "2026-12-26T14:00:57+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Z.ai releases GLM-5.4 weights, giving developers a 780 GB self-hosting option",
-        "date": "25 Dec",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUtuSkswcktYUEdNa2dtYUdHdzVGekswNHBpZXp2emptOXl0Y2luZEZrNFBCcG54RjR3MndpUnByNUcyNEdmTnBzNVBWaDBqZl9FN3dGQndTRXhVUk1VSW10WElLR1RzZkZTVGY4djNmT3FES25YSzlnRC13S1JKLU9aRll0bWVGWm5tMXByVjZuUjlqVFkzbEt0VVU4VUJuc25LSHNwUlp2NUpsYTkw?oc=5",
-        "what": "",
-        "sort": "2026-12-25T08:20:59+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "05b647cbcf861859"
+  "content_hash": "cfcad9586ae46469"
 }
