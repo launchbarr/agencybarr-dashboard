@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:39:08.501519+00:00",
+  "generated_at": "2026-12-30T12:48:28.055323+00:00",
   "date_label": "Wed 30 Dec",
   "greeting": "Morning",
   "status": {
@@ -626,6 +626,12 @@
         "items": [
           {
             "date": "30 Dec",
+            "title": "A simpler way to get started in Trust Center",
+            "what": "Trust Center has a new Get Started screen that explains each registration in plain language, shows your status and helps you fix rejections.",
+            "source": "https://ideas.gohighlevel.com/announcements/a-simpler-way-to-get-started-in-trust-center-1"
+          },
+          {
+            "date": "30 Dec",
             "title": "Manage & Respond to Google and Facebook Reviews within Conversation \ud83d\ude80",
             "what": "Your customer reviews, conversations and responses - all in one inbox!",
             "source": "https://ideas.gohighlevel.com/announcements/manage-respond-to-google-and-facebook-reviews-within-conversation"
@@ -649,7 +655,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/ai-search-visibility-audit-is-now-available-to-everyone-in-prospecting"
           }
         ],
-        "count": 4
+        "count": 5
       },
       {
         "key": "client",
@@ -698,6 +704,13 @@
         "date": "30 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "30 Dec",
+            "published": "2026-12-30T11:55:03+00:00",
+            "title": "A simpler way to get started in Trust Center",
+            "what": "Trust Center has a new Get Started screen that explains each registration in plain language, shows your status and helps you fix rejections.",
+            "source": "https://ideas.gohighlevel.com/announcements/a-simpler-way-to-get-started-in-trust-center-1"
+          },
           {
             "date": "30 Dec",
             "published": "2026-12-30T11:29:57+00:00",
@@ -766,13 +779,6 @@
             "title": "Ad Manager: Campaign start and end dates for Meta Daily budgets",
             "what": "of the Release We've extended campaign scheduling to Daily budgets in Meta campaigns.",
             "source": "https://ideas.gohighlevel.com/announcements/ad-manager-campaign-start-and-end-dates-for-meta-daily-budgets"
-          },
-          {
-            "date": "29 Dec",
-            "published": "2026-12-29T14:26:21+00:00",
-            "title": "\ud83d\udda8\ufe0f Introducing Kitchen and Receipt Printing for Restaurants [Founder&apos;s Plan Exclusive]",
-            "what": "Every new order, on paper, right where your team needs it! \ud83d\udda8\ufe0f Restaurants now prints kitchen tickets, receipts and bills on your own receipt printer.",
-            "source": "https://ideas.gohighlevel.com/announcements/introducing-kitchen-and-receipt-printing-for-restaurants-founders-plan-exclusive"
           }
         ]
       },
@@ -859,5 +865,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "b26d81dcf826f1e9"
+  "content_hash": "866c7a553cf9d0ad"
 }
