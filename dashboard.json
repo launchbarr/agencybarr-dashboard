@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:58:05.867030+00:00",
+  "generated_at": "2026-12-30T08:50:50.100368+00:00",
   "date_label": "Wed 30 Dec",
   "greeting": "Morning",
   "status": {
@@ -638,6 +638,12 @@
         "items": [
           {
             "date": "30 Dec",
+            "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5"
+          },
+          {
+            "date": "30 Dec",
             "title": "Alibaba Launches Three Qwen-Audio-4 Speech Models, Tops Real-Time Dialogue and Speech Synthesis Rankings",
             "what": "Reported by Finance",
             "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5"
@@ -653,12 +659,6 @@
             "title": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip",
             "what": "",
             "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5"
-          },
-          {
-            "date": "30 Dec",
-            "title": "Moonshot launches Kimi research toolkit with more than 10 biomedical database connections",
-            "what": "Reported by Daily",
-            "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFdmZlpLZ1JTaS04T1JhTVpsdGFCN0hhd3BOOEFrVi14RURCQ1FEVXZRSGtxa0VsaVFjbG4xQXBDYmFtem5xSmlwZk44SDJDMmJ2TkRscjRfejhxY1NRY0RLaG91WkRPSGhTRkRFOHJjb1NCUGl0N2c3a2JWOVJBeVFid1ZKWkp3MXVfbUZSckhUNnFVc2Y0cjRHWkxRb3VSdXNXS2tQejV1QWFKVkhVSnlPbTQxQ3ZCNHMxa0c0eGc?oc=5"
           }
         ],
         "count": 4
@@ -795,6 +795,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits",
+        "date": "30 Dec",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5",
+        "what": "",
+        "sort": "2026-12-30T08:13:42+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Alibaba Launches Three Qwen-Audio-4 Speech Models, Tops Real-Time Dialogue and Speech Synthesis Rankings",
         "date": "30 Dec",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5",
@@ -816,17 +824,9 @@
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5",
         "what": "",
         "sort": "2026-12-30T05:56:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Moonshot launches Kimi research toolkit with more than 10 biomedical database connections",
-        "date": "30 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFdmZlpLZ1JTaS04T1JhTVpsdGFCN0hhd3BOOEFrVi14RURCQ1FEVXZRSGtxa0VsaVFjbG4xQXBDYmFtem5xSmlwZk44SDJDMmJ2TkRscjRfejhxY1NRY0RLaG91WkRPSGhTRkRFOHJjb1NCUGl0N2c3a2JWOVJBeVFid1ZKWkp3MXVfbUZSckhUNnFVc2Y0cjRHWkxRb3VSdXNXS2tQejV1QWFKVkhVSnlPbTQxQ3ZCNHMxa0c0eGc?oc=5",
-        "what": "Reported by Daily",
-        "sort": "2026-12-30T04:05:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "bd3510e5d24ca6d4"
+  "content_hash": "97056f4c82e3d6fd"
 }
