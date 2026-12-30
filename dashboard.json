@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:50:50.100368+00:00",
+  "generated_at": "2026-12-30T09:46:38.938382+00:00",
   "date_label": "Wed 30 Dec",
   "greeting": "Morning",
   "status": {
@@ -623,8 +623,15 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "30 Dec",
+            "title": "AI search visibility audit is now available to everyone in Prospecting",
+            "what": "Can AI assistants like ChatGPT, Claude, Perplexity and Gemini find and understand your prospect's business? You can now check with the new AI search visibility section in Marketing Audit Reports.",
+            "source": "https://ideas.gohighlevel.com/announcements/ai-search-visibility-audit-is-now-available-to-everyone-in-prospecting"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "client",
@@ -669,6 +676,19 @@
     "window": "Last 7 days",
     "summary": "1 incident, 10 changes",
     "days": [
+      {
+        "date": "30 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "30 Dec",
+            "published": "2026-12-30T09:43:03+00:00",
+            "title": "AI search visibility audit is now available to everyone in Prospecting",
+            "what": "Can AI assistants like ChatGPT, Claude, Perplexity and Gemini find and understand your prospect's business? You can now check with the new AI search visibility section in Marketing Audit Reports.",
+            "source": "https://ideas.gohighlevel.com/announcements/ai-search-visibility-audit-is-now-available-to-everyone-in-prospecting"
+          }
+        ]
+      },
       {
         "date": "29 Dec",
         "kind": "changes",
@@ -735,13 +755,6 @@
             "title": "Ad Manager: Run a social post as Ad for OpenAI",
             "what": "of the Release We\u2019ve extended Run as Ad to OpenAI in HighLevel Ad Manager. Users can now turn a published social post into an OpenAI ad without rebuilding the creative.",
             "source": "https://ideas.gohighlevel.com/announcements/ad-manager-run-a-social-post-as-ad-for-openai"
-          },
-          {
-            "date": "29 Dec",
-            "published": "2026-12-29T12:15:37+00:00",
-            "title": "\ud83d\udd04 Unified Calendar Setup: One Calendar That Changes With Your Business",
-            "what": "Overview Businesses rarely stay the shape they started in. A solo coach hires a second coach, a one-on-one call becomes a team consultation, and a popular session turns into a group class.",
-            "source": "https://ideas.gohighlevel.com/announcements/unified-calendar-setup-one-calendar-that-changes-with-your-business"
           }
         ]
       },
@@ -828,5 +841,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "97056f4c82e3d6fd"
+  "content_hash": "01fec78bd86887e9"
 }
