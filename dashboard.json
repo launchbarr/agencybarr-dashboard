@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:46:38.938382+00:00",
+  "generated_at": "2026-12-30T10:43:28.570999+00:00",
   "date_label": "Wed 30 Dec",
   "greeting": "Morning",
   "status": {
@@ -626,12 +626,18 @@
         "items": [
           {
             "date": "30 Dec",
+            "title": "Automations: Authentication for the Inbound Webhook Trigger",
+            "what": "",
+            "source": "https://ideas.gohighlevel.com/announcements/automations-authentication-for-the-inbound-webhook-trigger"
+          },
+          {
+            "date": "30 Dec",
             "title": "AI search visibility audit is now available to everyone in Prospecting",
             "what": "Can AI assistants like ChatGPT, Claude, Perplexity and Gemini find and understand your prospect's business? You can now check with the new AI search visibility section in Marketing Audit Reports.",
             "source": "https://ideas.gohighlevel.com/announcements/ai-search-visibility-audit-is-now-available-to-everyone-in-prospecting"
           }
         ],
-        "count": 1
+        "count": 2
       },
       {
         "key": "client",
@@ -645,6 +651,18 @@
         "items": [
           {
             "date": "30 Dec",
+            "title": "Alibaba's Qwen-Image-3.5 Debuts: CNY 0.08 per Image, 100-Round Edits Without Distortion",
+            "what": "Reported by Finance",
+            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwOHRtT3MxUjB1TWNhSFF0cVltZGRxOTRWaFlZVk9qOHRtUXF2OTEzMm5LemdQTUg5TkUwRk8xMk52aXRGWHBxbmNpV1o2RnoyUVQ2eDV6eGU3V2ZOVENEaFY3N3BEcWRleFowSXA4N3g3ZnZYQ1E?oc=5"
+          },
+          {
+            "date": "30 Dec",
+            "title": "BABA: Alibaba Unveils Qwen-Image-3.5 AI Image Model",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenFQN3VkRlRka0RFaVFSSFczSWYxTjhqSjlOLV9nRERSVzBrM1k4R3VoSEQ4RFZ3NWVicEZ2WjI4WUZuekFVRW9HQ1g4OTl0X1U0MnQ2WkJsVHhOSGpCdmhoYjlmTEFZY2R0QlR5X0FSWkVpQkFHTk1yUmVibVRJZTJ4Zm1Kd05qTzQyQ1gtbw?oc=5"
+          },
+          {
+            "date": "30 Dec",
             "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits",
             "what": "",
             "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5"
@@ -654,18 +672,6 @@
             "title": "Alibaba Launches Three Qwen-Audio-4 Speech Models, Tops Real-Time Dialogue and Speech Synthesis Rankings",
             "what": "Reported by Finance",
             "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5"
-          },
-          {
-            "date": "30 Dec",
-            "title": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips",
-            "what": "Reported by TechNode",
-            "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFR4ZU9yWVczRWxCRGdtVjZJcnVFN2xzM3V2SWpyZmdncmNyOTlwb0JXbTlGSnhRY0RRb3ZUVmF5TUNJSGlyYzZmWTF4Wkx5SjBqcVVyeDBwbl9EUW1LVWZzdjdwb3ZOV0IzNmo5N3VCcVB1ZWI3R3g1TlFnenlrMXZ1NnAyaF9GZkYzQnRVMm5lb0VuTXprUGpTX3N3eC1pMjIzek5zbw?oc=5"
-          },
-          {
-            "date": "30 Dec",
-            "title": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5"
           }
         ],
         "count": 4
@@ -680,6 +686,13 @@
         "date": "30 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "30 Dec",
+            "published": "2026-12-30T10:14:59+00:00",
+            "title": "Automations: Authentication for the Inbound Webhook Trigger",
+            "what": "",
+            "source": "https://ideas.gohighlevel.com/announcements/automations-authentication-for-the-inbound-webhook-trigger"
+          },
           {
             "date": "30 Dec",
             "published": "2026-12-30T09:43:03+00:00",
@@ -748,13 +761,6 @@
             "title": "\u26a1 Introducing AI Studio Form Submission Triggers in Managed Agents!",
             "what": "Managed Agents can now automatically take action whenever someone submits a form on your AI Studio website or app!",
             "source": "https://ideas.gohighlevel.com/announcements/introducing-ai-studio-form-submission-triggers-in-managed-agents"
-          },
-          {
-            "date": "29 Dec",
-            "published": "2026-12-29T13:02:23+00:00",
-            "title": "Ad Manager: Run a social post as Ad for OpenAI",
-            "what": "of the Release We\u2019ve extended Run as Ad to OpenAI in HighLevel Ad Manager. Users can now turn a published social post into an OpenAI ad without rebuilding the creative.",
-            "source": "https://ideas.gohighlevel.com/announcements/ad-manager-run-a-social-post-as-ad-for-openai"
           }
         ]
       },
@@ -808,6 +814,22 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Alibaba's Qwen-Image-3.5 Debuts: CNY 0.08 per Image, 100-Round Edits Without Distortion",
+        "date": "30 Dec",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwOHRtT3MxUjB1TWNhSFF0cVltZGRxOTRWaFlZVk9qOHRtUXF2OTEzMm5LemdQTUg5TkUwRk8xMk52aXRGWHBxbmNpV1o2RnoyUVQ2eDV6eGU3V2ZOVENEaFY3N3BEcWRleFowSXA4N3g3ZnZYQ1E?oc=5",
+        "what": "Reported by Finance",
+        "sort": "2026-12-30T10:25:00+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "BABA: Alibaba Unveils Qwen-Image-3.5 AI Image Model",
+        "date": "30 Dec",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenFQN3VkRlRka0RFaVFSSFczSWYxTjhqSjlOLV9nRERSVzBrM1k4R3VoSEQ4RFZ3NWVicEZ2WjI4WUZuekFVRW9HQ1g4OTl0X1U0MnQ2WkJsVHhOSGpCdmhoYjlmTEFZY2R0QlR5X0FSWkVpQkFHTk1yUmVibVRJZTJ4Zm1Kd05qTzQyQ1gtbw?oc=5",
+        "what": "",
+        "sort": "2026-12-30T10:13:34+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits",
         "date": "30 Dec",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5",
@@ -821,25 +843,9 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5",
         "what": "Reported by Finance",
         "sort": "2026-12-30T06:25:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips",
-        "date": "30 Dec",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFR4ZU9yWVczRWxCRGdtVjZJcnVFN2xzM3V2SWpyZmdncmNyOTlwb0JXbTlGSnhRY0RRb3ZUVmF5TUNJSGlyYzZmWTF4Wkx5SjBqcVVyeDBwbl9EUW1LVWZzdjdwb3ZOV0IzNmo5N3VCcVB1ZWI3R3g1TlFnenlrMXZ1NnAyaF9GZkYzQnRVMm5lb0VuTXprUGpTX3N3eC1pMjIzek5zbw?oc=5",
-        "what": "Reported by TechNode",
-        "sort": "2026-12-30T06:15:45+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip",
-        "date": "30 Dec",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5",
-        "what": "",
-        "sort": "2026-12-30T05:56:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "01fec78bd86887e9"
+  "content_hash": "cfa2e602154a0556"
 }
