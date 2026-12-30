@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:55:26.768834+00:00",
+  "generated_at": "2026-12-30T14:48:57.017086+00:00",
   "date_label": "Wed 30 Dec",
   "greeting": "Morning",
   "status": {
@@ -666,33 +666,8 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [
-          {
-            "date": "30 Dec",
-            "title": "Alibaba Releases Qwen-Image-3.5 for Long Image Edit Chains",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5"
-          },
-          {
-            "date": "30 Dec",
-            "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
-            "what": "Reported by MarkTechPost",
-            "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTN5TDJfem15OEI2N3dZeHJRY1RrWFdsUU05U0ZvOGhOWDJmVDlrdkhjWVFfZ1VfWW5wV2pJUWE4ak9Gb0Zwanp5LUJqUDVWNkczX21SVGJiaGdMSlRnY1NMT0czZ3IxR1FWWDFtUFZTQzJXRmc1WndrSEwxVm5pNG1jU0tuakdRWHQ00gGLAUFVX3lxTE0tM3lMMl96bXk4QjY3d1l4clFjVGtYV2xRTTlTRm84aE5YMmZUOWt2SGNZUV9nVV9ZbnBXaklRYThqT0ZvRnBqenktQmpQNVY2RzNfbVJUYmJoZ0xKVGdjU0xPRzNncjFHUVZYMW1QVlNDMldGZzVad2tITDFWbmk0bWNTS25qR1FYdDQ?oc=5"
-          },
-          {
-            "date": "30 Dec",
-            "title": "Alibaba's Qwen-Image-3.5 Debuts: CNY 0.08 per Image, 100-Round Edits Without Distortion",
-            "what": "Reported by Finance",
-            "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwOHRtT3MxUjB1TWNhSFF0cVltZGRxOTRWaFlZVk9qOHRtUXF2OTEzMm5LemdQTUg5TkUwRk8xMk52aXRGWHBxbmNpV1o2RnoyUVQ2eDV6eGU3V2ZOVENEaFY3N3BEcWRleFowSXA4N3g3ZnZYQ1E?oc=5"
-          },
-          {
-            "date": "30 Dec",
-            "title": "BABA: Alibaba Unveils Qwen-Image-3.5 AI Image Model",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenFQN3VkRlRka0RFaVFSSFczSWYxTjhqSjlOLV9nRERSVzBrM1k4R3VoSEQ4RFZ3NWVicEZ2WjI4WUZuekFVRW9HQ1g4OTl0X1U0MnQ2WkJsVHhOSGpCdmhoYjlmTEFZY2R0QlR5X0FSWkVpQkFHTk1yUmVibVRJZTJ4Zm1Kd05qTzQyQ1gtbw?oc=5"
-          }
-        ],
-        "count": 4
+        "items": [],
+        "count": 0
       }
     ]
   },
@@ -832,38 +807,22 @@
     "items": [
       {
         "vendor": "openweights",
-        "title": "Alibaba Releases Qwen-Image-3.5 for Long Image Edit Chains",
-        "date": "30 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5",
-        "what": "",
-        "sort": "2026-12-30T12:00:54+00:00"
+        "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+        "date": "28 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+        "what": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards,\u2026",
+        "sort": "2026-12-28T15:00:00+00:00"
       },
       {
         "vendor": "openweights",
-        "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
-        "date": "30 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTN5TDJfem15OEI2N3dZeHJRY1RrWFdsUU05U0ZvOGhOWDJmVDlrdkhjWVFfZ1VfWW5wV2pJUWE4ak9Gb0Zwanp5LUJqUDVWNkczX21SVGJiaGdMSlRnY1NMT0czZ3IxR1FWWDFtUFZTQzJXRmc1WndrSEwxVm5pNG1jU0tuakdRWHQ00gGLAUFVX3lxTE0tM3lMMl96bXk4QjY3d1l4clFjVGtYV2xRTTlTRm84aE5YMmZUOWt2SGNZUV9nVV9ZbnBXaklRYThqT0ZvRnBqenktQmpQNVY2RzNfbVJUYmJoZ0xKVGdjU0xPRzNncjFHUVZYMW1QVlNDMldGZzVad2tITDFWbmk0bWNTS25qR1FYdDQ?oc=5",
-        "what": "Reported by MarkTechPost",
-        "sort": "2026-12-30T10:43:15+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Alibaba's Qwen-Image-3.5 Debuts: CNY 0.08 per Image, 100-Round Edits Without Distortion",
-        "date": "30 Dec",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwOHRtT3MxUjB1TWNhSFF0cVltZGRxOTRWaFlZVk9qOHRtUXF2OTEzMm5LemdQTUg5TkUwRk8xMk52aXRGWHBxbmNpV1o2RnoyUVQ2eDV6eGU3V2ZOVENEaFY3N3BEcWRleFowSXA4N3g3ZnZYQ1E?oc=5",
-        "what": "Reported by Finance",
-        "sort": "2026-12-30T10:25:00+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "BABA: Alibaba Unveils Qwen-Image-3.5 AI Image Model",
-        "date": "30 Dec",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenFQN3VkRlRka0RFaVFSSFczSWYxTjhqSjlOLV9nRERSVzBrM1k4R3VoSEQ4RFZ3NWVicEZ2WjI4WUZuekFVRW9HQ1g4OTl0X1U0MnQ2WkJsVHhOSGpCdmhoYjlmTEFZY2R0QlR5X0FSWkVpQkFHTk1yUmVibVRJZTJ4Zm1Kd05qTzQyQ1gtbw?oc=5",
-        "what": "",
-        "sort": "2026-12-30T10:13:34+00:00"
+        "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+        "date": "23 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+        "what": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic\u2026",
+        "sort": "2026-12-23T16:00:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "4e4094a00ac82a1a"
+  "content_hash": "6cc8d615e85f847c"
 }
