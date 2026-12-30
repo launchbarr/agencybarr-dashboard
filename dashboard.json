@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:44:10.440154+00:00",
+  "generated_at": "2026-12-30T22:36:46.852882+00:00",
   "date_label": "Wed 30 Dec",
   "greeting": "Afternoon",
   "status": {
@@ -687,6 +687,12 @@
         "items": [
           {
             "date": "30 Dec",
+            "title": "Alibaba launches Qwen-Image-3.5, an image model built to survive 100+ successive edits",
+            "what": "Reported by Arageek",
+            "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOanI1VEZoNzYtM3lKUDYxRGZhakFrdE4zSF9EVWs4WE9fRG1IUVB1ODBVaVFmWWV6QWdmYVFQTVNJZmpiMllxMVVDZldmS0VRMFZwOUYxOG1scExYQjBpZjhoMUJqXzU0d3BBUDM0aHQ3TmMtMktvaGFIMzZKclpVRWU1MjlzUEhkU0xxNFNRWk8wcFJzQUZscXI3TldlZWFvcWRsOUFSTmd5ZWJsZWRrYQ?oc=5"
+          },
+          {
+            "date": "30 Dec",
             "title": "Alibaba releases Qwen Image 3.5, an AI that creates and edits images",
             "what": "Reported by Pillitteri",
             "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3ktN1R1QjFHOUtScXFjV2JDQU9OOE9Wb21rVUlYTS01bER0UFIwSDRqMEdzRUMtSTlaRzBhaTRiVkNfRVpRbEF4NUtzZVROeHd2N3lXdHVHUWdrcUNTemFVZlBac1N6bk1rTjlVUVdPRk1FOFFVVUpQaXVVSU5XTmRFMXA3TGM?oc=5"
@@ -702,12 +708,6 @@
             "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits",
             "what": "",
             "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5"
-          },
-          {
-            "date": "30 Dec",
-            "title": "Alibaba Releases Qwen-Image-3.5 for Long Image Edit Chains",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5"
           }
         ],
         "count": 4
@@ -850,6 +850,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Alibaba launches Qwen-Image-3.5, an image model built to survive 100+ successive edits",
+        "date": "30 Dec",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOanI1VEZoNzYtM3lKUDYxRGZhakFrdE4zSF9EVWs4WE9fRG1IUVB1ODBVaVFmWWV6QWdmYVFQTVNJZmpiMllxMVVDZldmS0VRMFZwOUYxOG1scExYQjBpZjhoMUJqXzU0d3BBUDM0aHQ3TmMtMktvaGFIMzZKclpVRWU1MjlzUEhkU0xxNFNRWk8wcFJzQUZscXI3TldlZWFvcWRsOUFSTmd5ZWJsZWRrYQ?oc=5",
+        "what": "Reported by Arageek",
+        "sort": "2026-12-30T22:13:01+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Alibaba releases Qwen Image 3.5, an AI that creates and edits images",
         "date": "30 Dec",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3ktN1R1QjFHOUtScXFjV2JDQU9OOE9Wb21rVUlYTS01bER0UFIwSDRqMEdzRUMtSTlaRzBhaTRiVkNfRVpRbEF4NUtzZVROeHd2N3lXdHVHUWdrcUNTemFVZlBac1N6bk1rTjlVUVdPRk1FOFFVVUpQaXVVSU5XTmRFMXA3TGM?oc=5",
@@ -871,17 +879,9 @@
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5",
         "what": "",
         "sort": "2026-12-30T13:18:57+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Alibaba Releases Qwen-Image-3.5 for Long Image Edit Chains",
-        "date": "30 Dec",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5",
-        "what": "",
-        "sort": "2026-12-30T12:00:54+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "1a9fdc6eb2e8c690"
+  "content_hash": "96cfc1c29c6df827"
 }
