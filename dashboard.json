@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:49:21.039334+00:00",
+  "generated_at": "2026-12-30T04:52:13.505195+00:00",
   "date_label": "Tue 29 Dec",
   "greeting": "Evening",
   "status": {
@@ -850,6 +850,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Moonshot launches Kimi research toolkit with more than 10 biomedical database connections",
+        "date": "30 Dec",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFdmZlpLZ1JTaS04T1JhTVpsdGFCN0hhd3BOOEFrVi14RURCQ1FEVXZRSGtxa0VsaVFjbG4xQXBDYmFtem5xSmlwZk44SDJDMmJ2TkRscjRfejhxY1NRY0RLaG91WkRPSGhTRkRFOHJjb1NCUGl0N2c3a2JWOVJBeVFid1ZKWkp3MXVfbUZSckhUNnFVc2Y0cjRHWkxRb3VSdXNXS2tQejV1QWFKVkhVSnlPbTQxQ3ZCNHMxa0c0eGc?oc=5",
+        "what": "Reported by Daily",
+        "sort": "2026-12-30T04:05:00+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Qwen Glasses Are Coming to CES With Alibaba's 2026 Global Launch Still Missing",
         "date": "29 Dec",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQXdDLUFLWUw1NzcwaFFvQWZlbWc0cWFCRmQ2cmRPZDJ6Tm51NmlwSTlCSDJkY1F4b1lDT3F2eVlWaUdMemt6SlVLTWNDYTd6TGtENkJ3S3VBTTlOZjRZdFVlWjM5SW9Cb2hzMkVSOW1DVmJJQVE?oc=5",
@@ -871,17 +879,9 @@
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oLWRPN011V1NQN09FdmdRemhiVW9sMlZJbEY5bnNxMHZ4TzNSZEtmMDlHT01LX2RkZ3NPckZLNjdrbHhTRXl0cm9wbnpuNmplZ3pN?oc=5",
         "what": "Reported by 3",
         "sort": "2026-12-29T07:23:09+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
-        "date": "28 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
-        "what": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards,\u2026",
-        "sort": "2026-12-28T15:00:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "cfcad9586ae46469"
+  "content_hash": "ac557da4e63fd7b5"
 }
