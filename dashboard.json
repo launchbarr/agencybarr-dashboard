@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:45:52.978452+00:00",
+  "generated_at": "2026-12-31T11:41:40.266412+00:00",
   "date_label": "Thu 31 Dec",
   "greeting": "Morning",
   "status": {
@@ -626,12 +626,24 @@
         "items": [
           {
             "date": "31 Dec",
+            "title": "Public APIs for Field Services are now LIVE!",
+            "what": "Overview You can now build on top of Field Services ! Our new public APIs let developers build with Field Services, and help businesses connect it with the other tools they already use . \u2728 What's New?",
+            "source": "https://ideas.gohighlevel.com/announcements/public-apis-for-field-services-are-now-live"
+          },
+          {
+            "date": "31 Dec",
+            "title": "Field Services Tab in Contacts & Conversations",
+            "what": "Overview Your customer's Field Services history is now right where you talk to them !",
+            "source": "https://ideas.gohighlevel.com/announcements/field-services-tab-in-contacts-conversations"
+          },
+          {
+            "date": "31 Dec",
             "title": "\ud83d\udd10 Roles & Permissions for Field Services",
             "what": "Overview You can now decide what each team member can see and do in Field Services! We've introduced Roles & Permissions for Field Services , so technicians, dispatchers and office staff each get the access their role needs.",
             "source": "https://ideas.gohighlevel.com/announcements/roles-permissions-for-field-services"
           }
         ],
-        "count": 1
+        "count": 3
       },
       {
         "key": "client",
@@ -645,12 +657,18 @@
         "items": [
           {
             "date": "31 Dec",
+            "title": "Alibaba releases Qwen-Audio-4, three voice AI models for live talk, ASR and TTS",
+            "what": "Reported by Pillitteri",
+            "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZXBvLWlILUZtX21xbkRxdTRqOFJ0bVpSbDduRFlZdldIRFBPSzlrcUtEaUpmZEFhTnViVmRsZURzdzI3dEZWdFlybjhkQ1VkOFBOc0JNOHVCSmdDcDVTN2hwMGZpZ1YtVEdYNzVPTnVqRS1fLVRXUg?oc=5"
+          },
+          {
+            "date": "31 Dec",
             "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
             "what": "Reported by MarkTechPost",
             "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jd2tNQlpWZ2RxQ25XNjJGT3VOUFM3V0hncFJ6OEpIOW9wbnFvd0FwYVRJWThVT0V4RTFMTDlUdmctcWZuVnh1dDR4UFo2dGpGZ0VjUUl1dzgzRTZBSms2enotaUJUTUxxbW5sZ1pzN0Z2b0hN0gF0QVVfeXFMT2N3a01CWlZnZHFDblc2MkZPdU5QUzdXSGdwUno4Skg5b3BucW93QXBhVElZOFVPRXhFMUxMOVR2Zy1xZm5WeHV0NHhQWjZ0akZnRWNRSXV3ODNFNkFKazZ6ei1pQlRNTHFtbmxnWnM3RnZvSE0?oc=5"
           }
         ],
-        "count": 1
+        "count": 2
       }
     ]
   },
@@ -662,6 +680,20 @@
         "date": "31 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "31 Dec",
+            "published": "2026-12-31T11:32:53+00:00",
+            "title": "Public APIs for Field Services are now LIVE!",
+            "what": "Overview You can now build on top of Field Services ! Our new public APIs let developers build with Field Services, and help businesses connect it with the other tools they already use . \u2728 What's New?",
+            "source": "https://ideas.gohighlevel.com/announcements/public-apis-for-field-services-are-now-live"
+          },
+          {
+            "date": "31 Dec",
+            "published": "2026-12-31T10:45:35+00:00",
+            "title": "Field Services Tab in Contacts & Conversations",
+            "what": "Overview Your customer's Field Services history is now right where you talk to them !",
+            "source": "https://ideas.gohighlevel.com/announcements/field-services-tab-in-contacts-conversations"
+          },
           {
             "date": "31 Dec",
             "published": "2026-12-31T09:57:26+00:00",
@@ -723,26 +755,6 @@
             "title": "Automations: Authentication for the Inbound Webhook Trigger",
             "what": "",
             "source": "https://ideas.gohighlevel.com/announcements/automations-authentication-for-the-inbound-webhook-trigger"
-          },
-          {
-            "date": "30 Dec",
-            "published": "2026-12-30T09:43:03+00:00",
-            "title": "AI search visibility audit is now available to everyone in Prospecting",
-            "what": "Can AI assistants like ChatGPT, Claude, Perplexity and Gemini find and understand your prospect's business? You can now check with the new AI search visibility section in Marketing Audit Reports.",
-            "source": "https://ideas.gohighlevel.com/announcements/ai-search-visibility-audit-is-now-available-to-everyone-in-prospecting"
-          }
-        ]
-      },
-      {
-        "date": "29 Dec",
-        "kind": "changes",
-        "items": [
-          {
-            "date": "29 Dec",
-            "published": "2026-12-29T18:10:17+00:00",
-            "title": "Trust Center: See your A2P Trust Score and sending limits \ud83d\udcc8",
-            "what": "Know your brand's score and the sending capacity that comes with it! \u2728 What's New? Approved Standard A2P brands can now see their Trust Score in Trust Center. Your score: Shown out of 100 as High, Medium, or Low.",
-            "source": "https://ideas.gohighlevel.com/announcements/trust-center-see-your-a2p-trust-score-and-sending-limits"
           }
         ]
       }
@@ -785,6 +797,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "Alibaba releases Qwen-Audio-4, three voice AI models for live talk, ASR and TTS",
+        "date": "31 Dec",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZXBvLWlILUZtX21xbkRxdTRqOFJ0bVpSbDduRFlZdldIRFBPSzlrcUtEaUpmZEFhTnViVmRsZURzdzI3dEZWdFlybjhkQ1VkOFBOc0JNOHVCSmdDcDVTN2hwMGZpZ1YtVEdYNzVPTnVqRS1fLVRXUg?oc=5",
+        "what": "Reported by Pillitteri",
+        "sort": "2026-12-31T11:02:03+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
         "date": "31 Dec",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jd2tNQlpWZ2RxQ25XNjJGT3VOUFM3V0hncFJ6OEpIOW9wbnFvd0FwYVRJWThVT0V4RTFMTDlUdmctcWZuVnh1dDR4UFo2dGpGZ0VjUUl1dzgzRTZBSms2enotaUJUTUxxbW5sZ1pzN0Z2b0hN0gF0QVVfeXFMT2N3a01CWlZnZHFDblc2MkZPdU5QUzdXSGdwUno4Skg5b3BucW93QXBhVElZOFVPRXhFMUxMOVR2Zy1xZm5WeHV0NHhQWjZ0akZnRWNRSXV3ODNFNkFKazZ6ei1pQlRNTHFtbmxnWnM3RnZvSE0?oc=5",
@@ -806,17 +826,9 @@
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa3NHY2x6N1lnQ2w3RVdTU0kwXzFCSVcxV21CU0c4YmFXa25MRksyR0JWeHNrbUdMR1FNMXNYTDlHbnZFMHMwMHFVNkVtZlVwbExtR3oxRWxhWUFtX040cGxjVVkzbWpWQTVOTG1hUWttazMxakljQ0xPWml1OFkzaWNEN29SMmhJUS1PbzhrWG5SLXc0X00yaw?oc=5",
         "what": "",
         "sort": "2026-12-30T18:07:09+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Alibaba releases Qwen Image 3.5, an AI that creates and edits images",
-        "date": "30 Dec",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3ktN1R1QjFHOUtScXFjV2JDQU9OOE9Wb21rVUlYTS01bER0UFIwSDRqMEdzRUMtSTlaRzBhaTRiVkNfRVpRbEF4NUtzZVROeHd2N3lXdHVHUWdrcUNTemFVZlBac1N6bk1rTjlVUVdPRk1FOFFVVUpQaXVVSU5XTmRFMXA3TGM?oc=5",
-        "what": "Reported by Pillitteri",
-        "sort": "2026-12-30T14:55:11+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "11b879b6219cd40a"
+  "content_hash": "96b3af681ddc7fdc"
 }
