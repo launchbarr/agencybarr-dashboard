@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T22:36:46.852882+00:00",
+  "generated_at": "2026-12-31T05:49:42.997749+00:00",
   "date_label": "Wed 30 Dec",
-  "greeting": "Afternoon",
+  "greeting": "Evening",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -693,6 +693,12 @@
           },
           {
             "date": "30 Dec",
+            "title": "Alibaba Launches Qwen-Image-3.5 and Promises Over 100 Edits",
+            "what": "",
+            "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa3NHY2x6N1lnQ2w3RVdTU0kwXzFCSVcxV21CU0c4YmFXa25MRksyR0JWeHNrbUdMR1FNMXNYTDlHbnZFMHMwMHFVNkVtZlVwbExtR3oxRWxhWUFtX040cGxjVVkzbWpWQTVOTG1hUWttazMxakljQ0xPWml1OFkzaWNEN29SMmhJUS1PbzhrWG5SLXc0X00yaw?oc=5"
+          },
+          {
+            "date": "30 Dec",
             "title": "Alibaba releases Qwen Image 3.5, an AI that creates and edits images",
             "what": "Reported by Pillitteri",
             "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3ktN1R1QjFHOUtScXFjV2JDQU9OOE9Wb21rVUlYTS01bER0UFIwSDRqMEdzRUMtSTlaRzBhaTRiVkNfRVpRbEF4NUtzZVROeHd2N3lXdHVHUWdrcUNTemFVZlBac1N6bk1rTjlVUVdPRk1FOFFVVUpQaXVVSU5XTmRFMXA3TGM?oc=5"
@@ -702,12 +708,6 @@
             "title": "Alibaba releases Qwen-Image-3.5, claiming consistency across more than 100 edits",
             "what": "Reported by Daily",
             "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaGtpbDI5TGNIUnVLcDhVOHBQdUxYVkFTOVBLNTVjc2JrbmVmTmFuSi1EUWV6X056MXNJdFMwQ0lMSlhUT3VwQ3VkNW00ZFBsb29Ec1oweTBpOEJvUVlQVmNxbnZtd3dvNmhCV3p3U2M2VlhZcWttUXhMSGd2emFkRkNaUFc2cExnNGRJUUVCaG1VYWo3SmZ0MWlOZzVBWGt0cTFXV19KWk5hQUJ0NkZROVFuaw?oc=5"
-          },
-          {
-            "date": "30 Dec",
-            "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits",
-            "what": "",
-            "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5"
           }
         ],
         "count": 4
@@ -858,6 +858,14 @@
       },
       {
         "vendor": "openweights",
+        "title": "Alibaba Launches Qwen-Image-3.5 and Promises Over 100 Edits",
+        "date": "30 Dec",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa3NHY2x6N1lnQ2w3RVdTU0kwXzFCSVcxV21CU0c4YmFXa25MRksyR0JWeHNrbUdMR1FNMXNYTDlHbnZFMHMwMHFVNkVtZlVwbExtR3oxRWxhWUFtX040cGxjVVkzbWpWQTVOTG1hUWttazMxakljQ0xPWml1OFkzaWNEN29SMmhJUS1PbzhrWG5SLXc0X00yaw?oc=5",
+        "what": "",
+        "sort": "2026-12-30T18:07:09+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Alibaba releases Qwen Image 3.5, an AI that creates and edits images",
         "date": "30 Dec",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3ktN1R1QjFHOUtScXFjV2JDQU9OOE9Wb21rVUlYTS01bER0UFIwSDRqMEdzRUMtSTlaRzBhaTRiVkNfRVpRbEF4NUtzZVROeHd2N3lXdHVHUWdrcUNTemFVZlBac1N6bk1rTjlVUVdPRk1FOFFVVUpQaXVVSU5XTmRFMXA3TGM?oc=5",
@@ -871,17 +879,9 @@
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaGtpbDI5TGNIUnVLcDhVOHBQdUxYVkFTOVBLNTVjc2JrbmVmTmFuSi1EUWV6X056MXNJdFMwQ0lMSlhUT3VwQ3VkNW00ZFBsb29Ec1oweTBpOEJvUVlQVmNxbnZtd3dvNmhCV3p3U2M2VlhZcWttUXhMSGd2emFkRkNaUFc2cExnNGRJUUVCaG1VYWo3SmZ0MWlOZzVBWGt0cTFXV19KWk5hQUJ0NkZROVFuaw?oc=5",
         "what": "Reported by Daily",
         "sort": "2026-12-30T14:00:34+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits",
-        "date": "30 Dec",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5",
-        "what": "",
-        "sort": "2026-12-30T13:18:57+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "96cfc1c29c6df827"
+  "content_hash": "0c89fc127b6754b6"
 }
