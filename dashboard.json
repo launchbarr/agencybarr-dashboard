@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:47:29.822913+00:00",
+  "generated_at": "2026-12-31T10:45:52.978452+00:00",
   "date_label": "Thu 31 Dec",
   "greeting": "Morning",
   "status": {
@@ -623,8 +623,15 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "31 Dec",
+            "title": "\ud83d\udd10 Roles & Permissions for Field Services",
+            "what": "Overview You can now decide what each team member can see and do in Field Services! We've introduced Roles & Permissions for Field Services , so technicians, dispatchers and office staff each get the access their role needs.",
+            "source": "https://ideas.gohighlevel.com/announcements/roles-permissions-for-field-services"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "client",
@@ -651,6 +658,19 @@
     "window": "Last 7 days",
     "summary": "0 incident, 10 changes",
     "days": [
+      {
+        "date": "31 Dec",
+        "kind": "changes",
+        "items": [
+          {
+            "date": "31 Dec",
+            "published": "2026-12-31T09:57:26+00:00",
+            "title": "\ud83d\udd10 Roles & Permissions for Field Services",
+            "what": "Overview You can now decide what each team member can see and do in Field Services! We've introduced Roles & Permissions for Field Services , so technicians, dispatchers and office staff each get the access their role needs.",
+            "source": "https://ideas.gohighlevel.com/announcements/roles-permissions-for-field-services"
+          }
+        ]
+      },
       {
         "date": "30 Dec",
         "kind": "changes",
@@ -723,13 +743,6 @@
             "title": "Trust Center: See your A2P Trust Score and sending limits \ud83d\udcc8",
             "what": "Know your brand's score and the sending capacity that comes with it! \u2728 What's New? Approved Standard A2P brands can now see their Trust Score in Trust Center. Your score: Shown out of 100 as High, Medium, or Low.",
             "source": "https://ideas.gohighlevel.com/announcements/trust-center-see-your-a2p-trust-score-and-sending-limits"
-          },
-          {
-            "date": "29 Dec",
-            "published": "2026-12-29T17:47:09+00:00",
-            "title": "Trust Center: A2P emails that tell you what to do next \ud83d\udcec",
-            "what": "Know what happened to your registration, why, and your next step, right from your inbox! \u2728 What\u2019s New?",
-            "source": "https://ideas.gohighlevel.com/announcements/trust-center-a2p-emails-that-tell-you-what-to-do-next"
           }
         ]
       }
@@ -805,5 +818,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "87aa30109b3bd68c"
+  "content_hash": "11b879b6219cd40a"
 }
