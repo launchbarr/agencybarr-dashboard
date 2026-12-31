@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:41:40.266412+00:00",
+  "generated_at": "2026-12-31T12:48:21.619944+00:00",
   "date_label": "Thu 31 Dec",
   "greeting": "Morning",
   "status": {
@@ -626,6 +626,12 @@
         "items": [
           {
             "date": "31 Dec",
+            "title": "\ud83d\udccd Draw Your Service Areas on a Map",
+            "what": "Overview Your service area can now match exactly where you work ! In Field Services, you can now draw your service area directly on the map , instead of listing ZIP codes one by one or settling for a circle. \u2728 What's New?",
+            "source": "https://ideas.gohighlevel.com/announcements/draw-your-service-areas-on-a-map"
+          },
+          {
+            "date": "31 Dec",
             "title": "Public APIs for Field Services are now LIVE!",
             "what": "Overview You can now build on top of Field Services ! Our new public APIs let developers build with Field Services, and help businesses connect it with the other tools they already use . \u2728 What's New?",
             "source": "https://ideas.gohighlevel.com/announcements/public-apis-for-field-services-are-now-live"
@@ -643,7 +649,7 @@
             "source": "https://ideas.gohighlevel.com/announcements/roles-permissions-for-field-services"
           }
         ],
-        "count": 3
+        "count": 4
       },
       {
         "key": "client",
@@ -680,6 +686,13 @@
         "date": "31 Dec",
         "kind": "changes",
         "items": [
+          {
+            "date": "31 Dec",
+            "published": "2026-12-31T12:12:58+00:00",
+            "title": "\ud83d\udccd Draw Your Service Areas on a Map",
+            "what": "Overview Your service area can now match exactly where you work ! In Field Services, you can now draw your service area directly on the map , instead of listing ZIP codes one by one or settling for a circle. \u2728 What's New?",
+            "source": "https://ideas.gohighlevel.com/announcements/draw-your-service-areas-on-a-map"
+          },
           {
             "date": "31 Dec",
             "published": "2026-12-31T11:32:53+00:00",
@@ -748,13 +761,6 @@
             "title": "Project Management: Fine-tuning the everyday experience",
             "what": "Overview This release brings several refinements and fixes that make everyday task management smoother and more predictable.",
             "source": "https://ideas.gohighlevel.com/announcements/project-management-fine-tuning-the-everyday-experience"
-          },
-          {
-            "date": "30 Dec",
-            "published": "2026-12-30T10:14:59+00:00",
-            "title": "Automations: Authentication for the Inbound Webhook Trigger",
-            "what": "",
-            "source": "https://ideas.gohighlevel.com/announcements/automations-authentication-for-the-inbound-webhook-trigger"
           }
         ]
       }
@@ -830,5 +836,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "96b3af681ddc7fdc"
+  "content_hash": "098b9f4f97ba80c9"
 }
