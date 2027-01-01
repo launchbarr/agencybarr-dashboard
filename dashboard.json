@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:46:30.962741+00:00",
+  "generated_at": "2027-01-01T12:47:09.005811+00:00",
   "date_label": "Fri 1 Jan",
   "greeting": "Morning",
   "status": {
@@ -635,8 +635,15 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "1 Jan",
+            "title": "ICYMI: Alibaba launched Qwen-Image-3.5 image editing model",
+            "what": "Reported by News",
+            "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONndOd1ByYXpQcHJ3ODg5VlN0Rkl1NktRd3BPSlBoZG53U2xSTHFfeVhMN0JMWnp1SkZYZ21GMHV1WjF1YVgxZ0tDYkhGZEl4ZkdQVVV0UndOdUF4Vkh0aEhUUk5FSXNKUVdOcW5jRTVfcDNGRURGUmJDYWhxTS01Z2haNHQzWHljNG44R3p0bGRlRUU?oc=5"
+          }
+        ],
+        "count": 1
       }
     ]
   },
@@ -765,6 +772,14 @@
     "items": [
       {
         "vendor": "openweights",
+        "title": "ICYMI: Alibaba launched Qwen-Image-3.5 image editing model",
+        "date": "1 Jan",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONndOd1ByYXpQcHJ3ODg5VlN0Rkl1NktRd3BPSlBoZG53U2xSTHFfeVhMN0JMWnp1SkZYZ21GMHV1WjF1YVgxZ0tDYkhGZEl4ZkdQVVV0UndOdUF4Vkh0aEhUUk5FSXNKUVdOcW5jRTVfcDNGRURGUmJDYWhxTS01Z2haNHQzWHljNG44R3p0bGRlRUU?oc=5",
+        "what": "Reported by News",
+        "sort": "2027-01-01T12:25:51+00:00"
+      },
+      {
+        "vendor": "openweights",
         "title": "Alibaba Launches Qwen-Image-3.5 AI Image Editor: 100-Edit Stability Is Opt-In, Excludes Transparency",
         "date": "31 Dec",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHE0NldwaTNQTS1xTkNqb0I1SThsSllMdU1TWGg0YURDRURkYmpESlkyb1RxbVVpYkppdmFrQThVMG43Yy1nVHJNYlFfYlpqVDVDVkMzblRTX2hRenFZNHBiUlllbVYtVjNUZFVnWGkzN1VWOHlSRkQ0WndsbnBHYngtS2UwbE45N0J6TWVrSVd6OGtUWVVvOFN4Z21ZSGhVMFc4QkFNVlJjZG1LaUFpU2lfamw3WnhwejZubTNwWU9RYUhaVUVuUVQtRWZGZl9hMGdvWjZsUEU4MG5RME5B?oc=5",
@@ -786,17 +801,9 @@
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOanI1VEZoNzYtM3lKUDYxRGZhakFrdE4zSF9EVWs4WE9fRG1IUVB1ODBVaVFmWWV6QWdmYVFQTVNJZmpiMllxMVVDZldmS0VRMFZwOUYxOG1scExYQjBpZjhoMUJqXzU0d3BBUDM0aHQ3TmMtMktvaGFIMzZKclpVRWU1MjlzUEhkU0xxNFNRWk8wcFJzQUZscXI3TldlZWFvcWRsOUFSTmd5ZWJsZWRrYQ?oc=5",
         "what": "Reported by Arageek",
         "sort": "2026-12-30T22:13:01+00:00"
-      },
-      {
-        "vendor": "openweights",
-        "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
-        "date": "30 Dec",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
-        "what": "Today, Kimi K3.2 Flash from Moonshot AI is available on Amazon Bedrock, expanding our open weight model portfolio with the security and governance\u2026",
-        "sort": "2026-12-30T20:33:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "61ab20bc18b2a78e"
+  "content_hash": "d0a714a2c0352a25"
 }
