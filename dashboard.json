@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:02:41.141041+00:00",
+  "generated_at": "2027-01-01T09:46:30.962741+00:00",
   "date_label": "Fri 1 Jan",
   "greeting": "Morning",
   "status": {
@@ -773,14 +773,6 @@
       },
       {
         "vendor": "openweights",
-        "title": "Alibaba releases Qwen-Audio-4, three voice AI models for live talk, ASR and TTS",
-        "date": "31 Dec",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZXBvLWlILUZtX21xbkRxdTRqOFJ0bVpSbDduRFlZdldIRFBPSzlrcUtEaUpmZEFhTnViVmRsZURzdzI3dEZWdFlybjhkQ1VkOFBOc0JNOHVCSmdDcDVTN2hwMGZpZ1YtVEdYNzVPTnVqRS1fLVRXUg?oc=5",
-        "what": "Reported by Pillitteri",
-        "sort": "2026-12-31T11:02:03+00:00"
-      },
-      {
-        "vendor": "openweights",
         "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
         "date": "31 Dec",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jd2tNQlpWZ2RxQ25XNjJGT3VOUFM3V0hncFJ6OEpIOW9wbnFvd0FwYVRJWThVT0V4RTFMTDlUdmctcWZuVnh1dDR4UFo2dGpGZ0VjUUl1dzgzRTZBSms2enotaUJUTUxxbW5sZ1pzN0Z2b0hN0gF0QVVfeXFMT2N3a01CWlZnZHFDblc2MkZPdU5QUzdXSGdwUno4Skg5b3BucW93QXBhVElZOFVPRXhFMUxMOVR2Zy1xZm5WeHV0NHhQWjZ0akZnRWNRSXV3ODNFNkFKazZ6ei1pQlRNTHFtbmxnWnM3RnZvSE0?oc=5",
@@ -794,9 +786,17 @@
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOanI1VEZoNzYtM3lKUDYxRGZhakFrdE4zSF9EVWs4WE9fRG1IUVB1ODBVaVFmWWV6QWdmYVFQTVNJZmpiMllxMVVDZldmS0VRMFZwOUYxOG1scExYQjBpZjhoMUJqXzU0d3BBUDM0aHQ3TmMtMktvaGFIMzZKclpVRWU1MjlzUEhkU0xxNFNRWk8wcFJzQUZscXI3TldlZWFvcWRsOUFSTmd5ZWJsZWRrYQ?oc=5",
         "what": "Reported by Arageek",
         "sort": "2026-12-30T22:13:01+00:00"
+      },
+      {
+        "vendor": "openweights",
+        "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+        "date": "30 Dec",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+        "what": "Today, Kimi K3.2 Flash from Moonshot AI is available on Amazon Bedrock, expanding our open weight model portfolio with the security and governance\u2026",
+        "sort": "2026-12-30T20:33:00+00:00"
       }
     ],
     "seen": {}
   },
-  "content_hash": "22709db0a895dcc1"
+  "content_hash": "61ab20bc18b2a78e"
 }
