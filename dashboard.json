@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T14:48:48.587091+00:00",
-  "date_label": "Thu 31 Dec",
+  "generated_at": "2027-01-01T07:02:41.141041+00:00",
+  "date_label": "Fri 1 Jan",
   "greeting": "Morning",
   "status": {
     "state": "ok",
@@ -623,33 +623,8 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [
-          {
-            "date": "31 Dec",
-            "title": "\ud83d\udccd Draw Your Service Areas on a Map",
-            "what": "Overview Your service area can now match exactly where you work ! In Field Services, you can now draw your service area directly on the map , instead of listing ZIP codes one by one or settling for a circle. \u2728 What's New?",
-            "source": "https://ideas.gohighlevel.com/announcements/draw-your-service-areas-on-a-map"
-          },
-          {
-            "date": "31 Dec",
-            "title": "Public APIs for Field Services are now LIVE!",
-            "what": "Overview You can now build on top of Field Services ! Our new public APIs let developers build with Field Services, and help businesses connect it with the other tools they already use . \u2728 What's New?",
-            "source": "https://ideas.gohighlevel.com/announcements/public-apis-for-field-services-are-now-live"
-          },
-          {
-            "date": "31 Dec",
-            "title": "Field Services Tab in Contacts & Conversations",
-            "what": "Overview Your customer's Field Services history is now right where you talk to them !",
-            "source": "https://ideas.gohighlevel.com/announcements/field-services-tab-in-contacts-conversations"
-          },
-          {
-            "date": "31 Dec",
-            "title": "\ud83d\udd10 Roles & Permissions for Field Services",
-            "what": "Overview You can now decide what each team member can see and do in Field Services! We've introduced Roles & Permissions for Field Services , so technicians, dispatchers and office staff each get the access their role needs.",
-            "source": "https://ideas.gohighlevel.com/announcements/roles-permissions-for-field-services"
-          }
-        ],
-        "count": 4
+        "items": [],
+        "count": 0
       },
       {
         "key": "client",
@@ -660,27 +635,8 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [
-          {
-            "date": "31 Dec",
-            "title": "Alibaba Launches Qwen-Image-3.5 AI Image Editor: 100-Edit Stability Is Opt-In, Excludes Transparency",
-            "what": "Reported by Opt",
-            "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHE0NldwaTNQTS1xTkNqb0I1SThsSllMdU1TWGg0YURDRURkYmpESlkyb1RxbVVpYkppdmFrQThVMG43Yy1nVHJNYlFfYlpqVDVDVkMzblRTX2hRenFZNHBiUlllbVYtVjNUZFVnWGkzN1VWOHlSRkQ0WndsbnBHYngtS2UwbE45N0J6TWVrSVd6OGtUWVVvOFN4Z21ZSGhVMFc4QkFNVlJjZG1LaUFpU2lfamw3WnhwejZubTNwWU9RYUhaVUVuUVQtRWZGZl9hMGdvWjZsUEU4MG5RME5B?oc=5"
-          },
-          {
-            "date": "31 Dec",
-            "title": "Alibaba releases Qwen-Audio-4, three voice AI models for live talk, ASR and TTS",
-            "what": "Reported by Pillitteri",
-            "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZXBvLWlILUZtX21xbkRxdTRqOFJ0bVpSbDduRFlZdldIRFBPSzlrcUtEaUpmZEFhTnViVmRsZURzdzI3dEZWdFlybjhkQ1VkOFBOc0JNOHVCSmdDcDVTN2hwMGZpZ1YtVEdYNzVPTnVqRS1fLVRXUg?oc=5"
-          },
-          {
-            "date": "31 Dec",
-            "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
-            "what": "Reported by MarkTechPost",
-            "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jd2tNQlpWZ2RxQ25XNjJGT3VOUFM3V0hncFJ6OEpIOW9wbnFvd0FwYVRJWThVT0V4RTFMTDlUdmctcWZuVnh1dDR4UFo2dGpGZ0VjUUl1dzgzRTZBSms2enotaUJUTUxxbW5sZ1pzN0Z2b0hN0gF0QVVfeXFMT2N3a01CWlZnZHFDblc2MkZPdU5QUzdXSGdwUno4Skg5b3BucW93QXBhVElZOFVPRXhFMUxMOVR2Zy1xZm5WeHV0NHhQWjZ0akZnRWNRSXV3ODNFNkFKazZ6ei1pQlRNTHFtbmxnWnM3RnZvSE0?oc=5"
-          }
-        ],
-        "count": 3
+        "items": [],
+        "count": 0
       }
     ]
   },
@@ -842,5 +798,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "432938957b9ef6ef"
+  "content_hash": "22709db0a895dcc1"
 }
