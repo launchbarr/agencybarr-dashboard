@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:47:09.005811+00:00",
+  "generated_at": "2027-01-01T13:53:24.001425+00:00",
   "date_label": "Fri 1 Jan",
   "greeting": "Morning",
   "status": {
@@ -623,8 +623,15 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [],
-        "count": 0
+        "items": [
+          {
+            "date": "1 Jan",
+            "title": "Website health audit is now available to everyone in Prospecting",
+            "what": "Is your prospect's website only slow, or is it also hard to find on Google, missing basic security, and collecting leads without a privacy policy? You can now check all of this in your Marketing Audit Report with Website health .",
+            "source": "https://ideas.gohighlevel.com/announcements/website-health-audit-is-now-available-to-everyone-in-prospecting"
+          }
+        ],
+        "count": 1
       },
       {
         "key": "client",
@@ -723,13 +730,19 @@
             "title": "Manage & Respond to Google and Facebook Reviews within Conversation \ud83d\ude80",
             "what": "Your customer reviews, conversations and responses - all in one inbox!",
             "source": "https://ideas.gohighlevel.com/announcements/manage-respond-to-google-and-facebook-reviews-within-conversation"
-          },
+          }
+        ]
+      },
+      {
+        "date": "1 Jan",
+        "kind": "changes",
+        "items": [
           {
-            "date": "30 Dec",
-            "published": "2026-12-30T11:11:38+00:00",
-            "title": "Project Management: Fine-tuning the everyday experience",
-            "what": "Overview This release brings several refinements and fixes that make everyday task management smoother and more predictable.",
-            "source": "https://ideas.gohighlevel.com/announcements/project-management-fine-tuning-the-everyday-experience"
+            "date": "1 Jan",
+            "published": "2027-01-01T13:00:00+00:00",
+            "title": "Website health audit is now available to everyone in Prospecting",
+            "what": "Is your prospect's website only slow, or is it also hard to find on Google, missing basic security, and collecting leads without a privacy policy? You can now check all of this in your Marketing Audit Report with Website health .",
+            "source": "https://ideas.gohighlevel.com/announcements/website-health-audit-is-now-available-to-everyone-in-prospecting"
           }
         ]
       }
@@ -805,5 +818,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "d0a714a2c0352a25"
+  "content_hash": "1585f659fed11e9f"
 }
