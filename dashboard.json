@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T17:34:00.935109+00:00",
-  "date_label": "Fri 1 Jan",
-  "greeting": "Morning",
+  "generated_at": "2027-01-02T07:38:28.150404+00:00",
+  "date_label": "Sat 2 Jan",
+  "greeting": "Happy Saturday",
   "status": {
     "state": "ok",
     "label": "Online",
@@ -623,15 +623,8 @@
       {
         "key": "agency",
         "label": "Platform",
-        "items": [
-          {
-            "date": "1 Jan",
-            "title": "Website health audit is now available to everyone in Prospecting",
-            "what": "Is your prospect's website only slow, or is it also hard to find on Google, missing basic security, and collecting leads without a privacy policy? You can now check all of this in your Marketing Audit Report with Website health .",
-            "source": "https://ideas.gohighlevel.com/announcements/website-health-audit-is-now-available-to-everyone-in-prospecting"
-          }
-        ],
-        "count": 1
+        "items": [],
+        "count": 0
       },
       {
         "key": "client",
@@ -642,15 +635,8 @@
       {
         "key": "new",
         "label": "Releases",
-        "items": [
-          {
-            "date": "1 Jan",
-            "title": "ICYMI: Alibaba launched Qwen-Image-3.5 image editing model",
-            "what": "Reported by News",
-            "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONndOd1ByYXpQcHJ3ODg5VlN0Rkl1NktRd3BPSlBoZG53U2xSTHFfeVhMN0JMWnp1SkZYZ21GMHV1WjF1YVgxZ0tDYkhGZEl4ZkdQVVV0UndOdUF4Vkh0aEhUUk5FSXNKUVdOcW5jRTVfcDNGRURGUmJDYWhxTS01Z2haNHQzWHljNG44R3p0bGRlRUU?oc=5"
-          }
-        ],
-        "count": 1
+        "items": [],
+        "count": 0
       }
     ]
   },
@@ -818,5 +804,5 @@
     ],
     "seen": {}
   },
-  "content_hash": "ad177d1074711f9b"
+  "content_hash": "fd4478bc9a48067b"
 }
